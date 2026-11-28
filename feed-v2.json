@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-03T00:00:00Z",
+  "updatedAt": "2026-11-28T12:00:00Z",
   "announcements": [
     {
       "id": "release-2.4.0",
       "type": "upcoming",
       "publishedAt": "2026-11-03T00:00:00Z",
-      "revision": 1,
+      "revision": 2,
       "releaseNotes": {
         "version": "2.4.0",
         "status": "upcoming",
@@ -70,6 +70,13 @@
                       "News like this now reaches you live, without waiting for an update."
                     ]
                   }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Changed",
+                "items": [
+                  "The Data mapper is removed. It was switched off by default, so most teams will not notice. Dictionaries stay as they are."
                 ]
               },
               {
@@ -152,6 +159,13 @@
                 ]
               },
               {
+                "kind": "changed",
+                "heading": "Gewijzigd",
+                "items": [
+                  "De Datamapper is verwijderd. Die stond standaard uit, dus de meeste teams merken er niets van. Woordenboeken blijven zoals ze waren."
+                ]
+              },
+              {
                 "kind": "integrators",
                 "heading": "Voor integrators",
                 "text": "Voor teams die via de Web API met Skwirrel koppelen.",
@@ -231,6 +245,13 @@
                 ]
               },
               {
+                "kind": "changed",
+                "heading": "Geändert",
+                "items": [
+                  "Der Daten-Mapper wurde entfernt. Er war standardmäßig ausgeschaltet, daher werden die meisten Teams nichts bemerken. Wörterbücher bleiben unverändert."
+                ]
+              },
+              {
                 "kind": "integrators",
                 "heading": "Für Integratoren",
                 "text": "Für Teams, die Skwirrel über die Web API anbinden.",
@@ -307,6 +328,13 @@
                       "Les nouvelles comme celle-ci vous parviennent désormais en direct, sans attendre une mise à jour."
                     ]
                   }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Modifié",
+                "items": [
+                  "Le cartographe de données a été retiré. Il était désactivé par défaut, la plupart des équipes ne le remarqueront donc pas. Les dictionnaires restent inchangés."
                 ]
               },
               {

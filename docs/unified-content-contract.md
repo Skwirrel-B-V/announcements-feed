@@ -112,7 +112,7 @@ The validator PR sets up both.
 
 Both `releaseNotes.locales.*.sections` and `locales.*.sections` are arrays of section objects. An empty array is allowed.
 
-**This section is the single source of truth for section shapes**, for the feed and for the release-note files bundled with Skwirrel. It describes the shape those files already have, plus the `general` kind for other announcements. The Skwirrel documentation links here instead of keeping its own copy. A change to these shapes is a change to this contract: additive within `schemaVersion: 2`, otherwise a new schema version.
+**This section is the single source of truth for section shapes**, for the feed and for the release-note files bundled with Skwirrel. It describes the shape those files already have, plus the `general` kind for other announcements and the `changed` kind for something that was changed or removed. The Skwirrel documentation links here instead of keeping its own copy. A change to these shapes is a change to this contract: additive within `schemaVersion: 2`, otherwise a new schema version.
 
 Every section has `kind` and `heading` (a non-empty string in the locale's language). The other fields depend on `kind`:
 
@@ -120,11 +120,12 @@ Every section has `kind` and `heading` (a non-empty string in the locale's langu
 |---|---|---|
 | `action` | release items | `items` (required) |
 | `new` | release items | `groups` (required) |
+| `changed` | release items | `items` (required) |
 | `fixed` | release items | exactly one of `items` or `groups` |
 | `integrators` | release items | `text` (required), `table` (required) |
 | `general` | other announcements | `text` and/or `items`, at least one |
 
-Producer: a section's `kind` MUST be allowed for its item, per the *Used in* column, so a `general` section in a release item fails. Release items SHOULD use the kinds in the order listed, each at most once; the validator warns but does not fail. Other announcements normally have one `general` section.
+Producer: a section's `kind` MUST be allowed for its item, per the *Used in* column, so a `general` section in a release item fails. Release items SHOULD use the kinds in the order listed, each at most once; the validator warns but does not fail. Other announcements normally have one `general` section. `changed` is for something that was changed or removed and that readers may notice, such as a menu entry that is gone; it sits after `new` and before `fixed`, and carries its content in `items` like `action`, so a reader that does not know the kind renders it generically.
 
 Unknown kinds and fields:
 

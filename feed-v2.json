@@ -1,20 +1,20 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-03T00:00:00Z",
+  "updatedAt": "2026-11-30T14:00:00Z",
   "announcements": [
     {
       "id": "release-2.4.0",
       "type": "upcoming",
       "publishedAt": "2026-11-03T00:00:00Z",
-      "revision": 1,
+      "revision": 2,
       "releaseNotes": {
         "version": "2.4.0",
         "status": "upcoming",
         "icon": "ph-rocket-launch",
         "locales": {
           "en-GB": {
-            "title": "A new Data Dashboard, smarter filters, and prices with Seymour",
-            "intro": "Skwirrel 2.4.0 brings a redesigned Data Dashboard, **Is not** and **Empty** in almost every product filter, and supplier prices prepared with Seymour. It also adds a profile page and makes the new product list quicker to work with.",
+            "title": "A new Data Dashboard, a new attachment overview and more help from Seymour",
+            "intro": "Skwirrel 2.4.0 brings a redesigned Data Dashboard, a new attachment overview, **Is not** and **Empty** in almost every product filter, and Seymour on every page. Reviewing changes is clearer, and the product list is faster.",
             "sections": [
               {
                 "kind": "new",
@@ -25,51 +25,118 @@
                     "text": "The dashboard is redesigned and gets a page of its own. Old links keep working.",
                     "items": [
                       "See product health, what is ready for 2BA and the most critical issues at a glance.",
-                      "Cards show missing translations, expiring prices, ETIM changes and what ran last night.",
-                      "Your own blocks are on the dashboard as well."
+                      "Cards show missing translations, expiring prices, ETIM changes, what ran last night and the trend over 12 weeks. One filter works on all of them.",
+                      {
+                        "title": "Your blocks.",
+                        "text": "Make your own block from a filter, share it with your team and get an alert when it passes a limit."
+                      }
                     ]
                   },
                   {
-                    "title": "Product filters",
+                    "title": "Product list and filters",
                     "items": [
                       {
-                        "title": "Is not.",
-                        "text": "Find the products that do not match, for example everything except one manufacturer."
+                        "title": "Is not and Empty.",
+                        "text": "Find everything except one manufacturer, or the products where a value is missing. Both work in almost every filter."
                       },
                       {
-                        "title": "Empty.",
-                        "text": "Find the products where a value is missing."
+                        "title": "Edit in the list.",
+                        "text": "Edit your fields straight from the list, with the ETIM class and custom classes in a side panel. Move between cells with Tab, and select a range of rows with Shift+click."
                       },
-                      "Both work for search, codes, issues, supplier, manufacturer, brand, groups, categories, selections, the ETIM class and features, and custom classes."
+                      {
+                        "title": "Search with `*`.",
+                        "text": "Use a star for the part of a code or word you do not know. Sizes with a slash, such as `G1/2`, are found too."
+                      },
+                      "The list loads and searches faster. Column headers, page numbers and the product column stay in view while you scroll."
                     ]
                   },
                   {
-                    "title": "Prices with Seymour",
-                    "text": "Where Seymour is switched on.",
+                    "title": "Attachments",
                     "items": [
-                      "Seymour reads a price file from your supplier and matches it to your products.",
-                      "Check the prepared prices on a preview page, then use **Add to changes** or update them straight away, with Undo.",
-                      "Open preparations are listed under Price lists."
+                      {
+                        "title": "New overview.",
+                        "text": "Show your attachments per attachment or per file, with thumbnails, filters, saved views, your own columns and actions on many attachments at once."
+                      },
+                      {
+                        "title": "New batch upload.",
+                        "text": "Drop your files on one page. Skwirrel links them to products by file name."
+                      },
+                      "Give an attachment a status (concept, active or expired) and a successor.",
+                      "An attachment without a title now gets a name you recognise."
                     ]
                   },
                   {
-                    "title": "New product list",
+                    "title": "Seymour AI",
+                    "text": "Where Seymour is switched on. Some parts are switched on separately: contact us to get started.",
                     "items": [
-                      "Edit the ETIM class and custom classes in a side panel, straight from the list.",
-                      "Column headers and the paging bar stay in view while you scroll.",
-                      "Move between editable cells with Tab and Shift+Tab, and select a range of rows with Shift+click.",
-                      "Sort on the short description."
+                      {
+                        "title": "On every page.",
+                        "text": "Choose the left or right corner. Every browser tab has its own conversation."
+                      },
+                      {
+                        "title": "Proposals on the product page.",
+                        "text": "Seymour proposes ETIM classes and values, categories, custom class values, general fields, translations and SEO texts. You decide what is taken over."
+                      },
+                      {
+                        "title": "Prices.",
+                        "text": "Seymour reads a price file from your supplier and matches it to your products. Check the prepared prices, then use **Add to changes** or update them, with Undo."
+                      },
+                      {
+                        "title": "Many products at once.",
+                        "text": "Let Seymour prepare proposals for 50 products at a time, or work on ETIM at night. The results of the night come in as change requests."
+                      },
+                      "Choose the AI provider: OpenAI, Anthropic or DeepSeek."
                     ]
                   },
                   {
-                    "title": "Profile and navigation",
+                    "title": "Export preview",
                     "items": [
-                      "A new profile page for your details, extra email addresses and phone numbers, your password, active sessions and preferences.",
-                      "Recently visited pages and recent searches are one click away.",
-                      "Alerts show how important they are, can link to the page they are about, and can be closed.",
-                      "News like this now reaches you live, without waiting for an update."
+                      "A new tab on the product page shows the product as an export or the Web API would write it, with the points you still need to act on.",
+                      "A preview never sends anything."
+                    ]
+                  },
+                  {
+                    "title": "Changes and review",
+                    "items": [
+                      "Every changed field has its own line, marked New, Changed or Deleted. In long texts only the changed words are marked.",
+                      "You see who added each line and when. If a change cannot be applied, Skwirrel says why.",
+                      "**Add to changes** now also works on the VAT, prices, groups, discounts, charges and other tabs of a trade item."
+                    ]
+                  },
+                  {
+                    "title": "Profile, settings and navigation",
+                    "items": [
+                      "A new profile page for your details, password, active sessions, preferences and favourites.",
+                      "All settings pages are redesigned.",
+                      "Overview pages for the menu, recent pages and your shortlist are one click away.",
+                      "One bell for your alerts and for news like this."
                     ]
                   }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Changed",
+                "items": [
+                  "The old product list is gone. Everyone now works with the new list.",
+                  "The Data mapper is removed. It was switched off by default, so most teams will not notice. Dictionaries stay as they are.",
+                  "New ETIM releases, such as ETIM 11.0, appear in Skwirrel by themselves once they are published.",
+                  "An upload with columns you may not change now names those columns and lets you continue without them.",
+                  "Logins are better protected: after several failed attempts you have to wait a while. Access rights are checked in more places."
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Fixed",
+                "items": [
+                  "Pending changes are no longer lost when you use **Add to changes** again on the same product.",
+                  "CSV files saved by Excel on Windows keep their accents and euro signs.",
+                  "Values that are too long or too large give a clear message instead of an error page.",
+                  "The template on the upload page opens in Excel again.",
+                  "New export profiles and new roles can be saved again.",
+                  "Translations of a category can be added, changed and deleted again.",
+                  "Products with an expired certificate are reported again.",
+                  "Pictures in the lists no longer show as broken images."
                 ]
               },
               {
@@ -85,6 +152,30 @@
                     [
                       "Web API v3",
                       "`rpc.discover` now also describes what each method returns."
+                    ],
+                    [
+                      "Web API",
+                      "`_auth` in the parameters is accepted, as documented."
+                    ],
+                    [
+                      "Web API",
+                      "A number that does not fit, or text that is not valid UTF-8, is refused with a clear error."
+                    ],
+                    [
+                      "Web API v3",
+                      "The ETIM write methods check `etim_release` against the releases your environment knows."
+                    ],
+                    [
+                      "`getProducts`",
+                      "The filter `include_etim_releases` now really limits the ETIM data."
+                    ],
+                    [
+                      "Web API v2",
+                      "An external product ID that is a full UUID is no longer cut short."
+                    ],
+                    [
+                      "Files",
+                      "Shared caches no longer keep files: every file response is now `private`."
                     ]
                   ]
                 }
@@ -92,8 +183,8 @@
             ]
           },
           "nl-NL": {
-            "title": "Een nieuw Data Dashboard, slimmere filters en prijzen met Seymour",
-            "intro": "Skwirrel 2.4.0 brengt een vernieuwd Data Dashboard, **Is niet** en **Leeg** in bijna elk productfilter, en leveranciersprijzen die Seymour voor je klaarzet. Daarnaast komt er een profielpagina en werk je sneller in de nieuwe productlijst.",
+            "title": "Een nieuw Data Dashboard, een nieuw bijlagenoverzicht en meer hulp van Seymour",
+            "intro": "Skwirrel 2.4.0 brengt een vernieuwd Data Dashboard, een nieuw bijlagenoverzicht, **Is niet** en **Leeg** in bijna elk productfilter, en Seymour op elke pagina. Wijzigingen beoordelen is duidelijker en de productlijst is sneller.",
             "sections": [
               {
                 "kind": "new",
@@ -104,51 +195,118 @@
                     "text": "Het dashboard is vernieuwd en krijgt een eigen pagina. Oude links blijven werken.",
                     "items": [
                       "Zie in één oogopslag de gezondheid van je producten, wat klaar is voor 2BA en de meest kritieke issues.",
-                      "Kaarten tonen ontbrekende vertalingen, verlopende prijzen, ETIM-wijzigingen en wat er vannacht is gedraaid.",
-                      "Je eigen blokken staan ook op het dashboard."
+                      "Kaarten tonen ontbrekende vertalingen, verlopende prijzen, ETIM-wijzigingen, wat er vannacht is gedraaid en de trend over 12 weken. Eén filter werkt op alles.",
+                      {
+                        "title": "Jouw blokken.",
+                        "text": "Maak je eigen blok van een filter, deel het met je team en krijg een waarschuwing als het een grens passeert."
+                      }
                     ]
                   },
                   {
-                    "title": "Productfilters",
+                    "title": "Productlijst en filters",
                     "items": [
                       {
-                        "title": "Is niet.",
-                        "text": "Vind de producten die niet voldoen, bijvoorbeeld alles behalve één fabrikant."
+                        "title": "Is niet en Leeg.",
+                        "text": "Vind alles behalve één fabrikant, of de producten waarbij een waarde ontbreekt. Beide werken in bijna elk filter."
                       },
                       {
-                        "title": "Leeg.",
-                        "text": "Vind de producten waarbij een waarde ontbreekt."
+                        "title": "Bewerken in de lijst.",
+                        "text": "Bewerk je velden direct in de lijst, met de ETIM-klasse en eigen klassen in een zijpaneel. Ga met Tab van cel naar cel en selecteer een reeks rijen met Shift+klik."
                       },
-                      "Beide werken voor zoeken, codes, issues, leverancier, fabrikant, merk, groepen, categorieën, selecties, de ETIM-klasse en -kenmerken, en eigen klassen."
+                      {
+                        "title": "Zoeken met `*`.",
+                        "text": "Gebruik een sterretje voor het deel van een code of woord dat je niet weet. Maten met een schuine streep, zoals `G1/2`, worden ook gevonden."
+                      },
+                      "De lijst laadt en zoekt sneller. Kolomkoppen, paginanummers en de productkolom blijven in beeld terwijl je scrolt."
                     ]
                   },
                   {
-                    "title": "Prijzen met Seymour",
-                    "text": "Waar Seymour aan staat.",
+                    "title": "Bijlagen",
                     "items": [
-                      "Seymour leest een prijsbestand van je leverancier en koppelt het aan je producten.",
-                      "Controleer de klaargezette prijzen op een voorbeeldpagina en gebruik dan **Toevoegen aan wijzigingen** of werk ze direct bij, met Ongedaan maken.",
-                      "Openstaande voorbereidingen staan onder Prijslijsten."
+                      {
+                        "title": "Nieuw overzicht.",
+                        "text": "Bekijk je bijlagen per bijlage of per bestand, met miniaturen, filters, opgeslagen weergaven, je eigen kolommen en acties op veel bijlagen tegelijk."
+                      },
+                      {
+                        "title": "Nieuwe batch upload.",
+                        "text": "Zet je bestanden op één pagina neer. Skwirrel koppelt ze via de bestandsnaam aan producten."
+                      },
+                      "Geef een bijlage een status (concept, actief of verlopen) en een opvolger.",
+                      "Een bijlage zonder titel krijgt nu een herkenbare naam."
                     ]
                   },
                   {
-                    "title": "Nieuwe productlijst",
+                    "title": "Seymour AI",
+                    "text": "Waar Seymour aan staat. Sommige onderdelen zet je apart aan: neem contact met ons op om te beginnen.",
                     "items": [
-                      "Bewerk de ETIM-klasse en eigen klassen in een zijpaneel, direct vanuit de lijst.",
-                      "Kolomkoppen en de paginabalk blijven in beeld terwijl je scrolt.",
-                      "Ga met Tab en Shift+Tab van bewerkbare cel naar cel, en selecteer een reeks rijen met Shift+klik.",
-                      "Sorteer op de korte omschrijving."
+                      {
+                        "title": "Op elke pagina.",
+                        "text": "Kies de linker- of rechterhoek. Elk browsertabblad heeft een eigen gesprek."
+                      },
+                      {
+                        "title": "Voorstellen op de productpagina.",
+                        "text": "Seymour doet voorstellen voor ETIM-klassen en -waarden, categorieën, waarden van eigen klassen, algemene velden, vertalingen en SEO-teksten. Jij bepaalt wat wordt overgenomen."
+                      },
+                      {
+                        "title": "Prijzen.",
+                        "text": "Seymour leest een prijsbestand van je leverancier en koppelt het aan je producten. Controleer de klaargezette prijzen en gebruik dan **Toevoegen aan wijzigingen** of werk ze bij, met Ongedaan maken."
+                      },
+                      {
+                        "title": "Veel producten tegelijk.",
+                        "text": "Laat Seymour voorstellen maken voor 50 producten tegelijk, of 's nachts aan ETIM werken. De resultaten van de nacht komen binnen als wijzigingsverzoeken."
+                      },
+                      "Kies de AI-aanbieder: OpenAI, Anthropic of DeepSeek."
                     ]
                   },
                   {
-                    "title": "Profiel en navigatie",
+                    "title": "Exportvoorbeeld",
                     "items": [
-                      "Een nieuwe profielpagina voor je gegevens, extra e-mailadressen en telefoonnummers, je wachtwoord, actieve sessies en voorkeuren.",
-                      "Recent bezochte pagina's en recente zoekopdrachten zijn één klik weg.",
-                      "Meldingen tonen hoe belangrijk ze zijn, kunnen linken naar de pagina waar ze over gaan en kunnen worden gesloten.",
-                      "Nieuws zoals dit bereikt je nu direct, zonder te wachten op een update."
+                      "Een nieuw tabblad op de productpagina toont het product zoals een export of de Web API het schrijft, met de punten waar je nog iets aan moet doen.",
+                      "Een voorbeeld verstuurt nooit iets."
+                    ]
+                  },
+                  {
+                    "title": "Wijzigingen en beoordelen",
+                    "items": [
+                      "Elk gewijzigd veld heeft een eigen regel, gemarkeerd als nieuw, gewijzigd of verwijderd. In lange teksten zijn alleen de gewijzigde woorden gemarkeerd.",
+                      "Je ziet wie elke regel heeft toegevoegd en wanneer. Kan een wijziging niet worden doorgevoerd, dan zegt Skwirrel waarom.",
+                      "**Toevoegen aan wijzigingen** werkt nu ook op de tabbladen btw, prijzen, groepen, kortingen, toeslagen en andere tabbladen van een handelsartikel."
+                    ]
+                  },
+                  {
+                    "title": "Profiel, instellingen en navigatie",
+                    "items": [
+                      "Een nieuwe profielpagina voor je gegevens, wachtwoord, actieve sessies, voorkeuren en favorieten.",
+                      "Alle instellingenpagina's zijn vernieuwd.",
+                      "Overzichtspagina's voor het menu, recente pagina's en je shortlist zijn één klik weg.",
+                      "Eén bel voor je waarschuwingen en voor nieuws zoals dit."
                     ]
                   }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Gewijzigd",
+                "items": [
+                  "De oude productlijst is weg. Iedereen werkt nu met de nieuwe lijst.",
+                  "De Datamapper is verwijderd. Die stond standaard uit, dus de meeste teams merken er niets van. Woordenboeken blijven zoals ze waren.",
+                  "Nieuwe ETIM-releases, zoals ETIM 11.0, verschijnen vanzelf in Skwirrel zodra ze zijn gepubliceerd.",
+                  "Een upload met kolommen die je niet mag wijzigen noemt nu die kolommen en laat je zonder die kolommen doorgaan.",
+                  "Inloggen is beter beschermd: na meerdere mislukte pogingen moet je even wachten. Rechten worden op meer plekken gecontroleerd."
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Opgelost",
+                "items": [
+                  "Openstaande wijzigingen gaan niet meer verloren als je **Toevoegen aan wijzigingen** nog een keer gebruikt op hetzelfde product.",
+                  "CSV-bestanden die Excel op Windows opslaat, houden hun accenten en eurotekens.",
+                  "Te lange of te grote waarden geven een duidelijke melding in plaats van een foutpagina.",
+                  "De template op de uploadpagina opent weer in Excel.",
+                  "Nieuwe exportprofielen en nieuwe rollen kun je weer opslaan.",
+                  "Vertalingen van een categorie kun je weer toevoegen, wijzigen en verwijderen.",
+                  "Producten met een verlopen certificaat worden weer gemeld.",
+                  "Afbeeldingen in de lijsten zijn niet meer kapot."
                 ]
               },
               {
@@ -164,6 +322,30 @@
                     [
                       "Web API v3",
                       "`rpc.discover` beschrijft nu ook wat elke methode teruggeeft."
+                    ],
+                    [
+                      "Web API",
+                      "`_auth` in de parameters wordt geaccepteerd, zoals gedocumenteerd."
+                    ],
+                    [
+                      "Web API",
+                      "Een getal dat niet past, of tekst die geen geldige UTF-8 is, wordt geweigerd met een duidelijke fout."
+                    ],
+                    [
+                      "Web API v3",
+                      "De ETIM-schrijfmethodes controleren `etim_release` tegen de releases die je omgeving kent."
+                    ],
+                    [
+                      "`getProducts`",
+                      "Het filter `include_etim_releases` beperkt nu echt de ETIM-gegevens."
+                    ],
+                    [
+                      "Web API v2",
+                      "Een extern product-ID dat een volledige UUID is, wordt niet meer afgekapt."
+                    ],
+                    [
+                      "Bestanden",
+                      "Gedeelde caches bewaren geen bestanden meer: elk bestandsantwoord is nu `private`."
                     ]
                   ]
                 }
@@ -171,8 +353,8 @@
             ]
           },
           "de-DE": {
-            "title": "Ein neues Data Dashboard, intelligentere Filter und Preise mit Seymour",
-            "intro": "Skwirrel 2.4.0 bringt ein neu gestaltetes Data Dashboard, **Ist nicht** und **Leer** in fast jedem Produktfilter und Lieferantenpreise, die Seymour für Sie vorbereitet. Außerdem gibt es eine Profilseite, und in der neuen Produktliste arbeiten Sie schneller.",
+            "title": "Ein neues Data Dashboard, eine neue Anhangsübersicht und mehr Hilfe von Seymour",
+            "intro": "Skwirrel 2.4.0 bringt ein neu gestaltetes Data Dashboard, eine neue Anhangsübersicht, **Ist nicht** und **Leer** in fast jedem Produktfilter und Seymour auf jeder Seite. Änderungen lassen sich klarer prüfen, und die Produktliste ist schneller.",
             "sections": [
               {
                 "kind": "new",
@@ -183,51 +365,118 @@
                     "text": "Das Dashboard ist neu gestaltet und bekommt eine eigene Seite. Alte Links funktionieren weiter.",
                     "items": [
                       "Sehen Sie auf einen Blick den Zustand Ihrer Produkte, was für 2BA bereit ist und die kritischsten Issues.",
-                      "Karten zeigen fehlende Übersetzungen, ablaufende Preise, ETIM-Änderungen und was letzte Nacht gelaufen ist.",
-                      "Ihre eigenen Blöcke stehen ebenfalls auf dem Dashboard."
+                      "Karten zeigen fehlende Übersetzungen, ablaufende Preise, ETIM-Änderungen, was letzte Nacht gelaufen ist und den Trend über 12 Wochen. Ein Filter wirkt auf alle.",
+                      {
+                        "title": "Ihre Blöcke.",
+                        "text": "Erstellen Sie einen eigenen Block aus einem Filter, teilen Sie ihn mit Ihrem Team und erhalten Sie einen Hinweis, wenn er einen Grenzwert überschreitet."
+                      }
                     ]
                   },
                   {
-                    "title": "Produktfilter",
+                    "title": "Produktliste und Filter",
                     "items": [
                       {
-                        "title": "Ist nicht.",
-                        "text": "Finden Sie die Produkte, die nicht passen, zum Beispiel alles außer einem Hersteller."
+                        "title": "Ist nicht und Leer.",
+                        "text": "Finden Sie alles außer einem Hersteller oder die Produkte, bei denen ein Wert fehlt. Beides funktioniert in fast jedem Filter."
                       },
                       {
-                        "title": "Leer.",
-                        "text": "Finden Sie die Produkte, bei denen ein Wert fehlt."
+                        "title": "In der Liste bearbeiten.",
+                        "text": "Bearbeiten Sie Ihre Felder direkt in der Liste, die ETIM-Klasse und eigene Klassen in einem Seitenbereich. Wechseln Sie mit Tab zwischen den Zellen und wählen Sie mit Umschalt+Klick einen Bereich von Zeilen aus."
                       },
-                      "Beides funktioniert für Suche, Codes, Issues, Lieferant, Hersteller, Marke, Gruppen, Kategorien, Auswahlen, die ETIM-Klasse und -Merkmale sowie eigene Klassen."
+                      {
+                        "title": "Suchen mit `*`.",
+                        "text": "Verwenden Sie einen Stern für den Teil eines Codes oder Wortes, den Sie nicht kennen. Auch Größen mit Schrägstrich wie `G1/2` werden gefunden."
+                      },
+                      "Die Liste lädt und sucht schneller. Spaltenköpfe, Seitenzahlen und die Produktspalte bleiben beim Scrollen sichtbar."
                     ]
                   },
                   {
-                    "title": "Preise mit Seymour",
-                    "text": "Wo Seymour eingeschaltet ist.",
+                    "title": "Anhänge",
                     "items": [
-                      "Seymour liest eine Preisdatei Ihres Lieferanten und ordnet sie Ihren Produkten zu.",
-                      "Prüfen Sie die vorbereiteten Preise auf einer Vorschauseite und verwenden Sie dann **Zu den Änderungen hinzufügen** oder aktualisieren Sie sie direkt, mit Rückgängig.",
-                      "Offene Vorbereitungen stehen unter Preislisten."
+                      {
+                        "title": "Neue Übersicht.",
+                        "text": "Zeigen Sie Ihre Anhänge je Anhang oder je Datei, mit Vorschaubildern, Filtern, gespeicherten Ansichten, eigenen Spalten und Aktionen für viele Anhänge auf einmal."
+                      },
+                      {
+                        "title": "Neuer Batch-Upload.",
+                        "text": "Legen Sie Ihre Dateien auf einer Seite ab. Skwirrel verknüpft sie über den Dateinamen mit Produkten."
+                      },
+                      "Geben Sie einem Anhang einen Status (Entwurf, aktiv oder abgelaufen) und einen Nachfolger.",
+                      "Ein Anhang ohne Titel bekommt jetzt einen erkennbaren Namen."
                     ]
                   },
                   {
-                    "title": "Neue Produktliste",
+                    "title": "Seymour AI",
+                    "text": "Wo Seymour eingeschaltet ist. Einige Teile werden gesondert eingeschaltet: Kontaktieren Sie uns, um zu beginnen.",
                     "items": [
-                      "Bearbeiten Sie die ETIM-Klasse und eigene Klassen in einem Seitenbereich, direkt aus der Liste.",
-                      "Spaltenköpfe und die Seitennavigation bleiben beim Scrollen sichtbar.",
-                      "Wechseln Sie mit Tab und Umschalt+Tab zwischen bearbeitbaren Zellen und wählen Sie mit Umschalt+Klick einen Bereich von Zeilen aus.",
-                      "Sortieren Sie nach der Kurzbeschreibung."
+                      {
+                        "title": "Auf jeder Seite.",
+                        "text": "Wählen Sie die linke oder rechte Ecke. Jeder Browser-Tab hat ein eigenes Gespräch."
+                      },
+                      {
+                        "title": "Vorschläge auf der Produktseite.",
+                        "text": "Seymour schlägt ETIM-Klassen und -Werte, Kategorien, Werte eigener Klassen, allgemeine Felder, Übersetzungen und SEO-Texte vor. Sie entscheiden, was übernommen wird."
+                      },
+                      {
+                        "title": "Preise.",
+                        "text": "Seymour liest eine Preisdatei Ihres Lieferanten und ordnet sie Ihren Produkten zu. Prüfen Sie die vorbereiteten Preise und verwenden Sie dann **Zu den Änderungen hinzufügen** oder aktualisieren Sie sie, mit Rückgängig."
+                      },
+                      {
+                        "title": "Viele Produkte auf einmal.",
+                        "text": "Lassen Sie Seymour Vorschläge für 50 Produkte auf einmal erstellen oder nachts an ETIM arbeiten. Die Ergebnisse der Nacht kommen als Änderungswünsche an."
+                      },
+                      "Wählen Sie den KI-Anbieter: OpenAI, Anthropic oder DeepSeek."
                     ]
                   },
                   {
-                    "title": "Profil und Navigation",
+                    "title": "Exportvorschau",
                     "items": [
-                      "Eine neue Profilseite für Ihre Daten, weitere E-Mail-Adressen und Telefonnummern, Ihr Passwort, aktive Sitzungen und Einstellungen.",
-                      "Zuletzt besuchte Seiten und letzte Suchen sind einen Klick entfernt.",
-                      "Meldungen zeigen, wie wichtig sie sind, können auf die betreffende Seite verlinken und lassen sich schließen.",
-                      "Neuigkeiten wie diese erreichen Sie jetzt sofort, ohne auf ein Update zu warten."
+                      "Ein neuer Tab auf der Produktseite zeigt das Produkt so, wie ein Export oder die Web API es schreibt, mit den Punkten, die Sie noch bearbeiten sollten.",
+                      "Eine Vorschau versendet nie etwas."
+                    ]
+                  },
+                  {
+                    "title": "Änderungen und Prüfung",
+                    "items": [
+                      "Jedes geänderte Feld hat eine eigene Zeile, markiert als neu, geändert oder gelöscht. In langen Texten sind nur die geänderten Wörter markiert.",
+                      "Sie sehen, wer jede Zeile wann hinzugefügt hat. Kann eine Änderung nicht angewendet werden, sagt Skwirrel, warum.",
+                      "**Zu den Änderungen hinzufügen** funktioniert jetzt auch auf den Tabs für MwSt., Preise, Gruppen, Rabatte, Zuschläge und weiteren Tabs eines Handelsartikels."
+                    ]
+                  },
+                  {
+                    "title": "Profil, Einstellungen und Navigation",
+                    "items": [
+                      "Eine neue Profilseite für Ihre Daten, Ihr Passwort, aktive Sitzungen, Einstellungen und Favoriten.",
+                      "Alle Einstellungsseiten sind neu gestaltet.",
+                      "Übersichtsseiten für das Menü, zuletzt besuchte Seiten und Ihre Merkliste sind einen Klick entfernt.",
+                      "Eine Glocke für Ihre Hinweise und für Neuigkeiten wie diese."
                     ]
                   }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Geändert",
+                "items": [
+                  "Die alte Produktliste gibt es nicht mehr. Alle arbeiten jetzt mit der neuen Liste.",
+                  "Der Daten-Mapper wurde entfernt. Er war standardmäßig ausgeschaltet, daher werden die meisten Teams nichts bemerken. Wörterbücher bleiben unverändert.",
+                  "Neue ETIM-Releases wie ETIM 11.0 erscheinen von selbst in Skwirrel, sobald sie veröffentlicht sind.",
+                  "Ein Upload mit Spalten, die Sie nicht ändern dürfen, nennt jetzt diese Spalten und lässt Sie ohne sie fortfahren.",
+                  "Die Anmeldung ist besser geschützt: Nach mehreren Fehlversuchen müssen Sie eine Weile warten. Rechte werden an mehr Stellen geprüft."
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Behoben",
+                "items": [
+                  "Offene Änderungen gehen nicht mehr verloren, wenn Sie **Zu den Änderungen hinzufügen** beim selben Produkt erneut verwenden.",
+                  "CSV-Dateien, die Excel unter Windows speichert, behalten ihre Akzente und Eurozeichen.",
+                  "Zu lange oder zu große Werte führen zu einer klaren Meldung statt zu einer Fehlerseite.",
+                  "Die Vorlage auf der Upload-Seite lässt sich wieder in Excel öffnen.",
+                  "Neue Exportprofile und neue Rollen lassen sich wieder speichern.",
+                  "Übersetzungen einer Kategorie lassen sich wieder hinzufügen, ändern und löschen.",
+                  "Produkte mit einem abgelaufenen Zertifikat werden wieder gemeldet.",
+                  "Bilder in den Listen werden nicht mehr als defekt angezeigt."
                 ]
               },
               {
@@ -243,6 +492,30 @@
                     [
                       "Web API v3",
                       "`rpc.discover` beschreibt jetzt auch, was jede Methode zurückgibt."
+                    ],
+                    [
+                      "Web API",
+                      "`_auth` in den Parametern wird akzeptiert, wie dokumentiert."
+                    ],
+                    [
+                      "Web API",
+                      "Eine Zahl, die nicht passt, oder Text, der kein gültiges UTF-8 ist, wird mit einem klaren Fehler abgelehnt."
+                    ],
+                    [
+                      "Web API v3",
+                      "Die ETIM-Schreibmethoden prüfen `etim_release` gegen die Releases, die Ihre Umgebung kennt."
+                    ],
+                    [
+                      "`getProducts`",
+                      "Der Filter `include_etim_releases` schränkt die ETIM-Daten jetzt wirklich ein."
+                    ],
+                    [
+                      "Web API v2",
+                      "Eine externe Produkt-ID, die eine vollständige UUID ist, wird nicht mehr abgeschnitten."
+                    ],
+                    [
+                      "Dateien",
+                      "Gemeinsame Caches speichern keine Dateien mehr: Jede Dateiantwort ist jetzt `private`."
                     ]
                   ]
                 }
@@ -250,8 +523,8 @@
             ]
           },
           "fr-FR": {
-            "title": "Un nouveau Data Dashboard, des filtres plus intelligents et les prix avec Seymour",
-            "intro": "Skwirrel 2.4.0 apporte un Data Dashboard repensé, **N'est pas** et **Vide** dans presque tous les filtres de produits, et des prix fournisseurs préparés par Seymour. La version ajoute aussi une page de profil et rend la nouvelle liste de produits plus rapide à utiliser.",
+            "title": "Un nouveau Data Dashboard, un nouvel aperçu des pièces jointes et plus d'aide de Seymour",
+            "intro": "Skwirrel 2.4.0 apporte un Data Dashboard repensé, un nouvel aperçu des pièces jointes, **N'est pas** et **Vide** dans presque tous les filtres de produits, et Seymour sur chaque page. La vérification des modifications est plus claire et la liste de produits plus rapide.",
             "sections": [
               {
                 "kind": "new",
@@ -262,51 +535,118 @@
                     "text": "Le tableau de bord est repensé et dispose de sa propre page. Les anciens liens fonctionnent toujours.",
                     "items": [
                       "Voyez d'un coup d'œil la santé de vos produits, ce qui est prêt pour 2BA et les problèmes les plus critiques.",
-                      "Des cartes montrent les traductions manquantes, les prix qui expirent, les changements ETIM et ce qui a tourné la nuit dernière.",
-                      "Vos propres blocs figurent aussi sur le tableau de bord."
+                      "Des cartes montrent les traductions manquantes, les prix qui expirent, les changements ETIM, ce qui a tourné la nuit dernière et la tendance sur 12 semaines. Un seul filtre agit sur toutes.",
+                      {
+                        "title": "Vos blocs.",
+                        "text": "Créez votre propre bloc à partir d'un filtre, partagez-le avec votre équipe et recevez une alerte lorsqu'il dépasse une limite."
+                      }
                     ]
                   },
                   {
-                    "title": "Filtres de produits",
+                    "title": "Liste de produits et filtres",
                     "items": [
                       {
-                        "title": "N'est pas.",
-                        "text": "Trouvez les produits qui ne correspondent pas, par exemple tout sauf un fabricant."
+                        "title": "N'est pas et Vide.",
+                        "text": "Trouvez tout sauf un fabricant, ou les produits auxquels il manque une valeur. Les deux fonctionnent dans presque tous les filtres."
                       },
                       {
-                        "title": "Vide.",
-                        "text": "Trouvez les produits auxquels il manque une valeur."
+                        "title": "Modifier dans la liste.",
+                        "text": "Modifiez vos champs directement dans la liste, avec la classe ETIM et les classes personnalisées dans un panneau latéral. Passez d'une cellule à l'autre avec Tab et sélectionnez une plage de lignes avec Maj+clic."
                       },
-                      "Les deux fonctionnent pour la recherche, les codes, les problèmes, le fournisseur, le fabricant, la marque, les groupes, les catégories, les sélections, la classe et les caractéristiques ETIM, et les classes personnalisées."
+                      {
+                        "title": "Rechercher avec `*`.",
+                        "text": "Utilisez une étoile pour la partie d'un code ou d'un mot que vous ne connaissez pas. Les dimensions avec une barre oblique, comme `G1/2`, sont aussi trouvées."
+                      },
+                      "La liste se charge et recherche plus vite. Les en-têtes de colonnes, les numéros de page et la colonne produit restent visibles pendant le défilement."
                     ]
                   },
                   {
-                    "title": "Les prix avec Seymour",
-                    "text": "Là où Seymour est activé.",
+                    "title": "Pièces jointes",
                     "items": [
-                      "Seymour lit un fichier de prix de votre fournisseur et le rapproche de vos produits.",
-                      "Vérifiez les prix préparés sur une page d'aperçu, puis utilisez **Ajouter aux modifications** ou mettez-les à jour directement, avec Annuler.",
-                      "Les préparations en cours figurent sous Listes de prix."
+                      {
+                        "title": "Nouvel aperçu.",
+                        "text": "Affichez vos pièces jointes par pièce jointe ou par fichier, avec des vignettes, des filtres, des vues enregistrées, vos propres colonnes et des actions sur plusieurs pièces jointes à la fois."
+                      },
+                      {
+                        "title": "Nouveau téléchargement par lot.",
+                        "text": "Déposez vos fichiers sur une seule page. Skwirrel les lie aux produits par nom de fichier."
+                      },
+                      "Donnez à une pièce jointe un statut (brouillon, actif ou expiré) et un successeur.",
+                      "Une pièce jointe sans titre reçoit désormais un nom reconnaissable."
                     ]
                   },
                   {
-                    "title": "Nouvelle liste de produits",
+                    "title": "Seymour AI",
+                    "text": "Là où Seymour est activé. Certaines parties s'activent séparément : contactez-nous pour commencer.",
                     "items": [
-                      "Modifiez la classe ETIM et les classes personnalisées dans un panneau latéral, directement depuis la liste.",
-                      "Les en-têtes de colonnes et la barre de pagination restent visibles pendant le défilement.",
-                      "Passez d'une cellule modifiable à l'autre avec Tab et Maj+Tab, et sélectionnez une plage de lignes avec Maj+clic.",
-                      "Triez sur la description courte."
+                      {
+                        "title": "Sur chaque page.",
+                        "text": "Choisissez le coin gauche ou droit. Chaque onglet du navigateur a sa propre conversation."
+                      },
+                      {
+                        "title": "Propositions sur la page produit.",
+                        "text": "Seymour propose des classes et valeurs ETIM, des catégories, des valeurs de classes personnalisées, des champs généraux, des traductions et des textes SEO. Vous décidez de ce qui est repris."
+                      },
+                      {
+                        "title": "Prix.",
+                        "text": "Seymour lit un fichier de prix de votre fournisseur et le rapproche de vos produits. Vérifiez les prix préparés, puis utilisez **Ajouter aux modifications** ou mettez-les à jour, avec Annuler."
+                      },
+                      {
+                        "title": "Plusieurs produits à la fois.",
+                        "text": "Laissez Seymour préparer des propositions pour 50 produits à la fois, ou travailler sur ETIM la nuit. Les résultats de la nuit arrivent sous forme de demandes de modification."
+                      },
+                      "Choisissez le fournisseur d'IA : OpenAI, Anthropic ou DeepSeek."
                     ]
                   },
                   {
-                    "title": "Profil et navigation",
+                    "title": "Aperçu de l'export",
                     "items": [
-                      "Une nouvelle page de profil pour vos coordonnées, des adresses e-mail et numéros de téléphone supplémentaires, votre mot de passe, vos sessions actives et vos préférences.",
-                      "Les pages récemment visitées et les recherches récentes sont à un clic.",
-                      "Les alertes indiquent leur importance, peuvent renvoyer vers la page concernée et peuvent être fermées.",
-                      "Les nouvelles comme celle-ci vous parviennent désormais en direct, sans attendre une mise à jour."
+                      "Un nouvel onglet sur la page produit montre le produit tel qu'un export ou la Web API l'écrirait, avec les points qui demandent encore une action.",
+                      "Un aperçu n'envoie jamais rien."
+                    ]
+                  },
+                  {
+                    "title": "Modifications et vérification",
+                    "items": [
+                      "Chaque champ modifié a sa propre ligne, marquée comme nouvelle, modifiée ou supprimée. Dans les textes longs, seuls les mots modifiés sont marqués.",
+                      "Vous voyez qui a ajouté chaque ligne et quand. Si une modification ne peut pas être appliquée, Skwirrel en indique la raison.",
+                      "**Ajouter aux modifications** fonctionne désormais aussi sur les onglets TVA, prix, groupes, remises, suppléments et d'autres onglets d'un article de commerce."
+                    ]
+                  },
+                  {
+                    "title": "Profil, paramètres et navigation",
+                    "items": [
+                      "Une nouvelle page de profil pour vos coordonnées, votre mot de passe, vos sessions actives, vos préférences et vos favoris.",
+                      "Toutes les pages de paramètres sont repensées.",
+                      "Des pages d'aperçu pour le menu, les pages récentes et votre sélection sont à un clic.",
+                      "Une seule cloche pour vos alertes et pour les nouvelles comme celle-ci."
                     ]
                   }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Modifié",
+                "items": [
+                  "L'ancienne liste de produits a disparu. Tout le monde travaille désormais avec la nouvelle liste.",
+                  "Le cartographe de données a été retiré. Il était désactivé par défaut, la plupart des équipes ne le remarqueront donc pas. Les dictionnaires restent inchangés.",
+                  "Les nouvelles versions d'ETIM, comme ETIM 11.0, apparaissent d'elles-mêmes dans Skwirrel dès leur publication.",
+                  "Un chargement avec des colonnes que vous ne pouvez pas modifier indique désormais ces colonnes et vous permet de continuer sans elles.",
+                  "La connexion est mieux protégée : après plusieurs tentatives échouées, vous devez patienter un moment. Les droits sont vérifiés à davantage d'endroits."
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Corrigé",
+                "items": [
+                  "Les modifications en attente ne sont plus perdues lorsque vous utilisez à nouveau **Ajouter aux modifications** sur le même produit.",
+                  "Les fichiers CSV enregistrés par Excel sous Windows conservent leurs accents et leurs symboles euro.",
+                  "Les valeurs trop longues ou trop grandes donnent un message clair au lieu d'une page d'erreur.",
+                  "Le modèle de la page de chargement s'ouvre à nouveau dans Excel.",
+                  "Les nouveaux profils d'export et les nouveaux rôles peuvent à nouveau être enregistrés.",
+                  "Les traductions d'une catégorie peuvent à nouveau être ajoutées, modifiées et supprimées.",
+                  "Les produits dont un certificat a expiré sont à nouveau signalés.",
+                  "Les images des listes ne s'affichent plus comme des images cassées."
                 ]
               },
               {
@@ -322,6 +662,30 @@
                     [
                       "Web API v3",
                       "`rpc.discover` décrit désormais aussi ce que renvoie chaque méthode."
+                    ],
+                    [
+                      "Web API",
+                      "`_auth` dans les paramètres est accepté, comme documenté."
+                    ],
+                    [
+                      "Web API",
+                      "Un nombre hors limites, ou un texte qui n'est pas en UTF-8 valide, est refusé avec une erreur claire."
+                    ],
+                    [
+                      "Web API v3",
+                      "Les méthodes d'écriture ETIM vérifient `etim_release` par rapport aux versions connues de votre environnement."
+                    ],
+                    [
+                      "`getProducts`",
+                      "Le filtre `include_etim_releases` limite désormais réellement les données ETIM."
+                    ],
+                    [
+                      "Web API v2",
+                      "Un identifiant produit externe qui est un UUID complet n'est plus tronqué."
+                    ],
+                    [
+                      "Fichiers",
+                      "Les caches partagés ne conservent plus les fichiers : chaque réponse de fichier est désormais `private`."
                     ]
                   ]
                 }

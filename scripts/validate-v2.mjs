@@ -18,10 +18,11 @@ const TIMESTAMP = /^([0-9]{4})-([0-9]{2})-([0-9]{2})T([0-9]{2}):([0-9]{2}):([0-9
 const DATE = /^([0-9]{4})-([0-9]{2})-([0-9]{2})$/;
 const VERSION = /^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$/;
 const ICON = /^ph-[a-z0-9-]+$/;
-const KIND_ORDER = ['action', 'new', 'fixed', 'integrators'];
+const KIND_ORDER = ['action', 'new', 'changed', 'fixed', 'integrators'];
 const KINDS = {
 	action: {release: true, fields: ['items'], check: (s, at) => need(s, 'items', at)},
 	new: {release: true, fields: ['groups'], check: (s, at) => need(s, 'groups', at)},
+	changed: {release: true, fields: ['items'], check: (s, at) => need(s, 'items', at)},
 	fixed: {release: true, fields: ['items', 'groups'], check: (s, at) => {
 		if (('items' in s) === ('groups' in s)) error(at, 'needs exactly one of items or groups');
 	}},
@@ -216,7 +217,7 @@ function locales(map, at, release) {
 		texts.sections.forEach((s, i) => section(s, `${lat}.sections[${i}]`, release));
 		if (release && 'en-GB' === locale) {
 			const order = texts.sections.map((s) => KIND_ORDER.indexOf(s?.kind));
-			if (order.some((v, i) => i > 0 && v <= order[i - 1])) warn(lat, 'release sections should be in the order action, new, fixed, integrators, each at most once');
+			if (order.some((v, i) => i > 0 && v <= order[i - 1])) warn(lat, 'release sections should be in the order action, new, changed, fixed, integrators, each at most once');
 		}
 	}
 	if (isObject(map['en-GB'])) {

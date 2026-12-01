@@ -175,7 +175,7 @@
                 "items": [
                   "The old product list is gone. Everyone now works with the new list.",
                   "The Data mapper is removed. It was switched off by default, so most teams will not notice. Dictionaries stay as they are.",
-                  "With 2.4.0, Skwirrel is ready for ETIM 11.0. It appears automatically as soon as we turn it on for everyone. Later ETIM releases will follow in the same way.",
+                  "With 2.4.0, Skwirrel is ready for ETIM 11.0. It appears automatically as soon as we turn it on.",
                   "An upload with columns you may not change now names those columns and lets you continue without them.",
                   "Logins are better protected: after several failed attempts you have to wait a while. Access rights are checked in more places."
                 ]
@@ -206,7 +206,7 @@
                   "rows": [
                     [
                       "ETIM 11.0",
-                      "ETIM 11.0 is released, and with 2.4.0 Skwirrel is ready for it. It appears automatically as soon as we turn it on for everyone, also in `getEtimReleases` and in `etim_release`. You do not have to switch anything on. Read the list from `getEtimReleases` instead of keeping a fixed one."
+                      "With 2.4.0, Skwirrel is ready for ETIM 11.0. It appears automatically as soon as we turn it on. The list is in `getEtimReleases`."
                     ],
                     [
                       "Web API v3",
@@ -408,7 +408,7 @@
                 "items": [
                   "De oude productlijst is weg. Iedereen werkt nu met de nieuwe lijst.",
                   "De Datamapper is verwijderd. Die stond standaard uit, dus de meeste teams merken er niets van. Woordenboeken blijven zoals ze waren.",
-                  "Met 2.4.0 is Skwirrel klaar voor ETIM 11.0. Het verschijnt automatisch zodra we het voor iedereen aanzetten. Latere ETIM-releases volgen op dezelfde manier.",
+                  "Met 2.4.0 is Skwirrel klaar voor ETIM 11.0. Het verschijnt automatisch zodra we het aanzetten.",
                   "Een upload met kolommen die je niet mag wijzigen noemt nu die kolommen en laat je zonder die kolommen doorgaan.",
                   "Inloggen is beter beschermd: na meerdere mislukte pogingen moet je even wachten. Rechten worden op meer plekken gecontroleerd."
                 ]
@@ -439,7 +439,7 @@
                   "rows": [
                     [
                       "ETIM 11.0",
-                      "ETIM 11.0 is uitgebracht, en met 2.4.0 is Skwirrel er klaar voor. Het verschijnt automatisch zodra we het voor iedereen aanzetten, ook in `getEtimReleases` en in `etim_release`. Je hoeft zelf niets aan te zetten. Lees de lijst uit `getEtimReleases` in plaats van een vaste lijst bij te houden."
+                      "Met 2.4.0 is Skwirrel klaar voor ETIM 11.0. Het verschijnt automatisch zodra we het aanzetten. De lijst staat in `getEtimReleases`."
                     ],
                     [
                       "Web API v3",
@@ -641,7 +641,7 @@
                 "items": [
                   "Die alte Produktliste gibt es nicht mehr. Alle arbeiten jetzt mit der neuen Liste.",
                   "Der Daten-Mapper wurde entfernt. Er war standardmäßig ausgeschaltet, daher werden die meisten Teams nichts bemerken. Wörterbücher bleiben unverändert.",
-                  "Mit 2.4.0 ist Skwirrel bereit für ETIM 11.0. Es erscheint automatisch, sobald wir es für alle einschalten. Spätere ETIM-Releases folgen auf dieselbe Weise.",
+                  "Mit 2.4.0 ist Skwirrel bereit für ETIM 11.0. Es erscheint automatisch, sobald wir es einschalten.",
                   "Ein Upload mit Spalten, die Sie nicht ändern dürfen, nennt jetzt diese Spalten und lässt Sie ohne sie fortfahren.",
                   "Die Anmeldung ist besser geschützt: Nach mehreren Fehlversuchen müssen Sie eine Weile warten. Rechte werden an mehr Stellen geprüft."
                 ]
@@ -672,7 +672,7 @@
                   "rows": [
                     [
                       "ETIM 11.0",
-                      "ETIM 11.0 ist veröffentlicht, und mit 2.4.0 ist Skwirrel dafür bereit. Es erscheint automatisch, sobald wir es für alle einschalten, auch in `getEtimReleases` und in `etim_release`. Sie müssen selbst nichts einschalten. Lesen Sie die Liste aus `getEtimReleases`, statt eine feste Liste zu pflegen."
+                      "Mit 2.4.0 ist Skwirrel bereit für ETIM 11.0. Es erscheint automatisch, sobald wir es einschalten. Die Liste steht in `getEtimReleases`."
                     ],
                     [
                       "Web API v3",
@@ -874,7 +874,7 @@
                 "items": [
                   "L'ancienne liste de produits a disparu. Tout le monde travaille désormais avec la nouvelle liste.",
                   "Le cartographe de données a été retiré. Il était désactivé par défaut, la plupart des équipes ne le remarqueront donc pas. Les dictionnaires restent inchangés.",
-                  "Avec 2.4.0, Skwirrel est prêt pour ETIM 11.0. Il apparaît automatiquement dès que nous l'activons pour tous. Les versions ETIM suivantes arriveront de la même manière.",
+                  "Avec 2.4.0, Skwirrel est prêt pour ETIM 11.0. Il apparaît automatiquement dès que nous l'activons.",
                   "Un chargement avec des colonnes que vous ne pouvez pas modifier indique désormais ces colonnes et vous permet de continuer sans elles.",
                   "La connexion est mieux protégée : après plusieurs tentatives échouées, vous devez patienter un moment. Les droits sont vérifiés à davantage d'endroits."
                 ]
@@ -905,7 +905,7 @@
                   "rows": [
                     [
                       "ETIM 11.0",
-                      "ETIM 11.0 est publié, et avec 2.4.0 Skwirrel est prêt. Il apparaît automatiquement dès que nous l'activons pour tous, y compris dans `getEtimReleases` et dans `etim_release`. Vous n'avez rien à activer vous-même. Lisez la liste dans `getEtimReleases` au lieu de tenir une liste fixe."
+                      "Avec 2.4.0, Skwirrel est prêt pour ETIM 11.0. Il apparaît automatiquement dès que nous l'activons. La liste se trouve dans `getEtimReleases`."
                     ],
                     [
                       "Web API v3",

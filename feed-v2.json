@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-01T10:40:00Z",
+  "updatedAt": "2026-12-01T12:05:00Z",
   "announcements": [
     {
       "id": "release-2.4.0",
       "type": "upcoming",
       "publishedAt": "2026-11-03T00:00:00Z",
-      "revision": 3,
+      "revision": 4,
       "releaseNotes": {
         "version": "2.4.0",
         "status": "upcoming",
@@ -18,19 +18,19 @@
             "sections": [
               {
                 "kind": "action",
-                "heading": "Action needed",
+                "heading": "Prepare for a future release",
                 "items": [
                   {
                     "title": "Does another system fetch images or attachments from Skwirrel, such as a webshop?",
-                    "text": "From 2.4.0 it must send its API token in a header, and its web service client needs the right *May fetch files*. Clients that may already read products or attachments get this right with the update. Ask the people who built the connection to check this before the update."
+                    "text": "Nothing changes in 2.4.0. In a future release it must send its API token in a header, and its web service client needs a new right to fetch files. Clients that may already read products or attachments will get it with that update. Please inform the people who built the connection now."
                   },
                   {
                     "title": "Do you send exports with links to files in Skwirrel?",
-                    "text": "Those links open only for people who are logged in and for systems that send a token. This also goes for exports and catalogues you sent earlier. Links to files on other websites keep working. Not sure what this means for you? Contact us."
+                    "text": "Nothing changes in 2.4.0. In a future release the links in new exports work for a limited time, and you set that per export profile. We will tell you more with that release."
                   },
                   {
                     "title": "Do you use web publications?",
-                    "text": "A publication always needs a username and password. Set one for every publication that has none yet; until then nobody can open it."
+                    "text": "In a future release every publication needs a username and password. You can set them now."
                   }
                 ]
               },
@@ -235,10 +235,6 @@
                     [
                       "Files",
                       "Shared caches no longer keep files: every file response is now `private`."
-                    ],
-                    [
-                      "Files",
-                      "Addresses of files in Skwirrel, such as `source_url` of an attachment, need a token in a header (`Authorization: Bearer` or `X-Skwirrel-Api-Token`) and the right *May fetch files*. Each fetch counts as one call."
                     ]
                   ]
                 }
@@ -251,19 +247,19 @@
             "sections": [
               {
                 "kind": "action",
-                "heading": "Actie nodig",
+                "heading": "Bereid je voor op een toekomstige release",
                 "items": [
                   {
                     "title": "Haalt een ander systeem afbeeldingen of bijlagen uit Skwirrel op, zoals een webshop?",
-                    "text": "Vanaf 2.4.0 moet dat systeem zijn API-token meesturen in een header, en de webserviceclient heeft het recht *Mag bestanden ophalen* nodig. Clients die nu al producten of bijlagen mogen lezen, krijgen dat recht met de update. Vraag de bouwers van de koppeling om dit vóór de update te controleren."
+                    "text": "In 2.4.0 verandert er niets. In een toekomstige release moet dat systeem zijn API-token meesturen in een header, en de webserviceclient heeft een nieuw recht nodig om bestanden op te halen. Clients die nu al producten of bijlagen mogen lezen, krijgen dat met die update. Laat het de bouwers van de koppeling nu alvast weten."
                   },
                   {
                     "title": "Verstuur je exports met links naar bestanden in Skwirrel?",
-                    "text": "Die links openen alleen voor mensen die zijn ingelogd en voor systemen die een token meesturen. Dat geldt ook voor exports en catalogi die je eerder hebt verstuurd. Links naar bestanden op andere websites blijven werken. Weet je niet wat dit voor jou betekent? Neem contact met ons op."
+                    "text": "In 2.4.0 verandert er niets. In een toekomstige release werken de links in nieuwe exports een beperkte tijd, en dat stel je per exportprofiel in. We vertellen meer bij die release."
                   },
                   {
                     "title": "Gebruik je webpublicaties?",
-                    "text": "Een publicatie heeft altijd een gebruikersnaam en wachtwoord nodig. Stel die in voor elke publicatie die ze nog niet heeft; tot die tijd kan niemand hem openen."
+                    "text": "In een toekomstige release heeft elke publicatie een gebruikersnaam en wachtwoord nodig. Je kunt die nu al instellen."
                   }
                 ]
               },
@@ -468,10 +464,6 @@
                     [
                       "Bestanden",
                       "Gedeelde caches bewaren geen bestanden meer: elk bestandsantwoord is nu `private`."
-                    ],
-                    [
-                      "Bestanden",
-                      "Adressen van bestanden in Skwirrel, zoals `source_url` van een bijlage, vragen een token in een header (`Authorization: Bearer` of `X-Skwirrel-Api-Token`) en het recht *Mag bestanden ophalen*. Elke keer ophalen telt als één aanroep."
                     ]
                   ]
                 }
@@ -484,19 +476,19 @@
             "sections": [
               {
                 "kind": "action",
-                "heading": "Handlung erforderlich",
+                "heading": "Bereiten Sie sich auf ein zukünftiges Release vor",
                 "items": [
                   {
                     "title": "Ruft ein anderes System Bilder oder Anhänge aus Skwirrel ab, zum Beispiel ein Webshop?",
-                    "text": "Ab 2.4.0 muss es sein API-Token in einem Header senden, und der Webdienst-Kunde braucht das Recht *Darf Dateien abrufen*. Kunden, die bereits Produkte oder Anhänge lesen dürfen, erhalten dieses Recht mit dem Update. Bitten Sie die Entwickler der Anbindung, dies vor dem Update zu prüfen."
+                    "text": "In 2.4.0 ändert sich nichts. In einem zukünftigen Release muss es sein API-Token in einem Header senden, und der Webdienst-Kunde braucht ein neues Recht zum Abrufen von Dateien. Kunden, die bereits Produkte oder Anhänge lesen dürfen, erhalten es mit diesem Update. Bitte informieren Sie die Entwickler der Anbindung schon jetzt."
                   },
                   {
                     "title": "Versenden Sie Exporte mit Links zu Dateien in Skwirrel?",
-                    "text": "Diese Links öffnen sich nur für angemeldete Personen und für Systeme, die ein Token senden. Das gilt auch für Exporte und Kataloge, die Sie früher versendet haben. Links zu Dateien auf anderen Websites funktionieren weiter. Sie sind nicht sicher, was das für Sie bedeutet? Kontaktieren Sie uns."
+                    "text": "In 2.4.0 ändert sich nichts. In einem zukünftigen Release funktionieren die Links in neuen Exporten für eine begrenzte Zeit, die Sie je Exportprofil festlegen. Mehr dazu mit diesem Release."
                   },
                   {
                     "title": "Verwenden Sie Web-Publikationen?",
-                    "text": "Eine Publikation braucht immer einen Benutzernamen und ein Passwort. Legen Sie diese für jede Publikation fest, die noch keine hat; bis dahin kann niemand sie öffnen."
+                    "text": "In einem zukünftigen Release braucht jede Publikation einen Benutzernamen und ein Passwort. Sie können diese schon jetzt festlegen."
                   }
                 ]
               },
@@ -701,10 +693,6 @@
                     [
                       "Dateien",
                       "Gemeinsame Caches speichern keine Dateien mehr: Jede Dateiantwort ist jetzt `private`."
-                    ],
-                    [
-                      "Dateien",
-                      "Adressen von Dateien in Skwirrel, zum Beispiel `source_url` eines Anhangs, benötigen ein Token in einem Header (`Authorization: Bearer` oder `X-Skwirrel-Api-Token`) und das Recht *Darf Dateien abrufen*. Jeder Abruf zählt als ein Aufruf."
                     ]
                   ]
                 }
@@ -717,19 +705,19 @@
             "sections": [
               {
                 "kind": "action",
-                "heading": "Action requise",
+                "heading": "Préparez-vous à une version ultérieure",
                 "items": [
                   {
                     "title": "Un autre système récupère-t-il des images ou des pièces jointes dans Skwirrel, par exemple une boutique en ligne ?",
-                    "text": "À partir de 2.4.0, il doit envoyer son jeton API dans un en-tête, et son client de services web a besoin du droit *Peut récupérer des fichiers*. Les clients qui peuvent déjà lire les produits ou les pièces jointes reçoivent ce droit avec la mise à jour. Demandez aux personnes qui ont réalisé la connexion de le vérifier avant la mise à jour."
+                    "text": "Rien ne change dans 2.4.0. Dans une version ultérieure, il doit envoyer son jeton API dans un en-tête, et son client de services web a besoin d'un nouveau droit pour récupérer des fichiers. Les clients qui peuvent déjà lire les produits ou les pièces jointes le recevront avec cette mise à jour. Informez dès maintenant les personnes qui ont réalisé la connexion."
                   },
                   {
                     "title": "Envoyez-vous des exports avec des liens vers des fichiers dans Skwirrel ?",
-                    "text": "Ces liens ne s'ouvrent que pour les personnes connectées et pour les systèmes qui envoient un jeton. Cela vaut aussi pour les exports et catalogues envoyés auparavant. Les liens vers des fichiers sur d'autres sites continuent de fonctionner. Vous ne savez pas ce que cela change pour vous ? Contactez-nous."
+                    "text": "Rien ne change dans 2.4.0. Dans une version ultérieure, les liens des nouveaux exports fonctionnent pendant une durée limitée, que vous définissez par profil d'export. Nous en dirons plus avec cette version."
                   },
                   {
                     "title": "Utilisez-vous des publications web ?",
-                    "text": "Une publication a toujours besoin d'un nom d'utilisateur et d'un mot de passe. Définissez-les pour chaque publication qui n'en a pas encore ; d'ici là, personne ne peut l'ouvrir."
+                    "text": "Dans une version ultérieure, chaque publication a besoin d'un nom d'utilisateur et d'un mot de passe. Vous pouvez déjà les définir."
                   }
                 ]
               },
@@ -934,10 +922,6 @@
                     [
                       "Fichiers",
                       "Les caches partagés ne conservent plus les fichiers : chaque réponse de fichier est désormais `private`."
-                    ],
-                    [
-                      "Fichiers",
-                      "Les adresses des fichiers dans Skwirrel, comme `source_url` d'une pièce jointe, exigent un jeton dans un en-tête (`Authorization: Bearer` ou `X-Skwirrel-Api-Token`) et le droit *Peut récupérer des fichiers*. Chaque récupération compte comme un appel."
                     ]
                   ]
                 }

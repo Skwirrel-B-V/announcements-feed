@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-30T14:00:00Z",
+  "updatedAt": "2026-12-01T10:40:00Z",
   "announcements": [
     {
       "id": "release-2.4.0",
       "type": "upcoming",
       "publishedAt": "2026-11-03T00:00:00Z",
-      "revision": 2,
+      "revision": 3,
       "releaseNotes": {
         "version": "2.4.0",
         "status": "upcoming",
@@ -14,8 +14,26 @@
         "locales": {
           "en-GB": {
             "title": "A new Data Dashboard, a new attachment overview and more help from Seymour",
-            "intro": "Skwirrel 2.4.0 brings a redesigned Data Dashboard, a new attachment overview, **Is not** and **Empty** in almost every product filter, and Seymour on every page. Reviewing changes is clearer, and the product list is faster.",
+            "intro": "Skwirrel 2.4.0 brings a redesigned Data Dashboard and settings, a new attachment overview, **Is not** and **Empty** in almost every product filter, and Seymour on every page. Reviewing changes is clearer, and the product list is faster.",
             "sections": [
+              {
+                "kind": "action",
+                "heading": "Action needed",
+                "items": [
+                  {
+                    "title": "Does another system fetch images or attachments from Skwirrel, such as a webshop?",
+                    "text": "From 2.4.0 it must send its API token in a header, and its web service client needs the right *May fetch files*. Clients that may already read products or attachments get this right with the update. Ask the people who built the connection to check this before the update."
+                  },
+                  {
+                    "title": "Do you send exports with links to files in Skwirrel?",
+                    "text": "Those links open only for people who are logged in and for systems that send a token. This also goes for exports and catalogues you sent earlier. Links to files on other websites keep working. Not sure what this means for you? Contact us."
+                  },
+                  {
+                    "title": "Do you use web publications?",
+                    "text": "A publication always needs a username and password. Set one for every publication that has none yet; until then nobody can open it."
+                  }
+                ]
+              },
               {
                 "kind": "new",
                 "heading": "New",
@@ -29,7 +47,9 @@
                       {
                         "title": "Your blocks.",
                         "text": "Make your own block from a filter, share it with your team and get an alert when it passes a limit."
-                      }
+                      },
+                      "Ask Seymour about an issue, and recalculate the figures when you want.",
+                      "A banner tells you when an important night job failed."
                     ]
                   },
                   {
@@ -47,7 +67,9 @@
                         "title": "Search with `*`.",
                         "text": "Use a star for the part of a code or word you do not know. Sizes with a slash, such as `G1/2`, are found too."
                       },
-                      "The list loads and searches faster. Column headers, page numbers and the product column stay in view while you scroll."
+                      "The list loads and searches faster. Column headers, page numbers and the product column stay in view while you scroll.",
+                      "A badge shows which products have changes waiting for approval, for everyone who sees the list.",
+                      "Show up to 500 products per page."
                     ]
                   },
                   {
@@ -62,7 +84,9 @@
                         "text": "Drop your files on one page. Skwirrel links them to products by file name."
                       },
                       "Give an attachment a status (concept, active or expired) and a successor.",
-                      "An attachment without a title now gets a name you recognise."
+                      "An attachment without a title now gets a name you recognise.",
+                      "Sort on the columns, choose how many you see per page, select all results at once and unfold the products an attachment is on.",
+                      "Check whether the link of an attachment still works, and duplicate an attachment."
                     ]
                   },
                   {
@@ -85,7 +109,13 @@
                         "title": "Many products at once.",
                         "text": "Let Seymour prepare proposals for 50 products at a time, or work on ETIM at night. The results of the night come in as change requests."
                       },
-                      "Choose the AI provider: OpenAI, Anthropic or DeepSeek."
+                      "Choose the AI provider: OpenAI, Anthropic or DeepSeek.",
+                      {
+                        "title": "ETIM.",
+                        "text": "Seymour marks ETIM values that look wrong. With a 2BA account, 2BA is a second source next to your own documents."
+                      },
+                      "Attach up to five files to a conversation.",
+                      "See what each answer costs, with limits on what the night may spend."
                     ]
                   },
                   {
@@ -100,16 +130,41 @@
                     "items": [
                       "Every changed field has its own line, marked New, Changed or Deleted. In long texts only the changed words are marked.",
                       "You see who added each line and when. If a change cannot be applied, Skwirrel says why.",
-                      "**Add to changes** now also works on the VAT, prices, groups, discounts, charges and other tabs of a trade item."
+                      "**Add to changes** now also works on the VAT, prices, groups, discounts, charges and other tabs of a trade item.",
+                      "**Accept** and **Reject** stay in view, and you select or unselect all lines at once."
                     ]
                   },
                   {
-                    "title": "Profile, settings and navigation",
+                    "title": "Redesigned settings",
                     "items": [
-                      "A new profile page for your details, password, active sessions, preferences and favourites.",
-                      "All settings pages are redesigned.",
-                      "Overview pages for the menu, recent pages and your shortlist are one click away.",
-                      "One bell for your alerts and for news like this."
+                      "One side menu for all settings, with the fields in clear panels.",
+                      "The save bar stays in view, and every save or error is confirmed with a message.",
+                      "Deleting always asks first.",
+                      "Languages, package types and VAT regions turn on with a switch, and you drag lists into order.",
+                      "Issue labels have ready colour pairs, and you drop your logo on the page to upload it."
+                    ]
+                  },
+                  {
+                    "title": "Profile and login",
+                    "items": [
+                      "A new profile page for your details, email address, extra addresses and phone numbers, password, preferences and favourites.",
+                      "See where you are logged in, and log out one session or all others.",
+                      {
+                        "title": "Forgot password",
+                        "text": "also works with your username, and the login pages show your own logo."
+                      },
+                      {
+                        "title": "Coming: multi-factor login.",
+                        "text": "The profile already shows the methods, such as an authenticator app. Turning them on comes in a later release."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Navigation",
+                    "items": [
+                      "Overview pages for the menu, with quick links, a create button and favourites you star yourself.",
+                      "Your recent pages and your shortlist open from every page.",
+                      "One bell for your alerts and for news like this. An alert shows how important it is and can link to the page it is about."
                     ]
                   }
                 ]
@@ -120,7 +175,7 @@
                 "items": [
                   "The old product list is gone. Everyone now works with the new list.",
                   "The Data mapper is removed. It was switched off by default, so most teams will not notice. Dictionaries stay as they are.",
-                  "New ETIM releases, such as ETIM 11.0, appear in Skwirrel by themselves once they are published.",
+                  "With 2.4.0, Skwirrel is ready for ETIM 11.0. It appears automatically as soon as we turn it on.",
                   "An upload with columns you may not change now names those columns and lets you continue without them.",
                   "Logins are better protected: after several failed attempts you have to wait a while. Access rights are checked in more places."
                 ]
@@ -150,6 +205,10 @@
                   ],
                   "rows": [
                     [
+                      "ETIM 11.0",
+                      "With 2.4.0, Skwirrel is ready for ETIM 11.0. It appears automatically as soon as we turn it on. The list is in `getEtimReleases`."
+                    ],
+                    [
                       "Web API v3",
                       "`rpc.discover` now also describes what each method returns."
                     ],
@@ -176,6 +235,10 @@
                     [
                       "Files",
                       "Shared caches no longer keep files: every file response is now `private`."
+                    ],
+                    [
+                      "Files",
+                      "Addresses of files in Skwirrel, such as `source_url` of an attachment, need a token in a header (`Authorization: Bearer` or `X-Skwirrel-Api-Token`) and the right *May fetch files*. Each fetch counts as one call."
                     ]
                   ]
                 }
@@ -184,8 +247,26 @@
           },
           "nl-NL": {
             "title": "Een nieuw Data Dashboard, een nieuw bijlagenoverzicht en meer hulp van Seymour",
-            "intro": "Skwirrel 2.4.0 brengt een vernieuwd Data Dashboard, een nieuw bijlagenoverzicht, **Is niet** en **Leeg** in bijna elk productfilter, en Seymour op elke pagina. Wijzigingen beoordelen is duidelijker en de productlijst is sneller.",
+            "intro": "Skwirrel 2.4.0 brengt een vernieuwd Data Dashboard en vernieuwde instellingen, een nieuw bijlagenoverzicht, **Is niet** en **Leeg** in bijna elk productfilter, en Seymour op elke pagina. Wijzigingen beoordelen is duidelijker en de productlijst is sneller.",
             "sections": [
+              {
+                "kind": "action",
+                "heading": "Actie nodig",
+                "items": [
+                  {
+                    "title": "Haalt een ander systeem afbeeldingen of bijlagen uit Skwirrel op, zoals een webshop?",
+                    "text": "Vanaf 2.4.0 moet dat systeem zijn API-token meesturen in een header, en de webserviceclient heeft het recht *Mag bestanden ophalen* nodig. Clients die nu al producten of bijlagen mogen lezen, krijgen dat recht met de update. Vraag de bouwers van de koppeling om dit vóór de update te controleren."
+                  },
+                  {
+                    "title": "Verstuur je exports met links naar bestanden in Skwirrel?",
+                    "text": "Die links openen alleen voor mensen die zijn ingelogd en voor systemen die een token meesturen. Dat geldt ook voor exports en catalogi die je eerder hebt verstuurd. Links naar bestanden op andere websites blijven werken. Weet je niet wat dit voor jou betekent? Neem contact met ons op."
+                  },
+                  {
+                    "title": "Gebruik je webpublicaties?",
+                    "text": "Een publicatie heeft altijd een gebruikersnaam en wachtwoord nodig. Stel die in voor elke publicatie die ze nog niet heeft; tot die tijd kan niemand hem openen."
+                  }
+                ]
+              },
               {
                 "kind": "new",
                 "heading": "Nieuw",
@@ -199,7 +280,9 @@
                       {
                         "title": "Jouw blokken.",
                         "text": "Maak je eigen blok van een filter, deel het met je team en krijg een waarschuwing als het een grens passeert."
-                      }
+                      },
+                      "Vraag Seymour over een issue, en bereken de cijfers opnieuw wanneer je wilt.",
+                      "Een melding vertelt je wanneer een belangrijke nachttaak is mislukt."
                     ]
                   },
                   {
@@ -217,7 +300,9 @@
                         "title": "Zoeken met `*`.",
                         "text": "Gebruik een sterretje voor het deel van een code of woord dat je niet weet. Maten met een schuine streep, zoals `G1/2`, worden ook gevonden."
                       },
-                      "De lijst laadt en zoekt sneller. Kolomkoppen, paginanummers en de productkolom blijven in beeld terwijl je scrolt."
+                      "De lijst laadt en zoekt sneller. Kolomkoppen, paginanummers en de productkolom blijven in beeld terwijl je scrolt.",
+                      "Een label toont welke producten wijzigingen hebben die op goedkeuring wachten, voor iedereen die de lijst ziet.",
+                      "Toon tot 500 producten per pagina."
                     ]
                   },
                   {
@@ -232,7 +317,9 @@
                         "text": "Zet je bestanden op één pagina neer. Skwirrel koppelt ze via de bestandsnaam aan producten."
                       },
                       "Geef een bijlage een status (concept, actief of verlopen) en een opvolger.",
-                      "Een bijlage zonder titel krijgt nu een herkenbare naam."
+                      "Een bijlage zonder titel krijgt nu een herkenbare naam.",
+                      "Sorteer op de kolommen, kies hoeveel je per pagina ziet, selecteer alle resultaten tegelijk en klap de producten van een bijlage uit.",
+                      "Controleer of de link van een bijlage nog werkt, en dupliceer een bijlage."
                     ]
                   },
                   {
@@ -255,7 +342,13 @@
                         "title": "Veel producten tegelijk.",
                         "text": "Laat Seymour voorstellen maken voor 50 producten tegelijk, of 's nachts aan ETIM werken. De resultaten van de nacht komen binnen als wijzigingsverzoeken."
                       },
-                      "Kies de AI-aanbieder: OpenAI, Anthropic of DeepSeek."
+                      "Kies de AI-aanbieder: OpenAI, Anthropic of DeepSeek.",
+                      {
+                        "title": "ETIM.",
+                        "text": "Seymour markeert ETIM-waarden die er verkeerd uitzien. Met een 2BA-account is 2BA een tweede bron naast je eigen documenten."
+                      },
+                      "Voeg tot vijf bestanden toe aan een gesprek.",
+                      "Zie wat elk antwoord kost, met grenzen aan wat de nacht mag uitgeven."
                     ]
                   },
                   {
@@ -270,16 +363,41 @@
                     "items": [
                       "Elk gewijzigd veld heeft een eigen regel, gemarkeerd als nieuw, gewijzigd of verwijderd. In lange teksten zijn alleen de gewijzigde woorden gemarkeerd.",
                       "Je ziet wie elke regel heeft toegevoegd en wanneer. Kan een wijziging niet worden doorgevoerd, dan zegt Skwirrel waarom.",
-                      "**Toevoegen aan wijzigingen** werkt nu ook op de tabbladen btw, prijzen, groepen, kortingen, toeslagen en andere tabbladen van een handelsartikel."
+                      "**Toevoegen aan wijzigingen** werkt nu ook op de tabbladen btw, prijzen, groepen, kortingen, toeslagen en andere tabbladen van een handelsartikel.",
+                      "**Accepteren** en **Afwijzen** blijven in beeld, en je selecteert of deselecteert alle regels tegelijk."
                     ]
                   },
                   {
-                    "title": "Profiel, instellingen en navigatie",
+                    "title": "Vernieuwde instellingen",
                     "items": [
-                      "Een nieuwe profielpagina voor je gegevens, wachtwoord, actieve sessies, voorkeuren en favorieten.",
-                      "Alle instellingenpagina's zijn vernieuwd.",
-                      "Overzichtspagina's voor het menu, recente pagina's en je shortlist zijn één klik weg.",
-                      "Eén bel voor je waarschuwingen en voor nieuws zoals dit."
+                      "Eén zijmenu voor alle instellingen, met de velden in duidelijke panelen.",
+                      "De balk om op te slaan blijft in beeld, en elke keer opslaan of elke fout krijgt een melding.",
+                      "Verwijderen vraagt altijd eerst om bevestiging.",
+                      "Talen, verpakkingstypen en btw-regio's zet je aan met een schakelaar, en lijsten sleep je in volgorde.",
+                      "Issuelabels hebben kant-en-klare kleurparen, en je logo upload je door het op de pagina te slepen."
+                    ]
+                  },
+                  {
+                    "title": "Profiel en inloggen",
+                    "items": [
+                      "Een nieuwe profielpagina voor je gegevens, e-mailadres, extra adressen en telefoonnummers, wachtwoord, voorkeuren en favorieten.",
+                      "Zie waar je bent ingelogd, en log één sessie of alle andere uit.",
+                      {
+                        "title": "Wachtwoord vergeten",
+                        "text": "werkt ook met je gebruikersnaam, en de inlogpagina's tonen je eigen logo."
+                      },
+                      {
+                        "title": "Binnenkort: multifactor-inloggen.",
+                        "text": "Het profiel toont de methoden al, zoals een authenticator-app. Aanzetten kan in een latere release."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Navigatie",
+                    "items": [
+                      "Overzichtspagina's voor het menu, met snelkoppelingen, een knop om iets aan te maken en favorieten die je zelf een ster geeft.",
+                      "Je recente pagina's en je shortlist open je vanaf elke pagina.",
+                      "Eén bel voor je waarschuwingen en voor nieuws zoals dit. Een waarschuwing toont hoe belangrijk die is en kan linken naar de pagina waar die over gaat."
                     ]
                   }
                 ]
@@ -290,7 +408,7 @@
                 "items": [
                   "De oude productlijst is weg. Iedereen werkt nu met de nieuwe lijst.",
                   "De Datamapper is verwijderd. Die stond standaard uit, dus de meeste teams merken er niets van. Woordenboeken blijven zoals ze waren.",
-                  "Nieuwe ETIM-releases, zoals ETIM 11.0, verschijnen vanzelf in Skwirrel zodra ze zijn gepubliceerd.",
+                  "Met 2.4.0 is Skwirrel klaar voor ETIM 11.0. Het verschijnt automatisch zodra we het aanzetten.",
                   "Een upload met kolommen die je niet mag wijzigen noemt nu die kolommen en laat je zonder die kolommen doorgaan.",
                   "Inloggen is beter beschermd: na meerdere mislukte pogingen moet je even wachten. Rechten worden op meer plekken gecontroleerd."
                 ]
@@ -320,6 +438,10 @@
                   ],
                   "rows": [
                     [
+                      "ETIM 11.0",
+                      "Met 2.4.0 is Skwirrel klaar voor ETIM 11.0. Het verschijnt automatisch zodra we het aanzetten. De lijst staat in `getEtimReleases`."
+                    ],
+                    [
                       "Web API v3",
                       "`rpc.discover` beschrijft nu ook wat elke methode teruggeeft."
                     ],
@@ -346,6 +468,10 @@
                     [
                       "Bestanden",
                       "Gedeelde caches bewaren geen bestanden meer: elk bestandsantwoord is nu `private`."
+                    ],
+                    [
+                      "Bestanden",
+                      "Adressen van bestanden in Skwirrel, zoals `source_url` van een bijlage, vragen een token in een header (`Authorization: Bearer` of `X-Skwirrel-Api-Token`) en het recht *Mag bestanden ophalen*. Elke keer ophalen telt als één aanroep."
                     ]
                   ]
                 }
@@ -354,8 +480,26 @@
           },
           "de-DE": {
             "title": "Ein neues Data Dashboard, eine neue Anhangsübersicht und mehr Hilfe von Seymour",
-            "intro": "Skwirrel 2.4.0 bringt ein neu gestaltetes Data Dashboard, eine neue Anhangsübersicht, **Ist nicht** und **Leer** in fast jedem Produktfilter und Seymour auf jeder Seite. Änderungen lassen sich klarer prüfen, und die Produktliste ist schneller.",
+            "intro": "Skwirrel 2.4.0 bringt ein neu gestaltetes Data Dashboard und neu gestaltete Einstellungen, eine neue Anhangsübersicht, **Ist nicht** und **Leer** in fast jedem Produktfilter und Seymour auf jeder Seite. Änderungen lassen sich klarer prüfen, und die Produktliste ist schneller.",
             "sections": [
+              {
+                "kind": "action",
+                "heading": "Handlung erforderlich",
+                "items": [
+                  {
+                    "title": "Ruft ein anderes System Bilder oder Anhänge aus Skwirrel ab, zum Beispiel ein Webshop?",
+                    "text": "Ab 2.4.0 muss es sein API-Token in einem Header senden, und der Webdienst-Kunde braucht das Recht *Darf Dateien abrufen*. Kunden, die bereits Produkte oder Anhänge lesen dürfen, erhalten dieses Recht mit dem Update. Bitten Sie die Entwickler der Anbindung, dies vor dem Update zu prüfen."
+                  },
+                  {
+                    "title": "Versenden Sie Exporte mit Links zu Dateien in Skwirrel?",
+                    "text": "Diese Links öffnen sich nur für angemeldete Personen und für Systeme, die ein Token senden. Das gilt auch für Exporte und Kataloge, die Sie früher versendet haben. Links zu Dateien auf anderen Websites funktionieren weiter. Sie sind nicht sicher, was das für Sie bedeutet? Kontaktieren Sie uns."
+                  },
+                  {
+                    "title": "Verwenden Sie Web-Publikationen?",
+                    "text": "Eine Publikation braucht immer einen Benutzernamen und ein Passwort. Legen Sie diese für jede Publikation fest, die noch keine hat; bis dahin kann niemand sie öffnen."
+                  }
+                ]
+              },
               {
                 "kind": "new",
                 "heading": "Neu",
@@ -369,7 +513,9 @@
                       {
                         "title": "Ihre Blöcke.",
                         "text": "Erstellen Sie einen eigenen Block aus einem Filter, teilen Sie ihn mit Ihrem Team und erhalten Sie einen Hinweis, wenn er einen Grenzwert überschreitet."
-                      }
+                      },
+                      "Fragen Sie Seymour zu einem Issue und berechnen Sie die Zahlen neu, wann Sie möchten.",
+                      "Ein Hinweis zeigt, wenn eine wichtige nächtliche Aufgabe fehlgeschlagen ist."
                     ]
                   },
                   {
@@ -387,7 +533,9 @@
                         "title": "Suchen mit `*`.",
                         "text": "Verwenden Sie einen Stern für den Teil eines Codes oder Wortes, den Sie nicht kennen. Auch Größen mit Schrägstrich wie `G1/2` werden gefunden."
                       },
-                      "Die Liste lädt und sucht schneller. Spaltenköpfe, Seitenzahlen und die Produktspalte bleiben beim Scrollen sichtbar."
+                      "Die Liste lädt und sucht schneller. Spaltenköpfe, Seitenzahlen und die Produktspalte bleiben beim Scrollen sichtbar.",
+                      "Ein Etikett zeigt, welche Produkte Änderungen haben, die auf Freigabe warten, für alle, die die Liste sehen.",
+                      "Zeigen Sie bis zu 500 Produkte pro Seite."
                     ]
                   },
                   {
@@ -402,7 +550,9 @@
                         "text": "Legen Sie Ihre Dateien auf einer Seite ab. Skwirrel verknüpft sie über den Dateinamen mit Produkten."
                       },
                       "Geben Sie einem Anhang einen Status (Entwurf, aktiv oder abgelaufen) und einen Nachfolger.",
-                      "Ein Anhang ohne Titel bekommt jetzt einen erkennbaren Namen."
+                      "Ein Anhang ohne Titel bekommt jetzt einen erkennbaren Namen.",
+                      "Sortieren Sie nach den Spalten, wählen Sie die Anzahl pro Seite, wählen Sie alle Ergebnisse auf einmal aus und klappen Sie die Produkte eines Anhangs auf.",
+                      "Prüfen Sie, ob der Link eines Anhangs noch funktioniert, und duplizieren Sie einen Anhang."
                     ]
                   },
                   {
@@ -425,7 +575,13 @@
                         "title": "Viele Produkte auf einmal.",
                         "text": "Lassen Sie Seymour Vorschläge für 50 Produkte auf einmal erstellen oder nachts an ETIM arbeiten. Die Ergebnisse der Nacht kommen als Änderungswünsche an."
                       },
-                      "Wählen Sie den KI-Anbieter: OpenAI, Anthropic oder DeepSeek."
+                      "Wählen Sie den KI-Anbieter: OpenAI, Anthropic oder DeepSeek.",
+                      {
+                        "title": "ETIM.",
+                        "text": "Seymour markiert ETIM-Werte, die falsch aussehen. Mit einem 2BA-Konto ist 2BA eine zweite Quelle neben Ihren eigenen Dokumenten."
+                      },
+                      "Fügen Sie einem Gespräch bis zu fünf Dateien hinzu.",
+                      "Sehen Sie, was jede Antwort kostet, mit Grenzen für die Ausgaben der Nacht."
                     ]
                   },
                   {
@@ -440,16 +596,41 @@
                     "items": [
                       "Jedes geänderte Feld hat eine eigene Zeile, markiert als neu, geändert oder gelöscht. In langen Texten sind nur die geänderten Wörter markiert.",
                       "Sie sehen, wer jede Zeile wann hinzugefügt hat. Kann eine Änderung nicht angewendet werden, sagt Skwirrel, warum.",
-                      "**Zu den Änderungen hinzufügen** funktioniert jetzt auch auf den Tabs für MwSt., Preise, Gruppen, Rabatte, Zuschläge und weiteren Tabs eines Handelsartikels."
+                      "**Zu den Änderungen hinzufügen** funktioniert jetzt auch auf den Tabs für MwSt., Preise, Gruppen, Rabatte, Zuschläge und weiteren Tabs eines Handelsartikels.",
+                      "**Akzeptieren** und **Ablehnen** bleiben sichtbar, und Sie wählen alle Zeilen auf einmal aus oder ab."
                     ]
                   },
                   {
-                    "title": "Profil, Einstellungen und Navigation",
+                    "title": "Neu gestaltete Einstellungen",
                     "items": [
-                      "Eine neue Profilseite für Ihre Daten, Ihr Passwort, aktive Sitzungen, Einstellungen und Favoriten.",
-                      "Alle Einstellungsseiten sind neu gestaltet.",
-                      "Übersichtsseiten für das Menü, zuletzt besuchte Seiten und Ihre Merkliste sind einen Klick entfernt.",
-                      "Eine Glocke für Ihre Hinweise und für Neuigkeiten wie diese."
+                      "Ein Seitenmenü für alle Einstellungen, mit den Feldern in übersichtlichen Bereichen.",
+                      "Die Leiste zum Speichern bleibt sichtbar, und jedes Speichern und jeder Fehler wird mit einer Meldung bestätigt.",
+                      "Löschen fragt immer zuerst nach.",
+                      "Sprachen, Verpackungsarten und MwSt.-Regionen schalten Sie mit einem Schalter ein, und Listen ziehen Sie in die richtige Reihenfolge.",
+                      "Issue-Etiketten haben fertige Farbpaare, und Ihr Logo laden Sie hoch, indem Sie es auf die Seite ziehen."
+                    ]
+                  },
+                  {
+                    "title": "Profil und Anmeldung",
+                    "items": [
+                      "Eine neue Profilseite für Ihre Daten, E-Mail-Adresse, weitere Adressen und Telefonnummern, Passwort, Einstellungen und Favoriten.",
+                      "Sehen Sie, wo Sie angemeldet sind, und melden Sie eine Sitzung oder alle anderen ab.",
+                      {
+                        "title": "Passwort vergessen",
+                        "text": "funktioniert auch mit Ihrem Benutzernamen, und die Anmeldeseiten zeigen Ihr eigenes Logo."
+                      },
+                      {
+                        "title": "Demnächst: Multi-Faktor-Anmeldung.",
+                        "text": "Das Profil zeigt die Methoden bereits, zum Beispiel eine Authenticator-App. Einschalten lassen sie sich in einem späteren Release."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Navigation",
+                    "items": [
+                      "Übersichtsseiten für das Menü, mit Schnellzugriffen, einer Schaltfläche zum Anlegen und Favoriten, die Sie selbst mit einem Stern markieren.",
+                      "Ihre zuletzt besuchten Seiten und Ihre Merkliste öffnen Sie von jeder Seite aus.",
+                      "Eine Glocke für Ihre Hinweise und für Neuigkeiten wie diese. Ein Hinweis zeigt, wie wichtig er ist, und kann auf die betreffende Seite verlinken."
                     ]
                   }
                 ]
@@ -460,7 +641,7 @@
                 "items": [
                   "Die alte Produktliste gibt es nicht mehr. Alle arbeiten jetzt mit der neuen Liste.",
                   "Der Daten-Mapper wurde entfernt. Er war standardmäßig ausgeschaltet, daher werden die meisten Teams nichts bemerken. Wörterbücher bleiben unverändert.",
-                  "Neue ETIM-Releases wie ETIM 11.0 erscheinen von selbst in Skwirrel, sobald sie veröffentlicht sind.",
+                  "Mit 2.4.0 ist Skwirrel bereit für ETIM 11.0. Es erscheint automatisch, sobald wir es einschalten.",
                   "Ein Upload mit Spalten, die Sie nicht ändern dürfen, nennt jetzt diese Spalten und lässt Sie ohne sie fortfahren.",
                   "Die Anmeldung ist besser geschützt: Nach mehreren Fehlversuchen müssen Sie eine Weile warten. Rechte werden an mehr Stellen geprüft."
                 ]
@@ -490,6 +671,10 @@
                   ],
                   "rows": [
                     [
+                      "ETIM 11.0",
+                      "Mit 2.4.0 ist Skwirrel bereit für ETIM 11.0. Es erscheint automatisch, sobald wir es einschalten. Die Liste steht in `getEtimReleases`."
+                    ],
+                    [
                       "Web API v3",
                       "`rpc.discover` beschreibt jetzt auch, was jede Methode zurückgibt."
                     ],
@@ -516,6 +701,10 @@
                     [
                       "Dateien",
                       "Gemeinsame Caches speichern keine Dateien mehr: Jede Dateiantwort ist jetzt `private`."
+                    ],
+                    [
+                      "Dateien",
+                      "Adressen von Dateien in Skwirrel, zum Beispiel `source_url` eines Anhangs, benötigen ein Token in einem Header (`Authorization: Bearer` oder `X-Skwirrel-Api-Token`) und das Recht *Darf Dateien abrufen*. Jeder Abruf zählt als ein Aufruf."
                     ]
                   ]
                 }
@@ -524,8 +713,26 @@
           },
           "fr-FR": {
             "title": "Un nouveau Data Dashboard, un nouvel aperçu des pièces jointes et plus d'aide de Seymour",
-            "intro": "Skwirrel 2.4.0 apporte un Data Dashboard repensé, un nouvel aperçu des pièces jointes, **N'est pas** et **Vide** dans presque tous les filtres de produits, et Seymour sur chaque page. La vérification des modifications est plus claire et la liste de produits plus rapide.",
+            "intro": "Skwirrel 2.4.0 apporte un Data Dashboard et des paramètres repensés, un nouvel aperçu des pièces jointes, **N'est pas** et **Vide** dans presque tous les filtres de produits, et Seymour sur chaque page. La vérification des modifications est plus claire et la liste de produits plus rapide.",
             "sections": [
+              {
+                "kind": "action",
+                "heading": "Action requise",
+                "items": [
+                  {
+                    "title": "Un autre système récupère-t-il des images ou des pièces jointes dans Skwirrel, par exemple une boutique en ligne ?",
+                    "text": "À partir de 2.4.0, il doit envoyer son jeton API dans un en-tête, et son client de services web a besoin du droit *Peut récupérer des fichiers*. Les clients qui peuvent déjà lire les produits ou les pièces jointes reçoivent ce droit avec la mise à jour. Demandez aux personnes qui ont réalisé la connexion de le vérifier avant la mise à jour."
+                  },
+                  {
+                    "title": "Envoyez-vous des exports avec des liens vers des fichiers dans Skwirrel ?",
+                    "text": "Ces liens ne s'ouvrent que pour les personnes connectées et pour les systèmes qui envoient un jeton. Cela vaut aussi pour les exports et catalogues envoyés auparavant. Les liens vers des fichiers sur d'autres sites continuent de fonctionner. Vous ne savez pas ce que cela change pour vous ? Contactez-nous."
+                  },
+                  {
+                    "title": "Utilisez-vous des publications web ?",
+                    "text": "Une publication a toujours besoin d'un nom d'utilisateur et d'un mot de passe. Définissez-les pour chaque publication qui n'en a pas encore ; d'ici là, personne ne peut l'ouvrir."
+                  }
+                ]
+              },
               {
                 "kind": "new",
                 "heading": "Nouveau",
@@ -539,7 +746,9 @@
                       {
                         "title": "Vos blocs.",
                         "text": "Créez votre propre bloc à partir d'un filtre, partagez-le avec votre équipe et recevez une alerte lorsqu'il dépasse une limite."
-                      }
+                      },
+                      "Interrogez Seymour sur un problème et recalculez les chiffres quand vous le souhaitez.",
+                      "Un avis vous signale l'échec d'une tâche de nuit importante."
                     ]
                   },
                   {
@@ -557,7 +766,9 @@
                         "title": "Rechercher avec `*`.",
                         "text": "Utilisez une étoile pour la partie d'un code ou d'un mot que vous ne connaissez pas. Les dimensions avec une barre oblique, comme `G1/2`, sont aussi trouvées."
                       },
-                      "La liste se charge et recherche plus vite. Les en-têtes de colonnes, les numéros de page et la colonne produit restent visibles pendant le défilement."
+                      "La liste se charge et recherche plus vite. Les en-têtes de colonnes, les numéros de page et la colonne produit restent visibles pendant le défilement.",
+                      "Un badge indique les produits dont des modifications attendent une approbation, pour tous ceux qui voient la liste.",
+                      "Affichez jusqu'à 500 produits par page."
                     ]
                   },
                   {
@@ -572,7 +783,9 @@
                         "text": "Déposez vos fichiers sur une seule page. Skwirrel les lie aux produits par nom de fichier."
                       },
                       "Donnez à une pièce jointe un statut (brouillon, actif ou expiré) et un successeur.",
-                      "Une pièce jointe sans titre reçoit désormais un nom reconnaissable."
+                      "Une pièce jointe sans titre reçoit désormais un nom reconnaissable.",
+                      "Triez sur les colonnes, choisissez le nombre par page, sélectionnez tous les résultats à la fois et dépliez les produits d'une pièce jointe.",
+                      "Vérifiez si le lien d'une pièce jointe fonctionne encore, et dupliquez une pièce jointe."
                     ]
                   },
                   {
@@ -595,7 +808,13 @@
                         "title": "Plusieurs produits à la fois.",
                         "text": "Laissez Seymour préparer des propositions pour 50 produits à la fois, ou travailler sur ETIM la nuit. Les résultats de la nuit arrivent sous forme de demandes de modification."
                       },
-                      "Choisissez le fournisseur d'IA : OpenAI, Anthropic ou DeepSeek."
+                      "Choisissez le fournisseur d'IA : OpenAI, Anthropic ou DeepSeek.",
+                      {
+                        "title": "ETIM.",
+                        "text": "Seymour signale les valeurs ETIM qui semblent erronées. Avec un compte 2BA, 2BA est une seconde source à côté de vos propres documents."
+                      },
+                      "Joignez jusqu'à cinq fichiers à une conversation.",
+                      "Voyez ce que coûte chaque réponse, avec des limites pour les dépenses de la nuit."
                     ]
                   },
                   {
@@ -610,16 +829,41 @@
                     "items": [
                       "Chaque champ modifié a sa propre ligne, marquée comme nouvelle, modifiée ou supprimée. Dans les textes longs, seuls les mots modifiés sont marqués.",
                       "Vous voyez qui a ajouté chaque ligne et quand. Si une modification ne peut pas être appliquée, Skwirrel en indique la raison.",
-                      "**Ajouter aux modifications** fonctionne désormais aussi sur les onglets TVA, prix, groupes, remises, suppléments et d'autres onglets d'un article de commerce."
+                      "**Ajouter aux modifications** fonctionne désormais aussi sur les onglets TVA, prix, groupes, remises, suppléments et d'autres onglets d'un article de commerce.",
+                      "**Accepter** et **Rejeter** restent visibles, et vous sélectionnez ou désélectionnez toutes les lignes à la fois."
                     ]
                   },
                   {
-                    "title": "Profil, paramètres et navigation",
+                    "title": "Paramètres repensés",
                     "items": [
-                      "Une nouvelle page de profil pour vos coordonnées, votre mot de passe, vos sessions actives, vos préférences et vos favoris.",
-                      "Toutes les pages de paramètres sont repensées.",
-                      "Des pages d'aperçu pour le menu, les pages récentes et votre sélection sont à un clic.",
-                      "Une seule cloche pour vos alertes et pour les nouvelles comme celle-ci."
+                      "Un seul menu latéral pour tous les paramètres, avec les champs dans des panneaux clairs.",
+                      "La barre d'enregistrement reste visible, et chaque enregistrement ou erreur est confirmé par un message.",
+                      "La suppression demande toujours une confirmation.",
+                      "Les langues, types d'emballage et régions de TVA s'activent avec un interrupteur, et vous faites glisser les listes dans l'ordre voulu.",
+                      "Les étiquettes de problèmes ont des paires de couleurs prêtes à l'emploi, et vous déposez votre logo sur la page pour le charger."
+                    ]
+                  },
+                  {
+                    "title": "Profil et connexion",
+                    "items": [
+                      "Une nouvelle page de profil pour vos coordonnées, votre adresse e-mail, des adresses et numéros de téléphone supplémentaires, votre mot de passe, vos préférences et vos favoris.",
+                      "Voyez où vous êtes connecté, et déconnectez une session ou toutes les autres.",
+                      {
+                        "title": "Mot de passe oublié",
+                        "text": "fonctionne aussi avec votre nom d'utilisateur, et les pages de connexion affichent votre propre logo."
+                      },
+                      {
+                        "title": "Bientôt : connexion multifacteur.",
+                        "text": "Le profil montre déjà les méthodes, comme une application d'authentification. Leur activation viendra dans une version ultérieure."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Navigation",
+                    "items": [
+                      "Des pages d'aperçu pour le menu, avec des raccourcis, un bouton de création et des favoris que vous marquez d'une étoile.",
+                      "Vos pages récentes et votre sélection s'ouvrent depuis chaque page.",
+                      "Une seule cloche pour vos alertes et pour les nouvelles comme celle-ci. Une alerte indique son importance et peut renvoyer vers la page concernée."
                     ]
                   }
                 ]
@@ -630,7 +874,7 @@
                 "items": [
                   "L'ancienne liste de produits a disparu. Tout le monde travaille désormais avec la nouvelle liste.",
                   "Le cartographe de données a été retiré. Il était désactivé par défaut, la plupart des équipes ne le remarqueront donc pas. Les dictionnaires restent inchangés.",
-                  "Les nouvelles versions d'ETIM, comme ETIM 11.0, apparaissent d'elles-mêmes dans Skwirrel dès leur publication.",
+                  "Avec 2.4.0, Skwirrel est prêt pour ETIM 11.0. Il apparaît automatiquement dès que nous l'activons.",
                   "Un chargement avec des colonnes que vous ne pouvez pas modifier indique désormais ces colonnes et vous permet de continuer sans elles.",
                   "La connexion est mieux protégée : après plusieurs tentatives échouées, vous devez patienter un moment. Les droits sont vérifiés à davantage d'endroits."
                 ]
@@ -660,6 +904,10 @@
                   ],
                   "rows": [
                     [
+                      "ETIM 11.0",
+                      "Avec 2.4.0, Skwirrel est prêt pour ETIM 11.0. Il apparaît automatiquement dès que nous l'activons. La liste se trouve dans `getEtimReleases`."
+                    ],
+                    [
                       "Web API v3",
                       "`rpc.discover` décrit désormais aussi ce que renvoie chaque méthode."
                     ],
@@ -686,6 +934,10 @@
                     [
                       "Fichiers",
                       "Les caches partagés ne conservent plus les fichiers : chaque réponse de fichier est désormais `private`."
+                    ],
+                    [
+                      "Fichiers",
+                      "Les adresses des fichiers dans Skwirrel, comme `source_url` d'une pièce jointe, exigent un jeton dans un en-tête (`Authorization: Bearer` ou `X-Skwirrel-Api-Token`) et le droit *Peut récupérer des fichiers*. Chaque récupération compte comme un appel."
                     ]
                   ]
                 }

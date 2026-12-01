@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-01T12:00:00Z",
+  "updatedAt": "2026-12-01T12:05:00Z",
   "announcements": [
     {
       "id": "release-2.4.0",
@@ -18,19 +18,19 @@
             "sections": [
               {
                 "kind": "action",
-                "heading": "Prepare for 2.4.1",
+                "heading": "Prepare for a future release",
                 "items": [
                   {
                     "title": "Does another system fetch images or attachments from Skwirrel, such as a webshop?",
-                    "text": "From 2.4.1, not yet in 2.4.0, it must send its API token in a header, and its web service client needs a new right to fetch files. Clients that may already read products or attachments will get it with that update. Please inform the people who built the connection now."
+                    "text": "Nothing changes in 2.4.0. In a future release it must send its API token in a header, and its web service client needs a new right to fetch files. Clients that may already read products or attachments will get it with that update. Please inform the people who built the connection now."
                   },
                   {
                     "title": "Do you send exports with links to files in Skwirrel?",
-                    "text": "Nothing changes in 2.4.0. From 2.4.1 the links in new exports work for a limited time, and you set that per export profile. We will tell you more with that release."
+                    "text": "Nothing changes in 2.4.0. In a future release the links in new exports work for a limited time, and you set that per export profile. We will tell you more with that release."
                   },
                   {
                     "title": "Do you use web publications?",
-                    "text": "From 2.4.1 every publication needs a username and password. You can set them now."
+                    "text": "In a future release every publication needs a username and password. You can set them now."
                   }
                 ]
               },
@@ -247,19 +247,19 @@
             "sections": [
               {
                 "kind": "action",
-                "heading": "Bereid je voor op 2.4.1",
+                "heading": "Bereid je voor op een toekomstige release",
                 "items": [
                   {
                     "title": "Haalt een ander systeem afbeeldingen of bijlagen uit Skwirrel op, zoals een webshop?",
-                    "text": "Vanaf 2.4.1, dus nog niet in 2.4.0, moet dat systeem zijn API-token meesturen in een header, en de webserviceclient heeft een nieuw recht nodig om bestanden op te halen. Clients die nu al producten of bijlagen mogen lezen, krijgen dat met die update. Laat het de bouwers van de koppeling nu alvast weten."
+                    "text": "In 2.4.0 verandert er niets. In een toekomstige release moet dat systeem zijn API-token meesturen in een header, en de webserviceclient heeft een nieuw recht nodig om bestanden op te halen. Clients die nu al producten of bijlagen mogen lezen, krijgen dat met die update. Laat het de bouwers van de koppeling nu alvast weten."
                   },
                   {
                     "title": "Verstuur je exports met links naar bestanden in Skwirrel?",
-                    "text": "In 2.4.0 verandert er niets. Vanaf 2.4.1 werken de links in nieuwe exports een beperkte tijd, en dat stel je per exportprofiel in. We vertellen meer bij die release."
+                    "text": "In 2.4.0 verandert er niets. In een toekomstige release werken de links in nieuwe exports een beperkte tijd, en dat stel je per exportprofiel in. We vertellen meer bij die release."
                   },
                   {
                     "title": "Gebruik je webpublicaties?",
-                    "text": "Vanaf 2.4.1 heeft elke publicatie een gebruikersnaam en wachtwoord nodig. Je kunt die nu al instellen."
+                    "text": "In een toekomstige release heeft elke publicatie een gebruikersnaam en wachtwoord nodig. Je kunt die nu al instellen."
                   }
                 ]
               },
@@ -476,19 +476,19 @@
             "sections": [
               {
                 "kind": "action",
-                "heading": "Bereiten Sie sich auf 2.4.1 vor",
+                "heading": "Bereiten Sie sich auf ein zukünftiges Release vor",
                 "items": [
                   {
                     "title": "Ruft ein anderes System Bilder oder Anhänge aus Skwirrel ab, zum Beispiel ein Webshop?",
-                    "text": "Ab 2.4.1, also noch nicht in 2.4.0, muss es sein API-Token in einem Header senden, und der Webdienst-Kunde braucht ein neues Recht zum Abrufen von Dateien. Kunden, die bereits Produkte oder Anhänge lesen dürfen, erhalten es mit diesem Update. Bitte informieren Sie die Entwickler der Anbindung schon jetzt."
+                    "text": "In 2.4.0 ändert sich nichts. In einem zukünftigen Release muss es sein API-Token in einem Header senden, und der Webdienst-Kunde braucht ein neues Recht zum Abrufen von Dateien. Kunden, die bereits Produkte oder Anhänge lesen dürfen, erhalten es mit diesem Update. Bitte informieren Sie die Entwickler der Anbindung schon jetzt."
                   },
                   {
                     "title": "Versenden Sie Exporte mit Links zu Dateien in Skwirrel?",
-                    "text": "In 2.4.0 ändert sich nichts. Ab 2.4.1 funktionieren die Links in neuen Exporten für eine begrenzte Zeit, die Sie je Exportprofil festlegen. Mehr dazu mit diesem Release."
+                    "text": "In 2.4.0 ändert sich nichts. In einem zukünftigen Release funktionieren die Links in neuen Exporten für eine begrenzte Zeit, die Sie je Exportprofil festlegen. Mehr dazu mit diesem Release."
                   },
                   {
                     "title": "Verwenden Sie Web-Publikationen?",
-                    "text": "Ab 2.4.1 braucht jede Publikation einen Benutzernamen und ein Passwort. Sie können diese schon jetzt festlegen."
+                    "text": "In einem zukünftigen Release braucht jede Publikation einen Benutzernamen und ein Passwort. Sie können diese schon jetzt festlegen."
                   }
                 ]
               },
@@ -705,19 +705,19 @@
             "sections": [
               {
                 "kind": "action",
-                "heading": "Préparez-vous à la version 2.4.1",
+                "heading": "Préparez-vous à une version ultérieure",
                 "items": [
                   {
                     "title": "Un autre système récupère-t-il des images ou des pièces jointes dans Skwirrel, par exemple une boutique en ligne ?",
-                    "text": "À partir de 2.4.1, donc pas encore dans 2.4.0, il doit envoyer son jeton API dans un en-tête, et son client de services web a besoin d'un nouveau droit pour récupérer des fichiers. Les clients qui peuvent déjà lire les produits ou les pièces jointes le recevront avec cette mise à jour. Informez dès maintenant les personnes qui ont réalisé la connexion."
+                    "text": "Rien ne change dans 2.4.0. Dans une version ultérieure, il doit envoyer son jeton API dans un en-tête, et son client de services web a besoin d'un nouveau droit pour récupérer des fichiers. Les clients qui peuvent déjà lire les produits ou les pièces jointes le recevront avec cette mise à jour. Informez dès maintenant les personnes qui ont réalisé la connexion."
                   },
                   {
                     "title": "Envoyez-vous des exports avec des liens vers des fichiers dans Skwirrel ?",
-                    "text": "Rien ne change dans 2.4.0. À partir de 2.4.1, les liens des nouveaux exports fonctionnent pendant une durée limitée, que vous définissez par profil d'export. Nous en dirons plus avec cette version."
+                    "text": "Rien ne change dans 2.4.0. Dans une version ultérieure, les liens des nouveaux exports fonctionnent pendant une durée limitée, que vous définissez par profil d'export. Nous en dirons plus avec cette version."
                   },
                   {
                     "title": "Utilisez-vous des publications web ?",
-                    "text": "À partir de 2.4.1, chaque publication a besoin d'un nom d'utilisateur et d'un mot de passe. Vous pouvez déjà les définir."
+                    "text": "Dans une version ultérieure, chaque publication a besoin d'un nom d'utilisateur et d'un mot de passe. Vous pouvez déjà les définir."
                   }
                 ]
               },

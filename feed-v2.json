@@ -1,7 +1,341 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-01T15:00:00Z",
+  "updatedAt": "2026-12-03T12:00:00Z",
   "announcements": [
+    {
+      "id": "release-2.4.2",
+      "type": "release",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.4.2",
+        "status": "released",
+        "released_on": "2026-12-03",
+        "icon": "ph-robot",
+        "locales": {
+          "en-GB": {
+            "title": "Seymour gets an on/off switch and checks his numbers",
+            "intro": "Skwirrel 2.4.2 is an update for Seymour AI. You switch him on or off for your whole environment, you decide which ETIM classes he may propose, and he checks the numbers he proposes against your product texts before he marks them as sure.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "New",
+                "groups": [
+                  {
+                    "title": "Seymour AI",
+                    "items": [
+                      {
+                        "title": "Switch Seymour on or off for your environment.",
+                        "text": "At the top of Settings → Seymour AI, for users who may change settings. Switched off, Seymour is hidden everywhere and any night shift stops. Your settings are kept for when you switch him on again."
+                      },
+                      {
+                        "title": "Decide which ETIM classes Seymour may propose.",
+                        "text": "In Settings → Seymour AI: the classes he may propose, the classes and groups he never proposes, only classes you already use, and a fixed ETIM release. On an open class proposal, \"Never propose this class\" adds the class to the ones he skips."
+                      },
+                      {
+                        "title": "Seymour proposes a custom class.",
+                        "text": "On a product's Custom classes tab he proposes a class that fits the product, with values for its features. \"Fill the values from the attachments\" does the same for a class the product already has."
+                      },
+                      {
+                        "title": "See where a value comes from.",
+                        "text": "Seymour reads up to 8 attachments in one answer. With every value he proposes he names the attachment and, for a PDF, the page, as a link that opens it there."
+                      },
+                      {
+                        "title": "Find products with Seymour.",
+                        "text": "Ask for a product in your own words, by code, by brand or by a property such as \"a tile 2 cm thick\": he opens the product list with the right filters. He also tells you why products are not ready for 2BA."
+                      },
+                      {
+                        "title": "Filter a proposal on confidence.",
+                        "text": "In the full view of an ETIM proposal, show only the values that are sure, to check or that look wrong. \"Select all\" then ticks only the values in view."
+                      },
+                      {
+                        "title": "Switch smart suggestions off per page.",
+                        "text": "In Settings → Seymour AI, switch off the suggestions on a page, or hide one suggestion."
+                      },
+                      {
+                        "title": "Review SEO texts before you take them over.",
+                        "text": "A user who may not save directly sends them as a change request."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Changed",
+                "items": [
+                  {
+                    "title": "Seymour checks the numbers he proposes.",
+                    "text": "A number from the product texts is only marked as sure when the texts really state it, also in another unit (3 m is 300 cm). A number from an attachment counts only when he actually read that attachment."
+                  },
+                  {
+                    "title": "Seymour learns from what you leave unticked.",
+                    "text": "A value that users keep unticking is no longer marked as sure."
+                  },
+                  {
+                    "title": "One chip to fill ETIM from the attachments.",
+                    "text": "It replaces the two chips on the ETIM and Attachments tabs."
+                  },
+                  {
+                    "title": "Seymour is marked as beta, and shows how long he is thinking.",
+                    "text": "After a few seconds the bubble shows the time."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Fixed",
+                "items": [
+                  "Seymour now uses the AI model of the provider your environment chose.",
+                  "Product issues are sorted by severity, and numbers are written the way your language writes them.",
+                  "Smaller layout fixes in the chat panel, the page header, the product list header and the settings menu."
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Seymour krijgt een aan/uit-schakelaar en controleert zijn getallen",
+            "intro": "Skwirrel 2.4.2 is een update voor Seymour AI. Je zet hem aan of uit voor je hele omgeving, je bepaalt welke ETIM-klassen hij mag voorstellen, en hij controleert de getallen die hij voorstelt tegen je productteksten voordat hij ze als zeker markeert.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Nieuw",
+                "groups": [
+                  {
+                    "title": "Seymour AI",
+                    "items": [
+                      {
+                        "title": "Zet Seymour aan of uit voor je omgeving.",
+                        "text": "Bovenaan Instellingen → Seymour AI, voor gebruikers die instellingen mogen wijzigen. Staat hij uit, dan is Seymour overal verborgen en stopt een nachtdienst. Je instellingen blijven bewaard voor als je hem weer aanzet."
+                      },
+                      {
+                        "title": "Bepaal welke ETIM-klassen Seymour mag voorstellen.",
+                        "text": "In Instellingen → Seymour AI: de klassen die hij mag voorstellen, de klassen en groepen die hij nooit voorstelt, alleen klassen die je al gebruikt, en een vaste ETIM-release. Bij een open klassevoorstel zet \"Deze klasse nooit voorstellen\" de klasse bij de klassen die hij overslaat."
+                      },
+                      {
+                        "title": "Seymour stelt een eigen klasse voor.",
+                        "text": "Op het tabblad Eigen klassen van een product stelt hij een klasse voor die bij het product past, met waarden voor de kenmerken. \"Vul de waarden uit de bijlagen\" doet hetzelfde voor een klasse die het product al heeft."
+                      },
+                      {
+                        "title": "Zie waar een waarde vandaan komt.",
+                        "text": "Seymour leest tot 8 bijlagen in één antwoord. Bij elke waarde die hij voorstelt noemt hij de bijlage en, bij een pdf, de pagina, als link die hem daar opent."
+                      },
+                      {
+                        "title": "Vind producten met Seymour.",
+                        "text": "Vraag in je eigen woorden naar een product, op code, merk of een eigenschap zoals \"een tegel van 2 cm dik\": hij opent de productlijst met de juiste filters. Hij vertelt ook waarom producten nog niet klaar zijn voor 2BA."
+                      },
+                      {
+                        "title": "Filter een voorstel op zekerheid.",
+                        "text": "In de volledige weergave van een ETIM-voorstel toon je alleen de waarden die zeker zijn, gecontroleerd moeten worden of verkeerd lijken. \"Alles selecteren\" vinkt dan alleen de zichtbare waarden aan."
+                      },
+                      {
+                        "title": "Zet slimme suggesties per pagina uit.",
+                        "text": "In Instellingen → Seymour AI zet je de suggesties op een pagina uit, of verberg je één suggestie."
+                      },
+                      {
+                        "title": "Controleer SEO-teksten voordat je ze overneemt.",
+                        "text": "Een gebruiker die niet direct mag opslaan, stuurt ze als wijzigingsverzoek."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Gewijzigd",
+                "items": [
+                  {
+                    "title": "Seymour controleert de getallen die hij voorstelt.",
+                    "text": "Een getal uit de productteksten is alleen zeker als de teksten het echt noemen, ook in een andere eenheid (3 m is 300 cm). Een getal uit een bijlage telt alleen als hij die bijlage echt gelezen heeft."
+                  },
+                  {
+                    "title": "Seymour leert van wat je niet aanvinkt.",
+                    "text": "Een waarde die gebruikers steeds uitvinken, wordt niet meer als zeker gemarkeerd."
+                  },
+                  {
+                    "title": "Eén chip om ETIM uit de bijlagen te vullen.",
+                    "text": "Die vervangt de twee chips op de tabbladen ETIM en Bijlagen."
+                  },
+                  {
+                    "title": "Seymour heeft een bètalabel en laat zien hoe lang hij nadenkt.",
+                    "text": "Na een paar seconden toont de ballon de tijd."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Opgelost",
+                "items": [
+                  "Seymour gebruikt nu het AI-model van de aanbieder die je omgeving koos.",
+                  "Productproblemen staan op ernst, en getallen worden geschreven zoals jouw taal dat doet.",
+                  "Kleine opmaakverbeteringen in het chatpaneel, de paginakop, de kop van de productlijst en het instellingenmenu."
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Seymour bekommt einen Ein-/Aus-Schalter und prüft seine Zahlen",
+            "intro": "Skwirrel 2.4.2 ist ein Update für Seymour AI. Sie schalten ihn für Ihre ganze Umgebung ein oder aus, Sie legen fest, welche ETIM-Klassen er vorschlagen darf, und er prüft die vorgeschlagenen Zahlen anhand Ihrer Produkttexte, bevor er sie als sicher markiert.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Neu",
+                "groups": [
+                  {
+                    "title": "Seymour AI",
+                    "items": [
+                      {
+                        "title": "Schalten Sie Seymour für Ihre Umgebung ein oder aus.",
+                        "text": "Oben in Einstellungen → Seymour AI, für Benutzer, die Einstellungen ändern dürfen. Ausgeschaltet ist Seymour überall ausgeblendet, und eine Nachtschicht endet. Ihre Einstellungen bleiben erhalten, bis Sie ihn wieder einschalten."
+                      },
+                      {
+                        "title": "Legen Sie fest, welche ETIM-Klassen Seymour vorschlagen darf.",
+                        "text": "In Einstellungen → Seymour AI: die Klassen, die er vorschlagen darf, die Klassen und Gruppen, die er nie vorschlägt, nur bereits verwendete Klassen und ein festes ETIM-Release. Bei einem offenen Klassenvorschlag fügt „Diese Klasse nie vorschlagen“ die Klasse zu den übersprungenen hinzu."
+                      },
+                      {
+                        "title": "Seymour schlägt eine eigene Klasse vor.",
+                        "text": "Im Reiter Eigene Klassen eines Produkts schlägt er eine passende Klasse mit Werten für ihre Merkmale vor. „Werte aus den Anhängen füllen“ macht dasselbe für eine Klasse, die das Produkt schon hat."
+                      },
+                      {
+                        "title": "Sehen Sie, woher ein Wert stammt.",
+                        "text": "Seymour liest bis zu 8 Anhänge in einer Antwort. Bei jedem vorgeschlagenen Wert nennt er den Anhang und bei einem PDF die Seite, als Link, der ihn dort öffnet."
+                      },
+                      {
+                        "title": "Finden Sie Produkte mit Seymour.",
+                        "text": "Fragen Sie in Ihren eigenen Worten nach einem Produkt, nach Code, Marke oder einer Eigenschaft wie „eine 2 cm dicke Fliese“: Er öffnet die Produktliste mit den passenden Filtern. Er sagt Ihnen auch, warum Produkte noch nicht bereit für 2BA sind."
+                      },
+                      {
+                        "title": "Filtern Sie einen Vorschlag nach Sicherheit.",
+                        "text": "In der Vollansicht eines ETIM-Vorschlags zeigen Sie nur die Werte, die sicher sind, geprüft werden müssen oder falsch aussehen. „Alle auswählen“ hakt dann nur die sichtbaren Werte an."
+                      },
+                      {
+                        "title": "Schalten Sie intelligente Vorschläge pro Seite aus.",
+                        "text": "In Einstellungen → Seymour AI schalten Sie die Vorschläge auf einer Seite aus oder blenden einen Vorschlag aus."
+                      },
+                      {
+                        "title": "Prüfen Sie SEO-Texte, bevor Sie sie übernehmen.",
+                        "text": "Ein Benutzer, der nicht direkt speichern darf, sendet sie als Änderungsanfrage."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Geändert",
+                "items": [
+                  {
+                    "title": "Seymour prüft die Zahlen, die er vorschlägt.",
+                    "text": "Eine Zahl aus den Produkttexten gilt nur dann als sicher, wenn die Texte sie wirklich nennen, auch in einer anderen Einheit (3 m sind 300 cm). Eine Zahl aus einem Anhang zählt nur, wenn er diesen Anhang tatsächlich gelesen hat."
+                  },
+                  {
+                    "title": "Seymour lernt aus dem, was Sie nicht anhaken.",
+                    "text": "Ein Wert, den Benutzer immer wieder abwählen, wird nicht mehr als sicher markiert."
+                  },
+                  {
+                    "title": "Ein Chip, um ETIM aus den Anhängen zu füllen.",
+                    "text": "Er ersetzt die zwei Chips in den Reitern ETIM und Anhänge."
+                  },
+                  {
+                    "title": "Seymour ist als Beta gekennzeichnet und zeigt, wie lange er nachdenkt.",
+                    "text": "Nach einigen Sekunden zeigt die Sprechblase die Zeit."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Behoben",
+                "items": [
+                  "Seymour verwendet jetzt das KI-Modell des Anbieters, den Ihre Umgebung gewählt hat.",
+                  "Produktprobleme sind nach Schweregrad sortiert, und Zahlen werden so geschrieben, wie Ihre Sprache sie schreibt.",
+                  "Kleinere Layoutkorrekturen im Chatbereich, im Seitenkopf, im Kopf der Produktliste und im Einstellungsmenü."
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Seymour reçoit un interrupteur marche/arrêt et vérifie ses chiffres",
+            "intro": "Skwirrel 2.4.2 est une mise à jour de Seymour AI. Vous l'activez ou le désactivez pour tout votre environnement, vous choisissez les classes ETIM qu'il peut proposer, et il vérifie les chiffres qu'il propose dans vos textes produit avant de les marquer comme sûrs.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Nouveau",
+                "groups": [
+                  {
+                    "title": "Seymour AI",
+                    "items": [
+                      {
+                        "title": "Activez ou désactivez Seymour pour votre environnement.",
+                        "text": "En haut de Paramètres → Seymour AI, pour les utilisateurs autorisés à modifier les paramètres. Désactivé, Seymour est masqué partout et un service de nuit s'arrête. Vos paramètres sont conservés pour le jour où vous le réactivez."
+                      },
+                      {
+                        "title": "Choisissez les classes ETIM que Seymour peut proposer.",
+                        "text": "Dans Paramètres → Seymour AI : les classes qu'il peut proposer, les classes et groupes qu'il ne propose jamais, uniquement les classes déjà utilisées, et une version ETIM fixe. Sur une proposition de classe ouverte, « Ne jamais proposer cette classe » ajoute la classe à celles qu'il ignore."
+                      },
+                      {
+                        "title": "Seymour propose une classe personnalisée.",
+                        "text": "Dans l'onglet Classes personnalisées d'un produit, il propose une classe adaptée au produit, avec des valeurs pour ses caractéristiques. « Remplir les valeurs à partir des pièces jointes » fait de même pour une classe que le produit a déjà."
+                      },
+                      {
+                        "title": "Voyez d'où vient une valeur.",
+                        "text": "Seymour lit jusqu'à 8 pièces jointes dans une réponse. Pour chaque valeur proposée, il indique la pièce jointe et, pour un PDF, la page, sous forme de lien qui l'ouvre à cet endroit."
+                      },
+                      {
+                        "title": "Trouvez des produits avec Seymour.",
+                        "text": "Demandez un produit avec vos propres mots, par code, marque ou propriété, comme « un carreau de 2 cm d'épaisseur » : il ouvre la liste des produits avec les bons filtres. Il vous dit aussi pourquoi des produits ne sont pas encore prêts pour 2BA."
+                      },
+                      {
+                        "title": "Filtrez une proposition par certitude.",
+                        "text": "Dans la vue complète d'une proposition ETIM, n'affichez que les valeurs sûres, à vérifier ou qui semblent fausses. « Tout sélectionner » ne coche alors que les valeurs visibles."
+                      },
+                      {
+                        "title": "Désactivez les suggestions intelligentes par page.",
+                        "text": "Dans Paramètres → Seymour AI, désactivez les suggestions d'une page, ou masquez une suggestion."
+                      },
+                      {
+                        "title": "Vérifiez les textes SEO avant de les reprendre.",
+                        "text": "Un utilisateur qui ne peut pas enregistrer directement les envoie comme demande de modification."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Modifié",
+                "items": [
+                  {
+                    "title": "Seymour vérifie les chiffres qu'il propose.",
+                    "text": "Un chiffre tiré des textes produit n'est marqué comme sûr que si les textes l'indiquent vraiment, même dans une autre unité (3 m font 300 cm). Un chiffre tiré d'une pièce jointe ne compte que s'il a réellement lu cette pièce jointe."
+                  },
+                  {
+                    "title": "Seymour apprend de ce que vous ne cochez pas.",
+                    "text": "Une valeur que les utilisateurs décochent régulièrement n'est plus marquée comme sûre."
+                  },
+                  {
+                    "title": "Une seule puce pour remplir ETIM à partir des pièces jointes.",
+                    "text": "Elle remplace les deux puces des onglets ETIM et Pièces jointes."
+                  },
+                  {
+                    "title": "Seymour porte un label bêta et montre depuis combien de temps il réfléchit.",
+                    "text": "Après quelques secondes, la bulle affiche le temps."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Corrigé",
+                "items": [
+                  "Seymour utilise désormais le modèle d'IA du fournisseur choisi par votre environnement.",
+                  "Les problèmes produit sont triés par gravité, et les nombres sont écrits comme votre langue les écrit.",
+                  "Petites corrections de mise en page dans le panneau de chat, l'en-tête de page, l'en-tête de la liste des produits et le menu des paramètres."
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
     {
       "id": "release-2.4.0",
       "type": "release",

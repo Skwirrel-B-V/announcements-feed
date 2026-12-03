@@ -1,7 +1,77 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-03T12:00:00Z",
+  "updatedAt": "2026-12-03T14:00:00Z",
   "announcements": [
+    {
+      "id": "release-2.4.3",
+      "type": "release",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.4.3",
+        "status": "released",
+        "released_on": "2026-12-03",
+        "icon": "ph-wrench",
+        "locales": {
+          "en-GB": {
+            "title": "Two fixes for Seymour AI",
+            "intro": "Skwirrel 2.4.3 fixes two things in Seymour AI.",
+            "sections": [
+              {
+                "kind": "fixed",
+                "heading": "Fixed",
+                "items": [
+                  "Settings → Seymour AI opens again in an environment where Seymour starts switched off, so you can switch him on there.",
+                  "Seymour no longer tells users whose role may not see product issues which 2BA checks products fail."
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Twee correcties voor Seymour AI",
+            "intro": "Skwirrel 2.4.3 lost twee dingen op in Seymour AI.",
+            "sections": [
+              {
+                "kind": "fixed",
+                "heading": "Opgelost",
+                "items": [
+                  "Instellingen → Seymour AI opent weer in een omgeving waar Seymour uit staat, zodat je hem daar kunt aanzetten.",
+                  "Seymour vertelt gebruikers van wie de rol geen productmeldingen mag zien niet meer welke 2BA-controles producten niet halen."
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Zwei Korrekturen für Seymour AI",
+            "intro": "Skwirrel 2.4.3 behebt zwei Dinge in Seymour AI.",
+            "sections": [
+              {
+                "kind": "fixed",
+                "heading": "Behoben",
+                "items": [
+                  "Einstellungen → Seymour AI öffnet sich wieder in einer Umgebung, in der Seymour ausgeschaltet startet, sodass Sie ihn dort einschalten können.",
+                  "Seymour nennt Benutzern, deren Rolle keine Produktprobleme sehen darf, nicht mehr die 2BA-Prüfungen, die Produkte nicht bestehen."
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Deux corrections pour Seymour AI",
+            "intro": "Skwirrel 2.4.3 corrige deux points dans Seymour AI.",
+            "sections": [
+              {
+                "kind": "fixed",
+                "heading": "Corrigé",
+                "items": [
+                  "Paramètres → Seymour AI s'ouvre de nouveau dans un environnement où Seymour démarre désactivé, pour que vous puissiez l'y activer.",
+                  "Seymour n'indique plus aux utilisateurs dont le rôle ne permet pas de voir les problèmes produit quels contrôles 2BA les produits ne passent pas."
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
     {
       "id": "release-2.4.2",
       "type": "release",

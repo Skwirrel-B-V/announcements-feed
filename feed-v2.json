@@ -1,7 +1,121 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-03T14:00:00Z",
+  "updatedAt": "2026-12-04T12:00:00Z",
   "announcements": [
+    {
+      "id": "release-2.4.4",
+      "type": "release",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.4.4",
+        "status": "released",
+        "released_on": "2026-12-04",
+        "icon": "ph-tree-structure",
+        "locales": {
+          "en-GB": {
+            "title": "ETIM feature groups",
+            "intro": "Skwirrel 2.4.4 adds support for ETIM feature groups: Skwirrel now stores which group each ETIM feature belongs to.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "New",
+                "groups": [
+                  {
+                    "title": "ETIM",
+                    "items": [
+                      {
+                        "title": "Feature groups are stored.",
+                        "text": "With the ETIM updates, Skwirrel takes in the feature groups, their names in the available languages and the group of each feature."
+                      },
+                      {
+                        "title": "A basis for what comes next.",
+                        "text": "You do not see the groups on screens or in exports yet."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "ETIM-kenmerkgroepen",
+            "intro": "Skwirrel 2.4.4 ondersteunt ETIM-kenmerkgroepen: Skwirrel bewaart nu bij welke groep elk ETIM-kenmerk hoort.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Nieuw",
+                "groups": [
+                  {
+                    "title": "ETIM",
+                    "items": [
+                      {
+                        "title": "Kenmerkgroepen worden opgeslagen.",
+                        "text": "Met de ETIM-updates neemt Skwirrel de kenmerkgroepen over, hun namen in de beschikbare talen en de groep van elk kenmerk."
+                      },
+                      {
+                        "title": "Een basis voor wat volgt.",
+                        "text": "Je ziet de groepen nog niet op schermen of in exports."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "ETIM-Merkmalgruppen",
+            "intro": "Skwirrel 2.4.4 unterstützt ETIM-Merkmalgruppen: Skwirrel speichert jetzt, zu welcher Gruppe jedes ETIM-Merkmal gehört.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Neu",
+                "groups": [
+                  {
+                    "title": "ETIM",
+                    "items": [
+                      {
+                        "title": "Merkmalgruppen werden gespeichert.",
+                        "text": "Mit den ETIM-Updates übernimmt Skwirrel die Merkmalgruppen, ihre Namen in den verfügbaren Sprachen und die Gruppe jedes Merkmals."
+                      },
+                      {
+                        "title": "Eine Grundlage für die nächsten Schritte.",
+                        "text": "Die Gruppen sehen Sie noch nicht in Ansichten oder Exporten."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Groupes de caractéristiques ETIM",
+            "intro": "Skwirrel 2.4.4 prend en charge les groupes de caractéristiques ETIM : Skwirrel enregistre désormais le groupe de chaque caractéristique ETIM.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Nouveau",
+                "groups": [
+                  {
+                    "title": "ETIM",
+                    "items": [
+                      {
+                        "title": "Les groupes de caractéristiques sont enregistrés.",
+                        "text": "Avec les mises à jour ETIM, Skwirrel reprend les groupes de caractéristiques, leurs noms dans les langues disponibles et le groupe de chaque caractéristique."
+                      },
+                      {
+                        "title": "Une base pour la suite.",
+                        "text": "Les groupes ne sont pas encore visibles dans les écrans ni dans les exports."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
     {
       "id": "release-2.4.3",
       "type": "release",

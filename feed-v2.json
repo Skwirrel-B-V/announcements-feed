@@ -1,7 +1,355 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-04T12:00:00Z",
+  "updatedAt": "2026-12-08T16:00:00Z",
   "announcements": [
+    {
+      "id": "release-2.4.6",
+      "type": "release",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.4.6",
+        "status": "released",
+        "released_on": "2026-12-08",
+        "icon": "ph-list-checks",
+        "locales": {
+          "en-GB": {
+            "title": "System jobs: tasks and background processes apart",
+            "intro": "Skwirrel 2.4.6 makes System › System jobs easier to read. Real tasks and the background processes that run by themselves each have their own tab, and Skwirrel warns you when a background process is not doing well.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "New",
+                "groups": [
+                  {
+                    "title": "System jobs",
+                    "items": [
+                      {
+                        "title": "Tasks and background processes have their own tab.",
+                        "text": "Tasks shows imports, exports, syncs, datasheets and tasks started by hand, with a plain name, a status, who started it and how long it took. A failed task shows its error. Background processes shows the processes that keep search, data quality and connections up to date, one line each, with their last run and the last 24 hours."
+                      },
+                      {
+                        "title": "Tasks that are waiting or busy update by themselves.",
+                        "text": "Keep the page open and you see a task go from waiting to busy to done, without reloading."
+                      },
+                      {
+                        "title": "Fewer repeated lines.",
+                        "text": "When the same task runs several times in a row with the same result, the runs are stacked under the newest. You can fold them out. A filter at the top right shows open, failed or done tasks."
+                      },
+                      {
+                        "title": "A warning when a background process is not doing well.",
+                        "text": "When a process has not run for too long, fails three times in a row or hangs, the tab says why and users who may view System jobs get a warning in the bell. Closed warnings come back after a day while the problem lasts, and disappear when it is solved."
+                      },
+                      {
+                        "title": "Start a task from a menu.",
+                        "text": "Manual start opens a menu under the button, with a Start button per task. A task that was started recently says when it can start again."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Systeemtaken: taken en achtergrondprocessen apart",
+            "intro": "Skwirrel 2.4.6 maakt Systeem › Systeemtaken overzichtelijker. Echte taken en de achtergrondprocessen die vanzelf draaien hebben elk een eigen tabblad, en Skwirrel waarschuwt je als een achtergrondproces niet goed loopt.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Nieuw",
+                "groups": [
+                  {
+                    "title": "Systeemtaken",
+                    "items": [
+                      {
+                        "title": "Taken en achtergrondprocessen hebben een eigen tabblad.",
+                        "text": "Taken toont imports, exports, synchronisaties, datasheets en taken die je zelf start, met een duidelijke naam, een status, wie hem startte en hoe lang hij duurde. Bij een mislukte taak zie je de foutmelding. Achtergrondprocessen toont de processen die zoeken, datakwaliteit en koppelingen bijhouden, één regel per proces, met de laatste run en de afgelopen 24 uur."
+                      },
+                      {
+                        "title": "Taken die wachten of bezig zijn werken zichzelf bij.",
+                        "text": "Laat de pagina open staan en je ziet een taak van wachten naar bezig naar klaar gaan, zonder te herladen."
+                      },
+                      {
+                        "title": "Minder herhaalde regels.",
+                        "text": "Draait dezelfde taak een paar keer achter elkaar met dezelfde uitkomst, dan staan die runs gestapeld onder de nieuwste. Je kunt ze uitklappen. Met het filter rechtsboven zie je open, mislukte of afgeronde taken."
+                      },
+                      {
+                        "title": "Een waarschuwing als een achtergrondproces niet goed loopt.",
+                        "text": "Draait een proces te lang niet, mislukt het drie keer achter elkaar of blijft het hangen, dan zie je op het tabblad waarom en krijgen gebruikers die systeemtaken mogen bekijken een melding in de bel. Een gesloten melding komt na een dag terug zolang het probleem er is, en verdwijnt als het opgelost is."
+                      },
+                      {
+                        "title": "Start een taak vanuit een menu.",
+                        "text": "Handmatige start opent een menu onder de knop, met een Start-knop per taak. Bij een taak die net gestart is zie je wanneer hij weer kan starten."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Systemaufträge: Aufgaben und Hintergrundprozesse getrennt",
+            "intro": "Skwirrel 2.4.6 macht System › Systemaufträge übersichtlicher. Echte Aufgaben und die Hintergrundprozesse, die von selbst laufen, haben jeweils einen eigenen Tab, und Skwirrel warnt Sie, wenn ein Hintergrundprozess nicht richtig läuft.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Neu",
+                "groups": [
+                  {
+                    "title": "Systemaufträge",
+                    "items": [
+                      {
+                        "title": "Aufgaben und Hintergrundprozesse haben einen eigenen Tab.",
+                        "text": "Aufgaben zeigt Importe, Exporte, Synchronisierungen, Datenblätter und von Hand gestartete Aufgaben, mit einem verständlichen Namen, einem Status, wer sie gestartet hat und wie lange sie gedauert hat. Bei einer fehlgeschlagenen Aufgabe sehen Sie die Fehlermeldung. Hintergrundprozesse zeigt die Prozesse, die Suche, Datenqualität und Anbindungen aktuell halten, eine Zeile pro Prozess, mit dem letzten Lauf und den letzten 24 Stunden."
+                      },
+                      {
+                        "title": "Wartende und laufende Aufgaben aktualisieren sich selbst.",
+                        "text": "Lassen Sie die Seite offen, dann sehen Sie, wie eine Aufgabe von wartend über läuft zu fertig wechselt, ohne neu zu laden."
+                      },
+                      {
+                        "title": "Weniger wiederholte Zeilen.",
+                        "text": "Läuft dieselbe Aufgabe mehrmals hintereinander mit demselben Ergebnis, werden die Läufe unter dem neuesten gestapelt. Sie können sie aufklappen. Mit dem Filter oben rechts sehen Sie offene, fehlgeschlagene oder erledigte Aufgaben."
+                      },
+                      {
+                        "title": "Eine Warnung, wenn ein Hintergrundprozess nicht richtig läuft.",
+                        "text": "Läuft ein Prozess zu lange nicht, schlägt er dreimal hintereinander fehl oder hängt er, zeigt der Tab den Grund, und Benutzer, die Systemaufträge sehen dürfen, erhalten eine Meldung in der Glocke. Eine geschlossene Meldung kommt nach einem Tag wieder, solange das Problem besteht, und verschwindet, wenn es gelöst ist."
+                      },
+                      {
+                        "title": "Eine Aufgabe aus einem Menü starten.",
+                        "text": "Manueller Start öffnet ein Menü unter der Schaltfläche, mit einer Start-Schaltfläche pro Aufgabe. Bei einer gerade gestarteten Aufgabe sehen Sie, wann sie wieder starten kann."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Tâches système : tâches et processus d'arrière-plan séparés",
+            "intro": "Skwirrel 2.4.6 rend Système › Tâches système plus lisible. Les vraies tâches et les processus d'arrière-plan qui tournent seuls ont chacun leur onglet, et Skwirrel vous avertit lorsqu'un processus d'arrière-plan ne fonctionne pas bien.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Nouveau",
+                "groups": [
+                  {
+                    "title": "Tâches système",
+                    "items": [
+                      {
+                        "title": "Les tâches et les processus d'arrière-plan ont chacun leur onglet.",
+                        "text": "Tâches affiche les imports, exports, synchronisations, fiches techniques et les tâches lancées à la main, avec un nom clair, un statut, qui l'a lancée et sa durée. Une tâche échouée affiche son message d'erreur. Processus d'arrière-plan affiche les processus qui tiennent à jour la recherche, la qualité des données et les connexions, une ligne par processus, avec la dernière exécution et les dernières 24 heures."
+                      },
+                      {
+                        "title": "Les tâches en attente ou en cours se mettent à jour seules.",
+                        "text": "Laissez la page ouverte et vous voyez une tâche passer d'en attente à en cours puis à terminée, sans recharger."
+                      },
+                      {
+                        "title": "Moins de lignes répétées.",
+                        "text": "Quand la même tâche s'exécute plusieurs fois de suite avec le même résultat, les exécutions sont regroupées sous la plus récente. Vous pouvez les déplier. Le filtre en haut à droite affiche les tâches ouvertes, échouées ou terminées."
+                      },
+                      {
+                        "title": "Un avertissement lorsqu'un processus d'arrière-plan ne fonctionne pas bien.",
+                        "text": "Quand un processus ne s'est pas exécuté depuis trop longtemps, échoue trois fois de suite ou reste bloqué, l'onglet en indique la raison et les utilisateurs qui peuvent voir les tâches système reçoivent un avertissement dans la cloche. Un avertissement fermé revient après un jour tant que le problème dure, et disparaît une fois résolu."
+                      },
+                      {
+                        "title": "Lancer une tâche depuis un menu.",
+                        "text": "Démarrage manuel ouvre un menu sous le bouton, avec un bouton Démarrer par tâche. Pour une tâche lancée récemment, vous voyez quand elle pourra redémarrer."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "release-2.4.5",
+      "type": "release",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.4.5",
+        "status": "released",
+        "released_on": "2026-12-08",
+        "icon": "ph-squares-four",
+        "locales": {
+          "en-GB": {
+            "title": "Menus within menus for add-ons, and a quicker way to Seymour",
+            "intro": "Skwirrel 2.4.5 lets add-ons organise their pages in menus within menus and add their own tabs to categories, and saves a category more reliably.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "New",
+                "groups": [
+                  {
+                    "title": "Add-ons",
+                    "items": [
+                      {
+                        "title": "Menus within menus.",
+                        "text": "An add-on with many pages can group them in the main menu, a group inside a group where needed. Without such an add-on the menu stays exactly as it was."
+                      },
+                      {
+                        "title": "Add-on tabs on categories.",
+                        "text": "An add-on can show its own tab with fields on the category edit page, as it already could on the product page."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Changed",
+                "items": [
+                  {
+                    "title": "Seymour can help: straight to the settings.",
+                    "text": "On the Data Dashboard, where Seymour AI is not set up yet, \"Seymour can help you solve issues\" now takes users who may change settings straight to Settings → Seymour AI."
+                  },
+                  {
+                    "title": "Saving a category is all or nothing.",
+                    "text": "A category is saved with its translations, attachments, classes and features in one go, so a failure no longer leaves part of it saved."
+                  },
+                  {
+                    "title": "Technical update.",
+                    "text": "Skwirrel now runs on PHP 8.5 only. You do not have to do anything for this."
+                  }
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Menu's in menu's voor add-ons, en sneller naar Seymour",
+            "intro": "Skwirrel 2.4.5 laat add-ons hun pagina's ordenen in menu's binnen menu's en eigen tabbladen toevoegen aan categorieën, en slaat een categorie betrouwbaarder op.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Nieuw",
+                "groups": [
+                  {
+                    "title": "Add-ons",
+                    "items": [
+                      {
+                        "title": "Menu's binnen menu's.",
+                        "text": "Een add-on met veel pagina's kan die in het hoofdmenu groeperen, zo nodig een groep binnen een groep. Zonder zo'n add-on blijft het menu precies zoals het was."
+                      },
+                      {
+                        "title": "Tabbladen van add-ons bij categorieën.",
+                        "text": "Een add-on kan een eigen tabblad met velden tonen bij het bewerken van een categorie, zoals dat al kon bij een product."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Gewijzigd",
+                "items": [
+                  {
+                    "title": "Seymour kan helpen: direct naar de instellingen.",
+                    "text": "Op het Data Dashboard, waar Seymour AI nog niet is ingesteld, brengt \"Seymour kan je helpen problemen op te lossen\" gebruikers die instellingen mogen wijzigen nu direct naar Instellingen → Seymour AI."
+                  },
+                  {
+                    "title": "Een categorie opslaan is alles of niets.",
+                    "text": "Een categorie wordt in één keer opgeslagen met haar vertalingen, bijlagen, klassen en kenmerken, zodat een fout niet meer een half opgeslagen categorie achterlaat."
+                  },
+                  {
+                    "title": "Technische update.",
+                    "text": "Skwirrel draait nu alleen nog op PHP 8.5. Je hoeft hiervoor niets te doen."
+                  }
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Menüs in Menüs für Add-ons und schneller zu Seymour",
+            "intro": "Mit Skwirrel 2.4.5 können Add-ons ihre Seiten in Menüs innerhalb von Menüs ordnen und eigene Tabs zu Kategorien hinzufügen, und eine Kategorie wird zuverlässiger gespeichert.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Neu",
+                "groups": [
+                  {
+                    "title": "Add-ons",
+                    "items": [
+                      {
+                        "title": "Menüs innerhalb von Menüs.",
+                        "text": "Ein Add-on mit vielen Seiten kann diese im Hauptmenü gruppieren, bei Bedarf eine Gruppe in einer Gruppe. Ohne ein solches Add-on bleibt das Menü genau wie bisher."
+                      },
+                      {
+                        "title": "Tabs von Add-ons bei Kategorien.",
+                        "text": "Ein Add-on kann beim Bearbeiten einer Kategorie einen eigenen Tab mit Feldern zeigen, wie es bei Produkten schon möglich war."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Geändert",
+                "items": [
+                  {
+                    "title": "Seymour kann helfen: direkt zu den Einstellungen.",
+                    "text": "Im Data Dashboard, wo Seymour AI noch nicht eingerichtet ist, führt „Seymour kann Ihnen helfen, Probleme zu lösen“ Benutzer, die Einstellungen ändern dürfen, jetzt direkt zu Einstellungen → Seymour AI."
+                  },
+                  {
+                    "title": "Eine Kategorie speichern: alles oder nichts.",
+                    "text": "Eine Kategorie wird mit ihren Übersetzungen, Anhängen, Klassen und Merkmalen in einem Schritt gespeichert, sodass ein Fehler keine halb gespeicherte Kategorie mehr hinterlässt."
+                  },
+                  {
+                    "title": "Technisches Update.",
+                    "text": "Skwirrel läuft jetzt nur noch mit PHP 8.5. Sie müssen dafür nichts tun."
+                  }
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Des menus dans les menus pour les modules, et un accès plus rapide à Seymour",
+            "intro": "Skwirrel 2.4.5 permet aux modules de ranger leurs pages dans des menus imbriqués et d'ajouter leurs propres onglets aux catégories, et enregistre une catégorie de façon plus fiable.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Nouveau",
+                "groups": [
+                  {
+                    "title": "Modules",
+                    "items": [
+                      {
+                        "title": "Des menus dans les menus.",
+                        "text": "Un module avec beaucoup de pages peut les regrouper dans le menu principal, un groupe dans un groupe si nécessaire. Sans un tel module, le menu reste exactement le même."
+                      },
+                      {
+                        "title": "Des onglets de modules sur les catégories.",
+                        "text": "Un module peut afficher son propre onglet avec des champs lors de la modification d'une catégorie, comme c'était déjà possible pour un produit."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Modifié",
+                "items": [
+                  {
+                    "title": "Seymour peut aider : directement vers les paramètres.",
+                    "text": "Sur le Data Dashboard, là où Seymour AI n'est pas encore configuré, « Seymour peut vous aider à résoudre les problèmes » mène désormais les utilisateurs autorisés à modifier les paramètres directement vers Paramètres → Seymour AI."
+                  },
+                  {
+                    "title": "Enregistrer une catégorie : tout ou rien.",
+                    "text": "Une catégorie est enregistrée en une seule fois avec ses traductions, pièces jointes, classes et caractéristiques, si bien qu'une erreur ne laisse plus une catégorie à moitié enregistrée."
+                  },
+                  {
+                    "title": "Mise à jour technique.",
+                    "text": "Skwirrel fonctionne désormais uniquement avec PHP 8.5. Vous n'avez rien à faire."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
     {
       "id": "release-2.4.4",
       "type": "release",

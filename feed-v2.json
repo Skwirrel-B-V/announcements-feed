@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T16:00:00Z",
+  "updatedAt": "2026-12-08T17:00:00Z",
   "announcements": [
     {
       "id": "release-2.4.6",
       "type": "release",
       "publishedAt": "2026-12-08T00:00:00Z",
-      "revision": 1,
+      "revision": 2,
       "releaseNotes": {
         "version": "2.4.6",
         "status": "released",
@@ -47,6 +47,13 @@
                     ]
                   }
                 ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Fixed",
+                "items": [
+                  "In French, System jobs is now called \"Tâches système\", also in the menu, the permissions and the recent datasheet tasks. It used to read as jobs in the sense of employment."
+                ]
               }
             ]
           },
@@ -83,6 +90,13 @@
                       }
                     ]
                   }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Opgelost",
+                "items": [
+                  "In het Frans heet Systeemtaken nu \"Tâches système\", ook in het menu, bij de rechten en bij de recente datasheettaken. Eerder stond er een woord dat 'banen' betekent."
                 ]
               }
             ]
@@ -121,6 +135,13 @@
                     ]
                   }
                 ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Behoben",
+                "items": [
+                  "Auf Französisch heißen die Systemaufträge jetzt „Tâches système“, auch im Menü, bei den Berechtigungen und bei den letzten Datenblatt-Aufgaben. Vorher stand dort ein Wort, das „Arbeitsstellen“ bedeutet."
+                ]
               }
             ]
           },
@@ -157,6 +178,13 @@
                       }
                     ]
                   }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Corrigé",
+                "items": [
+                  "Les tâches système s'appellent désormais « Tâches système », aussi dans le menu, les autorisations et les tâches récentes des fiches techniques. Auparavant, le libellé parlait d'« emplois »."
                 ]
               }
             ]

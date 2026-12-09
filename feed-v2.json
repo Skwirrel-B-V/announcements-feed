@@ -1,7 +1,137 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T17:00:00Z",
+  "updatedAt": "2026-12-09T17:00:00Z",
   "announcements": [
+    {
+      "id": "release-2.4.7",
+      "type": "release",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.4.7",
+        "status": "released",
+        "released_on": "2026-12-09",
+        "icon": "ph-list-plus",
+        "locales": {
+          "en-GB": {
+            "title": "Groundwork in the product list",
+            "intro": "Skwirrel 2.4.7 is a small update. It lays groundwork in the product list and tidies up behind the scenes. Nothing changes in how you work.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "New",
+                "groups": [
+                  {
+                    "title": "Product list",
+                    "items": [
+                      {
+                        "title": "Room for your own quick filters and title fields.",
+                        "text": "The product list can show extra quick filters and title fields that come with your own setup. Without them the list stays as it is."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Fixed",
+                "items": [
+                  "The components that read PDF and Excel files are updated to their latest versions.",
+                  "An old setting for a help video that was no longer shown is removed."
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Basis in de productlijst",
+            "intro": "Skwirrel 2.4.7 is een kleine update. Hij legt een basis in de productlijst en ruimt achter de schermen op. Er verandert niets aan hoe je werkt.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Nieuw",
+                "groups": [
+                  {
+                    "title": "Productlijst",
+                    "items": [
+                      {
+                        "title": "Ruimte voor eigen snelfilters en titelvelden.",
+                        "text": "De productlijst kan extra snelfilters en titelvelden tonen die bij jullie eigen inrichting horen. Zonder die inrichting blijft de lijst zoals hij is."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Opgelost",
+                "items": [
+                  "De onderdelen die PDF- en Excel-bestanden lezen zijn bijgewerkt naar hun nieuwste versie.",
+                  "Een oude instelling voor een helpvideo die niet meer getoond werd, is verwijderd."
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Grundlage in der Produktliste",
+            "intro": "Skwirrel 2.4.7 ist ein kleines Update. Es legt eine Grundlage in der Produktliste und räumt im Hintergrund auf. An Ihrer Arbeitsweise ändert sich nichts.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Neu",
+                "groups": [
+                  {
+                    "title": "Produktliste",
+                    "items": [
+                      {
+                        "title": "Platz für eigene Schnellfilter und Titelfelder.",
+                        "text": "Die Produktliste kann zusätzliche Schnellfilter und Titelfelder anzeigen, die zu Ihrer eigenen Einrichtung gehören. Ohne sie bleibt die Liste, wie sie ist."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Behoben",
+                "items": [
+                  "Die Komponenten, die PDF- und Excel-Dateien lesen, sind auf ihre neueste Version aktualisiert.",
+                  "Eine alte Einstellung für ein Hilfevideo, das nicht mehr angezeigt wurde, ist entfernt."
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Une base dans la liste des produits",
+            "intro": "Skwirrel 2.4.7 est une petite mise à jour. Elle pose une base dans la liste des produits et fait du rangement en coulisses. Rien ne change dans votre façon de travailler.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Nouveau",
+                "groups": [
+                  {
+                    "title": "Liste des produits",
+                    "items": [
+                      {
+                        "title": "De la place pour vos propres filtres rapides et champs de titre.",
+                        "text": "La liste des produits peut afficher des filtres rapides et des champs de titre supplémentaires propres à votre configuration. Sans eux, la liste reste telle quelle."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Corrigé",
+                "items": [
+                  "Les composants qui lisent les fichiers PDF et Excel sont mis à jour vers leur dernière version.",
+                  "Un ancien réglage pour une vidéo d'aide qui n'était plus affichée est supprimé."
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
     {
       "id": "release-2.4.6",
       "type": "release",

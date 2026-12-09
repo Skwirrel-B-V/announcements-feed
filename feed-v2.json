@@ -1,7 +1,384 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09T17:00:00Z",
+  "updatedAt": "2026-12-09T18:00:00Z",
   "announcements": [
+    {
+      "id": "release-2.5.0",
+      "type": "upcoming",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.5.0",
+        "status": "upcoming",
+        "icon": "ph-shield-check",
+        "locales": {
+          "en-GB": {
+            "title": "Coming in 2.5.0: two-step login and better protected files",
+            "intro": "Skwirrel 2.5.0 is on its way. It adds two-step login with passkeys, protects your stored files with a login, and makes sure every list, search and download shows only what your role may see. Below is what is coming and what to prepare.",
+            "sections": [
+              {
+                "kind": "action",
+                "heading": "Prepare for 2.5.0",
+                "items": [
+                  {
+                    "title": "Does another system fetch images or attachments from Skwirrel, such as a webshop?",
+                    "text": "From 2.5.0 every stored file needs a login. The system must send its API token in a header, and its web service client needs the right to fetch files. Clients that may already read products or attachments get that right with the update. Please inform the people who built the connection now."
+                  },
+                  {
+                    "title": "Do you send exports with links to files?",
+                    "text": "Recipients such as 2BA cannot log in. In 2.5.0 an export profile can write links that open without a login until they expire. Existing profiles of the supported formats start with links that work for 30 days. You can change this per export profile."
+                  },
+                  {
+                    "title": "Do you use web publications?",
+                    "text": "Every publication needs a username and password. A publication without one cannot be opened until you set it. You can set them now."
+                  },
+                  {
+                    "title": "Do several people share one account?",
+                    "text": "From 2.5.0 a login ends the sessions of that account in other browsers and on other devices. Give everyone their own account."
+                  }
+                ]
+              },
+              {
+                "kind": "new",
+                "heading": "New",
+                "groups": [
+                  {
+                    "title": "Two-step login",
+                    "items": [
+                      {
+                        "title": "A second step after your password.",
+                        "text": "Choose an authenticator app, a code by email or a passkey under Profile, Security. You can trust a browser for 30 days."
+                      },
+                      {
+                        "title": "Sign in with a passkey.",
+                        "text": "With a passkey you can sign in without typing a password."
+                      },
+                      "You get recovery codes for when you lose your phone or key, and a user manager can reset a locked-out user."
+                    ]
+                  },
+                  {
+                    "title": "Product list",
+                    "items": [
+                      "Sort on status, manufacturer, brand, model and ETIM class. Sorting on ETIM class is much faster.",
+                      "A search between quotes, such as \"15 mm\", finds the whole phrase, also with short words.",
+                      "After a login you go back to the page you were on."
+                    ]
+                  },
+                  {
+                    "title": "ETIM and 2BA",
+                    "items": [
+                      "The ETIM tab groups features under their feature group.",
+                      "A 2BA account has a Test connection button, and its password is stored encrypted."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Changed",
+                "items": [
+                  {
+                    "title": "What a role hides stays hidden everywhere.",
+                    "text": "Search, sorting, filters, history, change requests, prices, downloads and datasheets now follow the fields a role may see."
+                  },
+                  {
+                    "title": "Copying a product leaves out unique codes.",
+                    "text": "A copy no longer takes the product codes, GTINs and web address that must be unique. You fill them in yourself."
+                  },
+                  {
+                    "title": "Web hooks only send to web addresses.",
+                    "text": "A web hook with an address that does not start with http or https is switched off."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Fixed",
+                "items": [
+                  "Many fixes in imports and exports: BMEcat, ETIM xChange, 2BA, EZ-base, Datanorm, ICC and spreadsheets store and write the right values.",
+                  "Large SALES005 and EZ-base exports no longer run out of memory.",
+                  "Saving and copying products, prices and attachments no longer leaves half a change behind.",
+                  "A DeepL API Free key works for translations."
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Binnenkort in 2.5.0: inloggen in twee stappen en beter beschermde bestanden",
+            "intro": "Skwirrel 2.5.0 komt eraan. Hij voegt inloggen in twee stappen met passkeys toe, beschermt je opgeslagen bestanden met een login en zorgt dat elke lijst, zoekopdracht en download alleen toont wat je rol mag zien. Hieronder lees je wat er komt en wat je kunt voorbereiden.",
+            "sections": [
+              {
+                "kind": "action",
+                "heading": "Voorbereiden op 2.5.0",
+                "items": [
+                  {
+                    "title": "Haalt een ander systeem afbeeldingen of bijlagen uit Skwirrel, zoals een webshop?",
+                    "text": "Vanaf 2.5.0 is voor elk opgeslagen bestand een login nodig. Het systeem moet zijn API-token in een header meesturen, en zijn webserviceclient heeft het recht nodig om bestanden op te halen. Clients die al producten of bijlagen mogen lezen, krijgen dat recht met de update. Laat het de bouwers van de koppeling nu weten."
+                  },
+                  {
+                    "title": "Verstuur je exports met links naar bestanden?",
+                    "text": "Ontvangers zoals 2BA kunnen niet inloggen. In 2.5.0 kan een exportprofiel links schrijven die zonder login openen tot ze verlopen. Bestaande profielen van de ondersteunde formaten beginnen met links die 30 dagen werken. Je past dit per exportprofiel aan."
+                  },
+                  {
+                    "title": "Gebruik je webpublicaties?",
+                    "text": "Elke publicatie heeft een gebruikersnaam en wachtwoord nodig. Een publicatie zonder kan pas weer geopend worden als je ze instelt. Je kunt ze nu al instellen."
+                  },
+                  {
+                    "title": "Delen meerdere mensen één account?",
+                    "text": "Vanaf 2.5.0 beëindigt een login de sessies van dat account in andere browsers en op andere apparaten. Geef iedereen een eigen account."
+                  }
+                ]
+              },
+              {
+                "kind": "new",
+                "heading": "Nieuw",
+                "groups": [
+                  {
+                    "title": "Inloggen in twee stappen",
+                    "items": [
+                      {
+                        "title": "Een tweede stap na je wachtwoord.",
+                        "text": "Kies een authenticator-app, een code per e-mail of een passkey onder Profiel, Beveiliging. Je kunt een browser 30 dagen vertrouwen."
+                      },
+                      {
+                        "title": "Inloggen met een passkey.",
+                        "text": "Met een passkey log je in zonder een wachtwoord te typen."
+                      },
+                      "Je krijgt herstelcodes voor als je je telefoon of sleutel kwijt bent, en een gebruikersbeheerder kan een buitengesloten gebruiker resetten."
+                    ]
+                  },
+                  {
+                    "title": "Productlijst",
+                    "items": [
+                      "Sorteer op status, fabrikant, merk, model en ETIM-klasse. Sorteren op ETIM-klasse is veel sneller.",
+                      "Een zoekopdracht tussen aanhalingstekens, zoals \"15 mm\", vindt de hele woordgroep, ook met korte woorden.",
+                      "Na het inloggen ga je terug naar de pagina waar je was."
+                    ]
+                  },
+                  {
+                    "title": "ETIM en 2BA",
+                    "items": [
+                      "Het ETIM-tabblad groepeert kenmerken onder hun kenmerkgroep.",
+                      "Een 2BA-account heeft een knop Verbinding testen, en het wachtwoord wordt versleuteld opgeslagen."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Gewijzigd",
+                "items": [
+                  {
+                    "title": "Wat een rol verbergt, blijft overal verborgen.",
+                    "text": "Zoeken, sorteren, filters, historie, wijzigingsverzoeken, prijzen, downloads en datasheets volgen nu de velden die een rol mag zien."
+                  },
+                  {
+                    "title": "Een product kopiëren laat unieke codes weg.",
+                    "text": "Een kopie neemt de productcodes, GTIN's en het webadres die uniek moeten zijn niet meer over. Die vul je zelf in."
+                  },
+                  {
+                    "title": "Webhooks sturen alleen naar webadressen.",
+                    "text": "Een webhook met een adres dat niet met http of https begint, wordt uitgezet."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Opgelost",
+                "items": [
+                  "Veel verbeteringen in imports en exports: BMEcat, ETIM xChange, 2BA, EZ-base, Datanorm, ICC en spreadsheets slaan de juiste waarden op en schrijven ze goed weg.",
+                  "Grote SALES005- en EZ-base-exports lopen niet meer vast op geheugen.",
+                  "Producten, prijzen en bijlagen opslaan en kopiëren laat geen halve wijziging meer achter.",
+                  "Een DeepL API Free-sleutel werkt voor vertalingen."
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Demnächst in 2.5.0: Anmeldung in zwei Schritten und besser geschützte Dateien",
+            "intro": "Skwirrel 2.5.0 ist unterwegs. Es bringt die Anmeldung in zwei Schritten mit Passkeys, schützt Ihre gespeicherten Dateien mit einer Anmeldung und sorgt dafür, dass jede Liste, Suche und jeder Download nur zeigt, was Ihre Rolle sehen darf. Hier lesen Sie, was kommt und was Sie vorbereiten können.",
+            "sections": [
+              {
+                "kind": "action",
+                "heading": "Vorbereitung auf 2.5.0",
+                "items": [
+                  {
+                    "title": "Holt ein anderes System Bilder oder Anhänge aus Skwirrel, etwa ein Webshop?",
+                    "text": "Ab 2.5.0 braucht jede gespeicherte Datei eine Anmeldung. Das System muss sein API-Token in einem Header mitsenden, und sein Webservice-Client braucht das Recht, Dateien abzurufen. Clients, die bereits Produkte oder Anhänge lesen dürfen, erhalten dieses Recht mit dem Update. Bitte informieren Sie jetzt die Entwickler der Anbindung."
+                  },
+                  {
+                    "title": "Versenden Sie Exporte mit Links zu Dateien?",
+                    "text": "Empfänger wie 2BA können sich nicht anmelden. In 2.5.0 kann ein Exportprofil Links schreiben, die ohne Anmeldung öffnen, bis sie ablaufen. Bestehende Profile der unterstützten Formate beginnen mit Links, die 30 Tage gelten. Sie können das pro Exportprofil ändern."
+                  },
+                  {
+                    "title": "Nutzen Sie Webpublikationen?",
+                    "text": "Jede Publikation braucht einen Benutzernamen und ein Passwort. Eine Publikation ohne diese Angaben lässt sich erst wieder öffnen, wenn Sie sie festlegen. Sie können sie schon jetzt festlegen."
+                  },
+                  {
+                    "title": "Teilen sich mehrere Personen ein Konto?",
+                    "text": "Ab 2.5.0 beendet eine Anmeldung die Sitzungen dieses Kontos in anderen Browsern und auf anderen Geräten. Geben Sie jeder Person ein eigenes Konto."
+                  }
+                ]
+              },
+              {
+                "kind": "new",
+                "heading": "Neu",
+                "groups": [
+                  {
+                    "title": "Anmeldung in zwei Schritten",
+                    "items": [
+                      {
+                        "title": "Ein zweiter Schritt nach Ihrem Passwort.",
+                        "text": "Wählen Sie unter Profil, Sicherheit eine Authenticator-App, einen Code per E-Mail oder einen Passkey. Einem Browser können Sie 30 Tage lang vertrauen."
+                      },
+                      {
+                        "title": "Anmelden mit einem Passkey.",
+                        "text": "Mit einem Passkey melden Sie sich an, ohne ein Passwort einzugeben."
+                      },
+                      "Sie erhalten Wiederherstellungscodes für den Fall, dass Sie Ihr Telefon oder Ihren Schlüssel verlieren, und ein Benutzerverwalter kann einen ausgesperrten Benutzer zurücksetzen."
+                    ]
+                  },
+                  {
+                    "title": "Produktliste",
+                    "items": [
+                      "Sortieren nach Status, Hersteller, Marke, Modell und ETIM-Klasse. Das Sortieren nach ETIM-Klasse ist viel schneller.",
+                      "Eine Suche in Anführungszeichen, etwa \"15 mm\", findet die ganze Wortgruppe, auch mit kurzen Wörtern.",
+                      "Nach der Anmeldung kehren Sie zu der Seite zurück, auf der Sie waren."
+                    ]
+                  },
+                  {
+                    "title": "ETIM und 2BA",
+                    "items": [
+                      "Der ETIM-Reiter gruppiert Merkmale nach ihrer Merkmalsgruppe.",
+                      "Ein 2BA-Konto hat eine Schaltfläche Verbindung testen, und sein Passwort wird verschlüsselt gespeichert."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Geändert",
+                "items": [
+                  {
+                    "title": "Was eine Rolle ausblendet, bleibt überall ausgeblendet.",
+                    "text": "Suche, Sortierung, Filter, Verlauf, Änderungsanfragen, Preise, Downloads und Datenblätter folgen jetzt den Feldern, die eine Rolle sehen darf."
+                  },
+                  {
+                    "title": "Beim Kopieren eines Produkts entfallen eindeutige Codes.",
+                    "text": "Eine Kopie übernimmt die Produktcodes, GTINs und die Webadresse, die eindeutig sein müssen, nicht mehr. Diese tragen Sie selbst ein."
+                  },
+                  {
+                    "title": "Webhooks senden nur an Webadressen.",
+                    "text": "Ein Webhook mit einer Adresse, die nicht mit http oder https beginnt, wird ausgeschaltet."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Behoben",
+                "items": [
+                  "Viele Korrekturen bei Importen und Exporten: BMEcat, ETIM xChange, 2BA, EZ-base, Datanorm, ICC und Tabellen speichern und schreiben die richtigen Werte.",
+                  "Große SALES005- und EZ-base-Exporte laufen nicht mehr in Speicherprobleme.",
+                  "Das Speichern und Kopieren von Produkten, Preisen und Anhängen hinterlässt keine halben Änderungen mehr.",
+                  "Ein DeepL-API-Free-Schlüssel funktioniert für Übersetzungen."
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Bientôt dans 2.5.0 : connexion en deux étapes et fichiers mieux protégés",
+            "intro": "Skwirrel 2.5.0 arrive. Cette version ajoute la connexion en deux étapes avec les clés d'accès, protège vos fichiers stockés par une connexion et veille à ce que chaque liste, recherche et téléchargement n'affiche que ce que votre rôle peut voir. Voici ce qui arrive et ce que vous pouvez préparer.",
+            "sections": [
+              {
+                "kind": "action",
+                "heading": "Préparer la version 2.5.0",
+                "items": [
+                  {
+                    "title": "Un autre système récupère-t-il des images ou des pièces jointes dans Skwirrel, comme une boutique en ligne ?",
+                    "text": "À partir de la 2.5.0, chaque fichier stocké demande une connexion. Le système doit envoyer son jeton d'API dans un en-tête, et son client de service web a besoin du droit de récupérer des fichiers. Les clients qui peuvent déjà lire les produits ou les pièces jointes reçoivent ce droit avec la mise à jour. Prévenez dès maintenant les personnes qui ont construit la connexion."
+                  },
+                  {
+                    "title": "Envoyez-vous des exports avec des liens vers des fichiers ?",
+                    "text": "Les destinataires comme 2BA ne peuvent pas se connecter. Dans la 2.5.0, un profil d'export peut écrire des liens qui s'ouvrent sans connexion jusqu'à leur expiration. Les profils existants des formats pris en charge commencent avec des liens valables 30 jours. Vous pouvez modifier cela par profil d'export."
+                  },
+                  {
+                    "title": "Utilisez-vous des publications web ?",
+                    "text": "Chaque publication a besoin d'un nom d'utilisateur et d'un mot de passe. Une publication sans eux ne peut plus être ouverte tant que vous ne les avez pas définis. Vous pouvez les définir dès maintenant."
+                  },
+                  {
+                    "title": "Plusieurs personnes partagent-elles un même compte ?",
+                    "text": "À partir de la 2.5.0, une connexion met fin aux sessions de ce compte dans les autres navigateurs et sur les autres appareils. Donnez à chacun son propre compte."
+                  }
+                ]
+              },
+              {
+                "kind": "new",
+                "heading": "Nouveau",
+                "groups": [
+                  {
+                    "title": "Connexion en deux étapes",
+                    "items": [
+                      {
+                        "title": "Une deuxième étape après votre mot de passe.",
+                        "text": "Choisissez une application d'authentification, un code par e-mail ou une clé d'accès dans Profil, Sécurité. Vous pouvez faire confiance à un navigateur pendant 30 jours."
+                      },
+                      {
+                        "title": "Se connecter avec une clé d'accès.",
+                        "text": "Avec une clé d'accès, vous vous connectez sans saisir de mot de passe."
+                      },
+                      "Vous recevez des codes de récupération en cas de perte de votre téléphone ou de votre clé, et un gestionnaire d'utilisateurs peut réinitialiser un utilisateur bloqué."
+                    ]
+                  },
+                  {
+                    "title": "Liste des produits",
+                    "items": [
+                      "Triez par statut, fabricant, marque, modèle et classe ETIM. Le tri par classe ETIM est beaucoup plus rapide.",
+                      "Une recherche entre guillemets, comme \"15 mm\", trouve l'expression entière, même avec des mots courts.",
+                      "Après la connexion, vous revenez à la page où vous étiez."
+                    ]
+                  },
+                  {
+                    "title": "ETIM et 2BA",
+                    "items": [
+                      "L'onglet ETIM regroupe les caractéristiques sous leur groupe de caractéristiques.",
+                      "Un compte 2BA a un bouton Tester la connexion, et son mot de passe est stocké chiffré."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Modifié",
+                "items": [
+                  {
+                    "title": "Ce qu'un rôle masque reste masqué partout.",
+                    "text": "La recherche, le tri, les filtres, l'historique, les demandes de modification, les prix, les téléchargements et les fiches techniques suivent désormais les champs qu'un rôle peut voir."
+                  },
+                  {
+                    "title": "Copier un produit laisse de côté les codes uniques.",
+                    "text": "Une copie ne reprend plus les codes produit, les GTIN et l'adresse web qui doivent être uniques. Vous les saisissez vous-même."
+                  },
+                  {
+                    "title": "Les webhooks n'envoient plus qu'à des adresses web.",
+                    "text": "Un webhook dont l'adresse ne commence pas par http ou https est désactivé."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Corrigé",
+                "items": [
+                  "De nombreuses corrections dans les imports et les exports : BMEcat, ETIM xChange, 2BA, EZ-base, Datanorm, ICC et tableurs enregistrent et écrivent les bonnes valeurs.",
+                  "Les gros exports SALES005 et EZ-base ne manquent plus de mémoire.",
+                  "Enregistrer et copier des produits, des prix et des pièces jointes ne laisse plus de modification à moitié faite.",
+                  "Une clé DeepL API Free fonctionne pour les traductions."
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
     {
       "id": "release-2.4.7",
       "type": "release",

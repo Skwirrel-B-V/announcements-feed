@@ -1,20 +1,20 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09T18:00:00Z",
+  "updatedAt": "2026-12-11T12:00:00Z",
   "announcements": [
     {
       "id": "release-2.5.0",
       "type": "upcoming",
       "publishedAt": "2026-12-09T00:00:00Z",
-      "revision": 1,
+      "revision": 2,
       "releaseNotes": {
         "version": "2.5.0",
         "status": "upcoming",
         "icon": "ph-shield-check",
         "locales": {
           "en-GB": {
-            "title": "Coming in 2.5.0: two-step login and better protected files",
-            "intro": "Skwirrel 2.5.0 is on its way. It adds two-step login with passkeys, protects your stored files with a login, and makes sure every list, search and download shows only what your role may see. Below is what is coming and what to prepare.",
+            "title": "Coming in 2.5.0: two-step verification and better protected files",
+            "intro": "Skwirrel 2.5.0 is on its way. It adds two-step verification with passkeys, protects your stored files with a login, and makes sure every list, search and download shows only what your role may see. Below is what is coming and what to prepare.",
             "sections": [
               {
                 "kind": "action",
@@ -26,7 +26,7 @@
                   },
                   {
                     "title": "Do you send exports with links to files?",
-                    "text": "Recipients such as 2BA cannot log in. In 2.5.0 an export profile can write links that open without a login until they expire. Existing profiles of the supported formats start with links that work for 30 days. You can change this per export profile."
+                    "text": "Recipients such as 2BA cannot log in, so an export profile can write links that open without a login. In 2.5.0 these links do not expire by default. Existing profiles of the supported formats start with links switched on and no expiry. You can set an expiry of 1 to 365 days per export profile; Skwirrel warns when links could expire between two exports. A link stops when you switch links off or revoke them, or when the file becomes internal or is removed."
                   },
                   {
                     "title": "Do you use web publications?",
@@ -43,7 +43,7 @@
                 "heading": "New",
                 "groups": [
                   {
-                    "title": "Two-step login",
+                    "title": "Two-step verification",
                     "items": [
                       {
                         "title": "A second step after your password.",
@@ -61,7 +61,8 @@
                     "items": [
                       "Sort on status, manufacturer, brand, model and ETIM class. Sorting on ETIM class is much faster.",
                       "A search between quotes, such as \"15 mm\", finds the whole phrase, also with short words.",
-                      "After a login you go back to the page you were on."
+                      "After a login you go back to the page you were on.",
+                      "When a search finds a term that a row does not show, the row says where it was found."
                     ]
                   },
                   {
@@ -69,6 +70,21 @@
                     "items": [
                       "The ETIM tab groups features under their feature group.",
                       "A 2BA account has a Test connection button, and its password is stored encrypted."
+                    ]
+                  },
+                  {
+                    "title": "Exports",
+                    "items": [
+                      {
+                        "title": "New export format: Techlink.",
+                        "text": "An export profile makes an ETIM xChange 2.0 file and delivers it to Techlink over SFTP. You manage the accounts under Data, Techlink, with a Test connection button. It needs the ETIM xChange extra module."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "System jobs",
+                    "items": [
+                      "Hide the tasks you do not need to see. Every task has a plain name."
                     ]
                   }
                 ]
@@ -88,6 +104,14 @@
                   {
                     "title": "Web hooks only send to web addresses.",
                     "text": "A web hook with an address that does not start with http or https is switched off."
+                  },
+                  {
+                    "title": "Change requests are easier to review.",
+                    "text": "Every line has its own tick and an Exclude button. Accept stays off while no line is ticked. When a change cannot be applied, the request opens again and says why."
+                  },
+                  {
+                    "title": "The product list no longer searches for one character.",
+                    "text": "A search of one character or of only punctuation is not run. To find a product with a one-character code, use the product code filter."
                   }
                 ]
               },
@@ -98,14 +122,18 @@
                   "Many fixes in imports and exports: BMEcat, ETIM xChange, 2BA, EZ-base, Datanorm, ICC and spreadsheets store and write the right values.",
                   "Large SALES005 and EZ-base exports no longer run out of memory.",
                   "Saving and copying products, prices and attachments no longer leaves half a change behind.",
-                  "A DeepL API Free key works for translations."
+                  "A DeepL API Free key works for translations.",
+                  "A product keeps its ETIM class version when you open and save it.",
+                  "A new trade item price starts with the order unit of the trade item, instead of the first unit in the list.",
+                  "Prices and numbers follow the notation of your language, and Dutch, German and French screens show fewer English texts.",
+                  "Many small usability fixes from the test round in change requests, prices, trade items, web hooks, the Data Dashboard and the product page."
                 ]
               }
             ]
           },
           "nl-NL": {
-            "title": "Binnenkort in 2.5.0: inloggen in twee stappen en beter beschermde bestanden",
-            "intro": "Skwirrel 2.5.0 komt eraan. Hij voegt inloggen in twee stappen met passkeys toe, beschermt je opgeslagen bestanden met een login en zorgt dat elke lijst, zoekopdracht en download alleen toont wat je rol mag zien. Hieronder lees je wat er komt en wat je kunt voorbereiden.",
+            "title": "Binnenkort in 2.5.0: tweestapsverificatie en beter beschermde bestanden",
+            "intro": "Skwirrel 2.5.0 komt eraan. Hij voegt tweestapsverificatie met passkeys toe, beschermt je opgeslagen bestanden met een login en zorgt dat elke lijst, zoekopdracht en download alleen toont wat je rol mag zien. Hieronder lees je wat er komt en wat je kunt voorbereiden.",
             "sections": [
               {
                 "kind": "action",
@@ -117,7 +145,7 @@
                   },
                   {
                     "title": "Verstuur je exports met links naar bestanden?",
-                    "text": "Ontvangers zoals 2BA kunnen niet inloggen. In 2.5.0 kan een exportprofiel links schrijven die zonder login openen tot ze verlopen. Bestaande profielen van de ondersteunde formaten beginnen met links die 30 dagen werken. Je past dit per exportprofiel aan."
+                    "text": "Ontvangers zoals 2BA kunnen niet inloggen, dus een exportprofiel kan links schrijven die zonder login openen. In 2.5.0 verlopen die links standaard niet. Bestaande profielen van de ondersteunde formaten beginnen met links aan en zonder vervaldatum. Per exportprofiel kun je een termijn van 1 tot 365 dagen instellen; Skwirrel waarschuwt als links tussen twee exports kunnen verlopen. Een link stopt als je links uitzet of intrekt, of als het bestand intern wordt of verwijderd is."
                   },
                   {
                     "title": "Gebruik je webpublicaties?",
@@ -134,7 +162,7 @@
                 "heading": "Nieuw",
                 "groups": [
                   {
-                    "title": "Inloggen in twee stappen",
+                    "title": "Tweestapsverificatie",
                     "items": [
                       {
                         "title": "Een tweede stap na je wachtwoord.",
@@ -152,7 +180,8 @@
                     "items": [
                       "Sorteer op status, fabrikant, merk, model en ETIM-klasse. Sorteren op ETIM-klasse is veel sneller.",
                       "Een zoekopdracht tussen aanhalingstekens, zoals \"15 mm\", vindt de hele woordgroep, ook met korte woorden.",
-                      "Na het inloggen ga je terug naar de pagina waar je was."
+                      "Na het inloggen ga je terug naar de pagina waar je was.",
+                      "Vindt een zoekopdracht een term die een rij niet toont, dan zegt de rij waar die gevonden is."
                     ]
                   },
                   {
@@ -160,6 +189,21 @@
                     "items": [
                       "Het ETIM-tabblad groepeert kenmerken onder hun kenmerkgroep.",
                       "Een 2BA-account heeft een knop Verbinding testen, en het wachtwoord wordt versleuteld opgeslagen."
+                    ]
+                  },
+                  {
+                    "title": "Exports",
+                    "items": [
+                      {
+                        "title": "Nieuw exportformaat: Techlink.",
+                        "text": "Een exportprofiel maakt een ETIM xChange 2.0-bestand en levert het via SFTP aan Techlink. De accounts beheer je onder Data, Techlink, met een knop Verbinding testen. Hiervoor is de extra module ETIM xChange nodig."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Systeemtaken",
+                    "items": [
+                      "Verberg de taken die je niet hoeft te zien. Elke taak heeft een gewone naam."
                     ]
                   }
                 ]
@@ -179,6 +223,14 @@
                   {
                     "title": "Webhooks sturen alleen naar webadressen.",
                     "text": "Een webhook met een adres dat niet met http of https begint, wordt uitgezet."
+                  },
+                  {
+                    "title": "Wijzigingsverzoeken zijn makkelijker te beoordelen.",
+                    "text": "Elke regel heeft een eigen vinkje en een knop Uitsluiten. Accepteren blijft uit zolang er geen regel is aangevinkt. Kan een wijziging niet worden doorgevoerd, dan gaat het verzoek weer open en staat erbij waarom."
+                  },
+                  {
+                    "title": "De productlijst zoekt niet meer op één teken.",
+                    "text": "Een zoekopdracht van één teken of van alleen leestekens wordt niet uitgevoerd. Een product met een code van één teken vind je met het filter op productcode."
                   }
                 ]
               },
@@ -189,14 +241,18 @@
                   "Veel verbeteringen in imports en exports: BMEcat, ETIM xChange, 2BA, EZ-base, Datanorm, ICC en spreadsheets slaan de juiste waarden op en schrijven ze goed weg.",
                   "Grote SALES005- en EZ-base-exports lopen niet meer vast op geheugen.",
                   "Producten, prijzen en bijlagen opslaan en kopiëren laat geen halve wijziging meer achter.",
-                  "Een DeepL API Free-sleutel werkt voor vertalingen."
+                  "Een DeepL API Free-sleutel werkt voor vertalingen.",
+                  "Een product houdt de versie van zijn ETIM-klasse als je het opent en opslaat.",
+                  "Een nieuwe prijs van een handelsartikel begint met de besteleenheid van dat artikel, in plaats van de eerste eenheid in de lijst.",
+                  "Prijzen en getallen volgen de notatie van je taal, en Nederlandse, Duitse en Franse schermen tonen minder Engelse teksten.",
+                  "Veel kleine verbeteringen in gebruiksgemak uit de testronde, in wijzigingsverzoeken, prijzen, handelsartikelen, webhooks, het Data Dashboard en de productpagina."
                 ]
               }
             ]
           },
           "de-DE": {
-            "title": "Demnächst in 2.5.0: Anmeldung in zwei Schritten und besser geschützte Dateien",
-            "intro": "Skwirrel 2.5.0 ist unterwegs. Es bringt die Anmeldung in zwei Schritten mit Passkeys, schützt Ihre gespeicherten Dateien mit einer Anmeldung und sorgt dafür, dass jede Liste, Suche und jeder Download nur zeigt, was Ihre Rolle sehen darf. Hier lesen Sie, was kommt und was Sie vorbereiten können.",
+            "title": "Demnächst in 2.5.0: Bestätigung in zwei Schritten und besser geschützte Dateien",
+            "intro": "Skwirrel 2.5.0 ist unterwegs. Es bringt die Bestätigung in zwei Schritten mit Passkeys, schützt Ihre gespeicherten Dateien mit einer Anmeldung und sorgt dafür, dass jede Liste, Suche und jeder Download nur zeigt, was Ihre Rolle sehen darf. Hier lesen Sie, was kommt und was Sie vorbereiten können.",
             "sections": [
               {
                 "kind": "action",
@@ -208,7 +264,7 @@
                   },
                   {
                     "title": "Versenden Sie Exporte mit Links zu Dateien?",
-                    "text": "Empfänger wie 2BA können sich nicht anmelden. In 2.5.0 kann ein Exportprofil Links schreiben, die ohne Anmeldung öffnen, bis sie ablaufen. Bestehende Profile der unterstützten Formate beginnen mit Links, die 30 Tage gelten. Sie können das pro Exportprofil ändern."
+                    "text": "Empfänger wie 2BA können sich nicht anmelden, daher kann ein Exportprofil Links schreiben, die sich ohne Anmeldung öffnen. In 2.5.0 laufen diese Links standardmäßig nicht ab. Bestehende Profile der unterstützten Formate beginnen mit eingeschalteten Links ohne Ablaufdatum. Pro Exportprofil können Sie eine Gültigkeit von 1 bis 365 Tagen festlegen; Skwirrel warnt, wenn Links zwischen zwei Exporten ablaufen könnten. Ein Link endet, wenn Sie Links ausschalten oder widerrufen oder wenn die Datei intern wird oder entfernt wird."
                   },
                   {
                     "title": "Nutzen Sie Webpublikationen?",
@@ -225,7 +281,7 @@
                 "heading": "Neu",
                 "groups": [
                   {
-                    "title": "Anmeldung in zwei Schritten",
+                    "title": "Bestätigung in zwei Schritten",
                     "items": [
                       {
                         "title": "Ein zweiter Schritt nach Ihrem Passwort.",
@@ -243,7 +299,8 @@
                     "items": [
                       "Sortieren nach Status, Hersteller, Marke, Modell und ETIM-Klasse. Das Sortieren nach ETIM-Klasse ist viel schneller.",
                       "Eine Suche in Anführungszeichen, etwa \"15 mm\", findet die ganze Wortgruppe, auch mit kurzen Wörtern.",
-                      "Nach der Anmeldung kehren Sie zu der Seite zurück, auf der Sie waren."
+                      "Nach der Anmeldung kehren Sie zu der Seite zurück, auf der Sie waren.",
+                      "Findet eine Suche einen Begriff, den eine Zeile nicht zeigt, nennt die Zeile, wo er gefunden wurde."
                     ]
                   },
                   {
@@ -251,6 +308,21 @@
                     "items": [
                       "Der ETIM-Reiter gruppiert Merkmale nach ihrer Merkmalsgruppe.",
                       "Ein 2BA-Konto hat eine Schaltfläche Verbindung testen, und sein Passwort wird verschlüsselt gespeichert."
+                    ]
+                  },
+                  {
+                    "title": "Exporte",
+                    "items": [
+                      {
+                        "title": "Neues Exportformat: Techlink.",
+                        "text": "Ein Exportprofil erstellt eine ETIM-xChange-2.0-Datei und liefert sie per SFTP an Techlink. Die Konten verwalten Sie unter Daten, Techlink, mit einer Schaltfläche Verbindung testen. Dafür ist das Zusatzmodul ETIM xChange nötig."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Systemaufträge",
+                    "items": [
+                      "Blenden Sie Aufgaben aus, die Sie nicht sehen müssen. Jede Aufgabe hat einen verständlichen Namen."
                     ]
                   }
                 ]
@@ -270,6 +342,14 @@
                   {
                     "title": "Webhooks senden nur an Webadressen.",
                     "text": "Ein Webhook mit einer Adresse, die nicht mit http oder https beginnt, wird ausgeschaltet."
+                  },
+                  {
+                    "title": "Änderungsanfragen lassen sich leichter prüfen.",
+                    "text": "Jede Zeile hat ein eigenes Häkchen und eine Schaltfläche Ausschließen. Akzeptieren bleibt aus, solange keine Zeile angehakt ist. Lässt sich eine Änderung nicht übernehmen, wird die Anfrage wieder geöffnet und nennt den Grund."
+                  },
+                  {
+                    "title": "Die Produktliste sucht nicht mehr nach einem einzelnen Zeichen.",
+                    "text": "Eine Suche nach einem Zeichen oder nur nach Satzzeichen wird nicht ausgeführt. Ein Produkt mit einem einstelligen Code finden Sie mit dem Filter für den Produktcode."
                   }
                 ]
               },
@@ -280,14 +360,18 @@
                   "Viele Korrekturen bei Importen und Exporten: BMEcat, ETIM xChange, 2BA, EZ-base, Datanorm, ICC und Tabellen speichern und schreiben die richtigen Werte.",
                   "Große SALES005- und EZ-base-Exporte laufen nicht mehr in Speicherprobleme.",
                   "Das Speichern und Kopieren von Produkten, Preisen und Anhängen hinterlässt keine halben Änderungen mehr.",
-                  "Ein DeepL-API-Free-Schlüssel funktioniert für Übersetzungen."
+                  "Ein DeepL-API-Free-Schlüssel funktioniert für Übersetzungen.",
+                  "Ein Produkt behält die Version seiner ETIM-Klasse, wenn Sie es öffnen und speichern.",
+                  "Ein neuer Preis eines Handelsartikels beginnt mit der Bestelleinheit des Artikels statt mit der ersten Einheit der Liste.",
+                  "Preise und Zahlen folgen der Schreibweise Ihrer Sprache, und niederländische, deutsche und französische Bildschirme zeigen weniger englische Texte.",
+                  "Viele kleine Verbesserungen der Bedienbarkeit aus der Testrunde: bei Änderungsanfragen, Preisen, Handelsartikeln, Webhooks, dem Data Dashboard und der Produktseite."
                 ]
               }
             ]
           },
           "fr-FR": {
-            "title": "Bientôt dans 2.5.0 : connexion en deux étapes et fichiers mieux protégés",
-            "intro": "Skwirrel 2.5.0 arrive. Cette version ajoute la connexion en deux étapes avec les clés d'accès, protège vos fichiers stockés par une connexion et veille à ce que chaque liste, recherche et téléchargement n'affiche que ce que votre rôle peut voir. Voici ce qui arrive et ce que vous pouvez préparer.",
+            "title": "Bientôt dans 2.5.0 : vérification en deux étapes et fichiers mieux protégés",
+            "intro": "Skwirrel 2.5.0 arrive. Cette version ajoute la vérification en deux étapes avec les clés d'accès, protège vos fichiers stockés par une connexion et veille à ce que chaque liste, recherche et téléchargement n'affiche que ce que votre rôle peut voir. Voici ce qui arrive et ce que vous pouvez préparer.",
             "sections": [
               {
                 "kind": "action",
@@ -299,7 +383,7 @@
                   },
                   {
                     "title": "Envoyez-vous des exports avec des liens vers des fichiers ?",
-                    "text": "Les destinataires comme 2BA ne peuvent pas se connecter. Dans la 2.5.0, un profil d'export peut écrire des liens qui s'ouvrent sans connexion jusqu'à leur expiration. Les profils existants des formats pris en charge commencent avec des liens valables 30 jours. Vous pouvez modifier cela par profil d'export."
+                    "text": "Les destinataires comme 2BA ne peuvent pas se connecter : un profil d'export peut donc écrire des liens qui s'ouvrent sans connexion. Dans la 2.5.0, ces liens n'expirent pas par défaut. Les profils existants des formats pris en charge commencent avec les liens activés, sans date d'expiration. Vous pouvez fixer une durée de 1 à 365 jours par profil d'export ; Skwirrel vous avertit si des liens risquent d'expirer entre deux exports. Un lien cesse de fonctionner quand vous désactivez ou révoquez les liens, ou quand le fichier devient interne ou est supprimé."
                   },
                   {
                     "title": "Utilisez-vous des publications web ?",
@@ -316,7 +400,7 @@
                 "heading": "Nouveau",
                 "groups": [
                   {
-                    "title": "Connexion en deux étapes",
+                    "title": "Vérification en deux étapes",
                     "items": [
                       {
                         "title": "Une deuxième étape après votre mot de passe.",
@@ -334,7 +418,8 @@
                     "items": [
                       "Triez par statut, fabricant, marque, modèle et classe ETIM. Le tri par classe ETIM est beaucoup plus rapide.",
                       "Une recherche entre guillemets, comme \"15 mm\", trouve l'expression entière, même avec des mots courts.",
-                      "Après la connexion, vous revenez à la page où vous étiez."
+                      "Après la connexion, vous revenez à la page où vous étiez.",
+                      "Quand une recherche trouve un terme qu'une ligne n'affiche pas, la ligne indique où il a été trouvé."
                     ]
                   },
                   {
@@ -342,6 +427,21 @@
                     "items": [
                       "L'onglet ETIM regroupe les caractéristiques sous leur groupe de caractéristiques.",
                       "Un compte 2BA a un bouton Tester la connexion, et son mot de passe est stocké chiffré."
+                    ]
+                  },
+                  {
+                    "title": "Exports",
+                    "items": [
+                      {
+                        "title": "Nouveau format d'export : Techlink.",
+                        "text": "Un profil d'export crée un fichier ETIM xChange 2.0 et le livre à Techlink par SFTP. Vous gérez les comptes dans Données, Techlink, avec un bouton Tester la connexion. Le module complémentaire ETIM xChange est nécessaire."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Tâches système",
+                    "items": [
+                      "Masquez les tâches que vous n'avez pas besoin de voir. Chaque tâche a un nom lisible."
                     ]
                   }
                 ]
@@ -361,6 +461,14 @@
                   {
                     "title": "Les webhooks n'envoient plus qu'à des adresses web.",
                     "text": "Un webhook dont l'adresse ne commence pas par http ou https est désactivé."
+                  },
+                  {
+                    "title": "Les demandes de modification sont plus faciles à examiner.",
+                    "text": "Chaque ligne a sa propre case à cocher et un bouton Exclure. Accepter reste désactivé tant qu'aucune ligne n'est cochée. Si une modification ne peut pas être appliquée, la demande est rouverte et indique pourquoi."
+                  },
+                  {
+                    "title": "La liste des produits ne cherche plus un seul caractère.",
+                    "text": "Une recherche d'un seul caractère ou uniquement de ponctuation n'est pas lancée. Pour trouver un produit dont le code fait un seul caractère, utilisez le filtre de code produit."
                   }
                 ]
               },
@@ -371,7 +479,137 @@
                   "De nombreuses corrections dans les imports et les exports : BMEcat, ETIM xChange, 2BA, EZ-base, Datanorm, ICC et tableurs enregistrent et écrivent les bonnes valeurs.",
                   "Les gros exports SALES005 et EZ-base ne manquent plus de mémoire.",
                   "Enregistrer et copier des produits, des prix et des pièces jointes ne laisse plus de modification à moitié faite.",
-                  "Une clé DeepL API Free fonctionne pour les traductions."
+                  "Une clé DeepL API Free fonctionne pour les traductions.",
+                  "Un produit garde la version de sa classe ETIM quand vous l'ouvrez et l'enregistrez.",
+                  "Un nouveau prix d'article de commerce commence avec l'unité de commande de l'article, au lieu de la première unité de la liste.",
+                  "Les prix et les nombres suivent la notation de votre langue, et les écrans en néerlandais, allemand et français affichent moins de textes en anglais.",
+                  "De nombreuses petites améliorations d'ergonomie issues de la phase de test : demandes de modification, prix, articles de commerce, webhooks, Data Dashboard et page produit."
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "release-2.4.8",
+      "type": "release",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.4.8",
+        "status": "released",
+        "released_on": "2026-12-10",
+        "icon": "ph-pencil-simple",
+        "locales": {
+          "en-GB": {
+            "title": "More fields in batch edit",
+            "intro": "Skwirrel 2.4.8 is a small update. Extra modules can now add their own fields to the product batch edit, and three components get security updates. Nothing changes in how you work.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "New",
+                "groups": [
+                  {
+                    "title": "Batch edit",
+                    "items": [
+                      {
+                        "title": "Extra modules can add their own fields.",
+                        "text": "Product batch edit, under Catalogue, Products, can show fields from an extra module, so you can change them for many products at once. Without such a module the form stays as it is."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Fixed",
+                "items": [
+                  "Three components, including the one that reads PDF files, get security updates."
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Meer velden bij bulkbewerking",
+            "intro": "Skwirrel 2.4.8 is een kleine update. Extra modules kunnen nu eigen velden toevoegen aan de bulkbewerking van producten, en drie onderdelen krijgen beveiligingsupdates. Er verandert niets aan hoe je werkt.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Nieuw",
+                "groups": [
+                  {
+                    "title": "Bulkbewerking",
+                    "items": [
+                      {
+                        "title": "Extra modules kunnen eigen velden toevoegen.",
+                        "text": "Producten bewerken in batch, onder Catalogus, Producten, kan velden van een extra module tonen, zodat je die voor veel producten tegelijk aanpast. Zonder zo'n module blijft het formulier zoals het is."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Opgelost",
+                "items": [
+                  "Drie onderdelen, waaronder het onderdeel dat PDF-bestanden leest, krijgen beveiligingsupdates."
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Mehr Felder in der Massenbearbeitung",
+            "intro": "Skwirrel 2.4.8 ist ein kleines Update. Zusatzmodule können jetzt eigene Felder zur Massenbearbeitung von Produkten hinzufügen, und drei Komponenten erhalten Sicherheitsupdates. An Ihrer Arbeitsweise ändert sich nichts.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Neu",
+                "groups": [
+                  {
+                    "title": "Massenbearbeitung",
+                    "items": [
+                      {
+                        "title": "Zusatzmodule können eigene Felder hinzufügen.",
+                        "text": "Die Massenbearbeitung unter Katalog, Produkte kann Felder eines Zusatzmoduls zeigen, sodass Sie diese für viele Produkte auf einmal ändern. Ohne ein solches Modul bleibt das Formular, wie es ist."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Behoben",
+                "items": [
+                  "Drei Komponenten, darunter die, die PDF-Dateien liest, erhalten Sicherheitsupdates."
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Plus de champs dans la modification groupée",
+            "intro": "Skwirrel 2.4.8 est une petite mise à jour. Les modules complémentaires peuvent désormais ajouter leurs propres champs à la modification groupée des produits, et trois composants reçoivent des mises à jour de sécurité. Rien ne change dans votre façon de travailler.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Nouveau",
+                "groups": [
+                  {
+                    "title": "Modification groupée",
+                    "items": [
+                      {
+                        "title": "Les modules complémentaires peuvent ajouter leurs propres champs.",
+                        "text": "La modification groupée, dans Catalogue, Produits, peut afficher les champs d'un module complémentaire, pour les modifier sur de nombreux produits à la fois. Sans un tel module, le formulaire reste tel quel."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Corrigé",
+                "items": [
+                  "Trois composants, dont celui qui lit les fichiers PDF, reçoivent des mises à jour de sécurité."
                 ]
               }
             ]

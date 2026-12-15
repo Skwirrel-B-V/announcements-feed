@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-11T12:00:00Z",
+  "updatedAt": "2026-12-15T18:00:00Z",
   "announcements": [
     {
       "id": "release-2.5.0",
       "type": "upcoming",
       "publishedAt": "2026-12-09T00:00:00Z",
-      "revision": 2,
+      "revision": 3,
       "releaseNotes": {
         "version": "2.5.0",
         "status": "upcoming",
@@ -14,15 +14,15 @@
         "locales": {
           "en-GB": {
             "title": "Coming in 2.5.0: two-step verification and better protected files",
-            "intro": "Skwirrel 2.5.0 is on its way. It adds two-step verification with passkeys, protects your stored files with a login, and makes sure every list, search and download shows only what your role may see. Below is what is coming and what to prepare.",
+            "intro": "Skwirrel 2.5.0 is on its way. It adds two-step verification with passkeys, protects your stored files, apart from product images, with a login, and makes sure every list, search and download shows only what your role may see. Below is what is coming and what to prepare.",
             "sections": [
               {
                 "kind": "action",
                 "heading": "Prepare for 2.5.0",
                 "items": [
                   {
-                    "title": "Does another system fetch images or attachments from Skwirrel, such as a webshop?",
-                    "text": "From 2.5.0 every stored file needs a login. The system must send its API token in a header, and its web service client needs the right to fetch files. Clients that may already read products or attachments get that right with the update. Please inform the people who built the connection now."
+                    "title": "Does another system fetch attachments from Skwirrel, such as a webshop?",
+                    "text": "From 2.5.0 stored files need a login. Product images stay available without a login, so a webshop that shows them keeps working. For other attachments, such as PDFs, and for internal images, the system must send its API token in a header, and its web service client needs the right to fetch files. Clients that may already read products or attachments get that right with the update. Do you want product images to be available only through the API as well? Let us know. Please inform the people who built the connection now."
                   },
                   {
                     "title": "Do you send exports with links to files?",
@@ -133,15 +133,15 @@
           },
           "nl-NL": {
             "title": "Binnenkort in 2.5.0: tweestapsverificatie en beter beschermde bestanden",
-            "intro": "Skwirrel 2.5.0 komt eraan. Hij voegt tweestapsverificatie met passkeys toe, beschermt je opgeslagen bestanden met een login en zorgt dat elke lijst, zoekopdracht en download alleen toont wat je rol mag zien. Hieronder lees je wat er komt en wat je kunt voorbereiden.",
+            "intro": "Skwirrel 2.5.0 komt eraan. Hij voegt tweestapsverificatie met passkeys toe, beschermt je opgeslagen bestanden, behalve productafbeeldingen, met een login en zorgt dat elke lijst, zoekopdracht en download alleen toont wat je rol mag zien. Hieronder lees je wat er komt en wat je kunt voorbereiden.",
             "sections": [
               {
                 "kind": "action",
                 "heading": "Voorbereiden op 2.5.0",
                 "items": [
                   {
-                    "title": "Haalt een ander systeem afbeeldingen of bijlagen uit Skwirrel, zoals een webshop?",
-                    "text": "Vanaf 2.5.0 is voor elk opgeslagen bestand een login nodig. Het systeem moet zijn API-token in een header meesturen, en zijn webserviceclient heeft het recht nodig om bestanden op te halen. Clients die al producten of bijlagen mogen lezen, krijgen dat recht met de update. Laat het de bouwers van de koppeling nu weten."
+                    "title": "Haalt een ander systeem bijlagen uit Skwirrel, zoals een webshop?",
+                    "text": "Vanaf 2.5.0 is voor opgeslagen bestanden een login nodig. Productafbeeldingen blijven zonder login beschikbaar, zodat een webshop die ze toont gewoon blijft werken. Voor andere bijlagen, zoals pdf's, en voor interne afbeeldingen moet het systeem zijn API-token in een header meesturen, en zijn webserviceclient heeft het recht nodig om bestanden op te halen. Clients die al producten of bijlagen mogen lezen, krijgen dat recht met de update. Wil je dat ook productafbeeldingen alleen via de API te gebruiken zijn? Laat het ons weten. Informeer nu de bouwers van de koppeling."
                   },
                   {
                     "title": "Verstuur je exports met links naar bestanden?",
@@ -252,15 +252,15 @@
           },
           "de-DE": {
             "title": "Demnächst in 2.5.0: Bestätigung in zwei Schritten und besser geschützte Dateien",
-            "intro": "Skwirrel 2.5.0 ist unterwegs. Es bringt die Bestätigung in zwei Schritten mit Passkeys, schützt Ihre gespeicherten Dateien mit einer Anmeldung und sorgt dafür, dass jede Liste, Suche und jeder Download nur zeigt, was Ihre Rolle sehen darf. Hier lesen Sie, was kommt und was Sie vorbereiten können.",
+            "intro": "Skwirrel 2.5.0 ist unterwegs. Es bringt die Bestätigung in zwei Schritten mit Passkeys, schützt Ihre gespeicherten Dateien, außer Produktbildern, mit einer Anmeldung und sorgt dafür, dass jede Liste, Suche und jeder Download nur zeigt, was Ihre Rolle sehen darf. Hier lesen Sie, was kommt und was Sie vorbereiten können.",
             "sections": [
               {
                 "kind": "action",
                 "heading": "Vorbereitung auf 2.5.0",
                 "items": [
                   {
-                    "title": "Holt ein anderes System Bilder oder Anhänge aus Skwirrel, etwa ein Webshop?",
-                    "text": "Ab 2.5.0 braucht jede gespeicherte Datei eine Anmeldung. Das System muss sein API-Token in einem Header mitsenden, und sein Webservice-Client braucht das Recht, Dateien abzurufen. Clients, die bereits Produkte oder Anhänge lesen dürfen, erhalten dieses Recht mit dem Update. Bitte informieren Sie jetzt die Entwickler der Anbindung."
+                    "title": "Holt ein anderes System Anhänge aus Skwirrel, etwa ein Webshop?",
+                    "text": "Ab 2.5.0 brauchen gespeicherte Dateien eine Anmeldung. Produktbilder bleiben ohne Anmeldung verfügbar, sodass ein Webshop, der sie zeigt, weiter funktioniert. Für andere Anhänge, etwa PDFs, und für interne Bilder muss das System sein API-Token in einem Header mitsenden, und sein Webservice-Client braucht das Recht, Dateien abzurufen. Clients, die bereits Produkte oder Anhänge lesen dürfen, erhalten dieses Recht mit dem Update. Sollen auch Produktbilder nur über die API nutzbar sein? Sagen Sie uns Bescheid. Bitte informieren Sie jetzt die Entwickler der Anbindung."
                   },
                   {
                     "title": "Versenden Sie Exporte mit Links zu Dateien?",
@@ -371,15 +371,15 @@
           },
           "fr-FR": {
             "title": "Bientôt dans 2.5.0 : vérification en deux étapes et fichiers mieux protégés",
-            "intro": "Skwirrel 2.5.0 arrive. Cette version ajoute la vérification en deux étapes avec les clés d'accès, protège vos fichiers stockés par une connexion et veille à ce que chaque liste, recherche et téléchargement n'affiche que ce que votre rôle peut voir. Voici ce qui arrive et ce que vous pouvez préparer.",
+            "intro": "Skwirrel 2.5.0 arrive. Cette version ajoute la vérification en deux étapes avec les clés d'accès, protège vos fichiers stockés, hors images produit, par une connexion et veille à ce que chaque liste, recherche et téléchargement n'affiche que ce que votre rôle peut voir. Voici ce qui arrive et ce que vous pouvez préparer.",
             "sections": [
               {
                 "kind": "action",
                 "heading": "Préparer la version 2.5.0",
                 "items": [
                   {
-                    "title": "Un autre système récupère-t-il des images ou des pièces jointes dans Skwirrel, comme une boutique en ligne ?",
-                    "text": "À partir de la 2.5.0, chaque fichier stocké demande une connexion. Le système doit envoyer son jeton d'API dans un en-tête, et son client de service web a besoin du droit de récupérer des fichiers. Les clients qui peuvent déjà lire les produits ou les pièces jointes reçoivent ce droit avec la mise à jour. Prévenez dès maintenant les personnes qui ont construit la connexion."
+                    "title": "Un autre système récupère-t-il des pièces jointes dans Skwirrel, comme une boutique en ligne ?",
+                    "text": "À partir de la 2.5.0, les fichiers stockés demandent une connexion. Les images produit restent disponibles sans connexion : une boutique en ligne qui les affiche continue de fonctionner. Pour les autres pièces jointes, comme les PDF, et pour les images internes, le système doit envoyer son jeton d'API dans un en-tête, et son client de service web a besoin du droit de récupérer des fichiers. Les clients qui peuvent déjà lire les produits ou les pièces jointes reçoivent ce droit avec la mise à jour. Vous souhaitez que les images produit ne soient utilisables que via l'API ? Dites-le-nous. Prévenez dès maintenant les personnes qui ont construit la connexion."
                   },
                   {
                     "title": "Envoyez-vous des exports avec des liens vers des fichiers ?",

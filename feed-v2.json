@@ -1,40 +1,41 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15T18:00:00Z",
+  "updatedAt": "2026-12-16T12:00:00Z",
   "announcements": [
     {
       "id": "release-2.5.0",
-      "type": "upcoming",
+      "type": "release",
       "publishedAt": "2026-12-09T00:00:00Z",
-      "revision": 3,
+      "revision": 4,
       "releaseNotes": {
         "version": "2.5.0",
-        "status": "upcoming",
+        "status": "released",
+        "released_on": "2026-12-16",
         "icon": "ph-shield-check",
         "locales": {
           "en-GB": {
-            "title": "Coming in 2.5.0: two-step verification and better protected files",
-            "intro": "Skwirrel 2.5.0 is on its way. It adds two-step verification with passkeys, protects your stored files, apart from product images, with a login, and makes sure every list, search and download shows only what your role may see. Below is what is coming and what to prepare.",
+            "title": "Two-step verification and better protected files",
+            "intro": "Skwirrel 2.5.0 adds two-step verification with passkeys, protects your stored files, apart from product images, with a login, and makes sure every list, search and download shows only what your role may see. Check the points below if they apply to you.",
             "sections": [
               {
                 "kind": "action",
-                "heading": "Prepare for 2.5.0",
+                "heading": "Check after the update",
                 "items": [
                   {
                     "title": "Does another system fetch attachments from Skwirrel, such as a webshop?",
-                    "text": "From 2.5.0 stored files need a login. Product images stay available without a login, so a webshop that shows them keeps working. For other attachments, such as PDFs, and for internal images, the system must send its API token in a header, and its web service client needs the right to fetch files. Clients that may already read products or attachments get that right with the update. Do you want product images to be available only through the API as well? Let us know. Please inform the people who built the connection now."
+                    "text": "Stored files now need a login. Product images stay available without a login, so a webshop that shows them keeps working. For other attachments, such as PDFs, and for internal images, the system must send its API token in a header, and its web service client needs the right to fetch files. Clients that may already read products or attachments get that right with the update. Do you want product images to be available only through the API as well? Let us know. Please inform the people who built the connection now."
                   },
                   {
                     "title": "Do you send exports with links to files?",
-                    "text": "Recipients such as 2BA cannot log in, so an export profile can write links that open without a login. In 2.5.0 these links do not expire by default. Existing profiles of the supported formats start with links switched on and no expiry. You can set an expiry of 1 to 365 days per export profile; Skwirrel warns when links could expire between two exports. A link stops when you switch links off or revoke them, or when the file becomes internal or is removed."
+                    "text": "Recipients such as 2BA cannot log in, so an export profile can write links that open without a login. These links do not expire by default. Existing profiles of the supported formats start with links switched on and no expiry. You can set an expiry of 1 to 365 days per export profile; Skwirrel warns when links could expire between two exports. A link stops when you switch links off or revoke them, or when the file becomes internal or is removed."
                   },
                   {
                     "title": "Do you use web publications?",
-                    "text": "Every publication needs a username and password. A publication without one cannot be opened until you set it. You can set them now."
+                    "text": "Every publication needs a username and password. A publication without one cannot be opened until you set it. Set them under the publication profile."
                   },
                   {
                     "title": "Do several people share one account?",
-                    "text": "From 2.5.0 a login ends the sessions of that account in other browsers and on other devices. Give everyone their own account."
+                    "text": "A login now ends the sessions of that account in other browsers and on other devices. Give everyone their own account."
                   }
                 ]
               },
@@ -47,7 +48,7 @@
                     "items": [
                       {
                         "title": "A second step after your password.",
-                        "text": "Choose an authenticator app, a code by email or a passkey under Profile, Security. You can trust a browser for 30 days."
+                        "text": "Choose an authenticator app, a code by email or a passkey under Profile, Two-step verification. You can trust a browser for 30 days."
                       },
                       {
                         "title": "Sign in with a passkey.",
@@ -132,28 +133,28 @@
             ]
           },
           "nl-NL": {
-            "title": "Binnenkort in 2.5.0: tweestapsverificatie en beter beschermde bestanden",
-            "intro": "Skwirrel 2.5.0 komt eraan. Hij voegt tweestapsverificatie met passkeys toe, beschermt je opgeslagen bestanden, behalve productafbeeldingen, met een login en zorgt dat elke lijst, zoekopdracht en download alleen toont wat je rol mag zien. Hieronder lees je wat er komt en wat je kunt voorbereiden.",
+            "title": "Tweestapsverificatie en beter beschermde bestanden",
+            "intro": "Skwirrel 2.5.0 voegt tweestapsverificatie met passkeys toe, beschermt je opgeslagen bestanden, behalve productafbeeldingen, met een login en zorgt dat elke lijst, zoekopdracht en download alleen toont wat je rol mag zien. Bekijk de punten hieronder als ze voor jou gelden.",
             "sections": [
               {
                 "kind": "action",
-                "heading": "Voorbereiden op 2.5.0",
+                "heading": "Controleren na de update",
                 "items": [
                   {
                     "title": "Haalt een ander systeem bijlagen uit Skwirrel, zoals een webshop?",
-                    "text": "Vanaf 2.5.0 is voor opgeslagen bestanden een login nodig. Productafbeeldingen blijven zonder login beschikbaar, zodat een webshop die ze toont gewoon blijft werken. Voor andere bijlagen, zoals pdf's, en voor interne afbeeldingen moet het systeem zijn API-token in een header meesturen, en zijn webserviceclient heeft het recht nodig om bestanden op te halen. Clients die al producten of bijlagen mogen lezen, krijgen dat recht met de update. Wil je dat ook productafbeeldingen alleen via de API te gebruiken zijn? Laat het ons weten. Informeer nu de bouwers van de koppeling."
+                    "text": "Voor opgeslagen bestanden is nu een login nodig. Productafbeeldingen blijven zonder login beschikbaar, zodat een webshop die ze toont gewoon blijft werken. Voor andere bijlagen, zoals pdf's, en voor interne afbeeldingen moet het systeem zijn API-token in een header meesturen, en zijn webserviceclient heeft het recht nodig om bestanden op te halen. Clients die al producten of bijlagen mogen lezen, krijgen dat recht met de update. Wil je dat ook productafbeeldingen alleen via de API te gebruiken zijn? Laat het ons weten. Informeer nu de bouwers van de koppeling."
                   },
                   {
                     "title": "Verstuur je exports met links naar bestanden?",
-                    "text": "Ontvangers zoals 2BA kunnen niet inloggen, dus een exportprofiel kan links schrijven die zonder login openen. In 2.5.0 verlopen die links standaard niet. Bestaande profielen van de ondersteunde formaten beginnen met links aan en zonder vervaldatum. Per exportprofiel kun je een termijn van 1 tot 365 dagen instellen; Skwirrel waarschuwt als links tussen twee exports kunnen verlopen. Een link stopt als je links uitzet of intrekt, of als het bestand intern wordt of verwijderd is."
+                    "text": "Ontvangers zoals 2BA kunnen niet inloggen, dus een exportprofiel kan links schrijven die zonder login openen. Die links verlopen standaard niet. Bestaande profielen van de ondersteunde formaten beginnen met links aan en zonder vervaldatum. Per exportprofiel kun je een termijn van 1 tot 365 dagen instellen; Skwirrel waarschuwt als links tussen twee exports kunnen verlopen. Een link stopt als je links uitzet of intrekt, of als het bestand intern wordt of verwijderd is."
                   },
                   {
                     "title": "Gebruik je webpublicaties?",
-                    "text": "Elke publicatie heeft een gebruikersnaam en wachtwoord nodig. Een publicatie zonder kan pas weer geopend worden als je ze instelt. Je kunt ze nu al instellen."
+                    "text": "Elke publicatie heeft een gebruikersnaam en wachtwoord nodig. Een publicatie zonder kan pas weer geopend worden als je ze instelt. Stel ze in bij het publicatieprofiel."
                   },
                   {
                     "title": "Delen meerdere mensen één account?",
-                    "text": "Vanaf 2.5.0 beëindigt een login de sessies van dat account in andere browsers en op andere apparaten. Geef iedereen een eigen account."
+                    "text": "Een login beëindigt nu de sessies van dat account in andere browsers en op andere apparaten. Geef iedereen een eigen account."
                   }
                 ]
               },
@@ -166,7 +167,7 @@
                     "items": [
                       {
                         "title": "Een tweede stap na je wachtwoord.",
-                        "text": "Kies een authenticator-app, een code per e-mail of een passkey onder Profiel, Beveiliging. Je kunt een browser 30 dagen vertrouwen."
+                        "text": "Kies een authenticator-app, een code per e-mail of een passkey onder Profiel, Tweestapsverificatie. Je kunt een browser 30 dagen vertrouwen."
                       },
                       {
                         "title": "Inloggen met een passkey.",
@@ -251,28 +252,28 @@
             ]
           },
           "de-DE": {
-            "title": "Demnächst in 2.5.0: Bestätigung in zwei Schritten und besser geschützte Dateien",
-            "intro": "Skwirrel 2.5.0 ist unterwegs. Es bringt die Bestätigung in zwei Schritten mit Passkeys, schützt Ihre gespeicherten Dateien, außer Produktbildern, mit einer Anmeldung und sorgt dafür, dass jede Liste, Suche und jeder Download nur zeigt, was Ihre Rolle sehen darf. Hier lesen Sie, was kommt und was Sie vorbereiten können.",
+            "title": "Bestätigung in zwei Schritten und besser geschützte Dateien",
+            "intro": "Skwirrel 2.5.0 bringt die Bestätigung in zwei Schritten mit Passkeys, schützt Ihre gespeicherten Dateien, außer Produktbildern, mit einer Anmeldung und sorgt dafür, dass jede Liste, Suche und jeder Download nur zeigt, was Ihre Rolle sehen darf. Prüfen Sie die folgenden Punkte, wenn sie Sie betreffen.",
             "sections": [
               {
                 "kind": "action",
-                "heading": "Vorbereitung auf 2.5.0",
+                "heading": "Nach dem Update prüfen",
                 "items": [
                   {
                     "title": "Holt ein anderes System Anhänge aus Skwirrel, etwa ein Webshop?",
-                    "text": "Ab 2.5.0 brauchen gespeicherte Dateien eine Anmeldung. Produktbilder bleiben ohne Anmeldung verfügbar, sodass ein Webshop, der sie zeigt, weiter funktioniert. Für andere Anhänge, etwa PDFs, und für interne Bilder muss das System sein API-Token in einem Header mitsenden, und sein Webservice-Client braucht das Recht, Dateien abzurufen. Clients, die bereits Produkte oder Anhänge lesen dürfen, erhalten dieses Recht mit dem Update. Sollen auch Produktbilder nur über die API nutzbar sein? Sagen Sie uns Bescheid. Bitte informieren Sie jetzt die Entwickler der Anbindung."
+                    "text": "Gespeicherte Dateien brauchen jetzt eine Anmeldung. Produktbilder bleiben ohne Anmeldung verfügbar, sodass ein Webshop, der sie zeigt, weiter funktioniert. Für andere Anhänge, etwa PDFs, und für interne Bilder muss das System sein API-Token in einem Header mitsenden, und sein Webservice-Client braucht das Recht, Dateien abzurufen. Clients, die bereits Produkte oder Anhänge lesen dürfen, erhalten dieses Recht mit dem Update. Sollen auch Produktbilder nur über die API nutzbar sein? Sagen Sie uns Bescheid. Bitte informieren Sie jetzt die Entwickler der Anbindung."
                   },
                   {
                     "title": "Versenden Sie Exporte mit Links zu Dateien?",
-                    "text": "Empfänger wie 2BA können sich nicht anmelden, daher kann ein Exportprofil Links schreiben, die sich ohne Anmeldung öffnen. In 2.5.0 laufen diese Links standardmäßig nicht ab. Bestehende Profile der unterstützten Formate beginnen mit eingeschalteten Links ohne Ablaufdatum. Pro Exportprofil können Sie eine Gültigkeit von 1 bis 365 Tagen festlegen; Skwirrel warnt, wenn Links zwischen zwei Exporten ablaufen könnten. Ein Link endet, wenn Sie Links ausschalten oder widerrufen oder wenn die Datei intern wird oder entfernt wird."
+                    "text": "Empfänger wie 2BA können sich nicht anmelden, daher kann ein Exportprofil Links schreiben, die sich ohne Anmeldung öffnen. Standardmäßig laufen diese Links standardmäßig nicht ab. Bestehende Profile der unterstützten Formate beginnen mit eingeschalteten Links ohne Ablaufdatum. Pro Exportprofil können Sie eine Gültigkeit von 1 bis 365 Tagen festlegen; Skwirrel warnt, wenn Links zwischen zwei Exporten ablaufen könnten. Ein Link endet, wenn Sie Links ausschalten oder widerrufen oder wenn die Datei intern wird oder entfernt wird."
                   },
                   {
                     "title": "Nutzen Sie Webpublikationen?",
-                    "text": "Jede Publikation braucht einen Benutzernamen und ein Passwort. Eine Publikation ohne diese Angaben lässt sich erst wieder öffnen, wenn Sie sie festlegen. Sie können sie schon jetzt festlegen."
+                    "text": "Jede Publikation braucht einen Benutzernamen und ein Passwort. Eine Publikation ohne diese Angaben lässt sich erst wieder öffnen, wenn Sie sie festlegen. Legen Sie sie im Publikationsprofil fest."
                   },
                   {
                     "title": "Teilen sich mehrere Personen ein Konto?",
-                    "text": "Ab 2.5.0 beendet eine Anmeldung die Sitzungen dieses Kontos in anderen Browsern und auf anderen Geräten. Geben Sie jeder Person ein eigenes Konto."
+                    "text": "Eine Anmeldung beendet jetzt die Sitzungen dieses Kontos in anderen Browsern und auf anderen Geräten. Geben Sie jeder Person ein eigenes Konto."
                   }
                 ]
               },
@@ -285,7 +286,7 @@
                     "items": [
                       {
                         "title": "Ein zweiter Schritt nach Ihrem Passwort.",
-                        "text": "Wählen Sie unter Profil, Sicherheit eine Authenticator-App, einen Code per E-Mail oder einen Passkey. Einem Browser können Sie 30 Tage lang vertrauen."
+                        "text": "Wählen Sie unter Profil, Bestätigung in zwei Schritten eine Authenticator-App, einen Code per E-Mail oder einen Passkey. Einem Browser können Sie 30 Tage lang vertrauen."
                       },
                       {
                         "title": "Anmelden mit einem Passkey.",
@@ -370,28 +371,28 @@
             ]
           },
           "fr-FR": {
-            "title": "Bientôt dans 2.5.0 : vérification en deux étapes et fichiers mieux protégés",
-            "intro": "Skwirrel 2.5.0 arrive. Cette version ajoute la vérification en deux étapes avec les clés d'accès, protège vos fichiers stockés, hors images produit, par une connexion et veille à ce que chaque liste, recherche et téléchargement n'affiche que ce que votre rôle peut voir. Voici ce qui arrive et ce que vous pouvez préparer.",
+            "title": "Vérification en deux étapes et fichiers mieux protégés",
+            "intro": "Skwirrel 2.5.0 ajoute la vérification en deux étapes avec les clés d'accès, protège vos fichiers stockés, hors images produit, par une connexion et veille à ce que chaque liste, recherche et téléchargement n'affiche que ce que votre rôle peut voir. Vérifiez les points ci-dessous s'ils vous concernent.",
             "sections": [
               {
                 "kind": "action",
-                "heading": "Préparer la version 2.5.0",
+                "heading": "À vérifier après la mise à jour",
                 "items": [
                   {
                     "title": "Un autre système récupère-t-il des pièces jointes dans Skwirrel, comme une boutique en ligne ?",
-                    "text": "À partir de la 2.5.0, les fichiers stockés demandent une connexion. Les images produit restent disponibles sans connexion : une boutique en ligne qui les affiche continue de fonctionner. Pour les autres pièces jointes, comme les PDF, et pour les images internes, le système doit envoyer son jeton d'API dans un en-tête, et son client de service web a besoin du droit de récupérer des fichiers. Les clients qui peuvent déjà lire les produits ou les pièces jointes reçoivent ce droit avec la mise à jour. Vous souhaitez que les images produit ne soient utilisables que via l'API ? Dites-le-nous. Prévenez dès maintenant les personnes qui ont construit la connexion."
+                    "text": "Les fichiers stockés demandent désormais une connexion. Les images produit restent disponibles sans connexion : une boutique en ligne qui les affiche continue de fonctionner. Pour les autres pièces jointes, comme les PDF, et pour les images internes, le système doit envoyer son jeton d'API dans un en-tête, et son client de service web a besoin du droit de récupérer des fichiers. Les clients qui peuvent déjà lire les produits ou les pièces jointes reçoivent ce droit avec la mise à jour. Vous souhaitez que les images produit ne soient utilisables que via l'API ? Dites-le-nous. Prévenez dès maintenant les personnes qui ont construit la connexion."
                   },
                   {
                     "title": "Envoyez-vous des exports avec des liens vers des fichiers ?",
-                    "text": "Les destinataires comme 2BA ne peuvent pas se connecter : un profil d'export peut donc écrire des liens qui s'ouvrent sans connexion. Dans la 2.5.0, ces liens n'expirent pas par défaut. Les profils existants des formats pris en charge commencent avec les liens activés, sans date d'expiration. Vous pouvez fixer une durée de 1 à 365 jours par profil d'export ; Skwirrel vous avertit si des liens risquent d'expirer entre deux exports. Un lien cesse de fonctionner quand vous désactivez ou révoquez les liens, ou quand le fichier devient interne ou est supprimé."
+                    "text": "Les destinataires comme 2BA ne peuvent pas se connecter : un profil d'export peut donc écrire des liens qui s'ouvrent sans connexion. Ces liens n'expirent pas par défaut. Les profils existants des formats pris en charge commencent avec les liens activés, sans date d'expiration. Vous pouvez fixer une durée de 1 à 365 jours par profil d'export ; Skwirrel vous avertit si des liens risquent d'expirer entre deux exports. Un lien cesse de fonctionner quand vous désactivez ou révoquez les liens, ou quand le fichier devient interne ou est supprimé."
                   },
                   {
                     "title": "Utilisez-vous des publications web ?",
-                    "text": "Chaque publication a besoin d'un nom d'utilisateur et d'un mot de passe. Une publication sans eux ne peut plus être ouverte tant que vous ne les avez pas définis. Vous pouvez les définir dès maintenant."
+                    "text": "Chaque publication a besoin d'un nom d'utilisateur et d'un mot de passe. Une publication sans eux ne peut plus être ouverte tant que vous ne les avez pas définis. Définissez-les dans le profil de publication."
                   },
                   {
                     "title": "Plusieurs personnes partagent-elles un même compte ?",
-                    "text": "À partir de la 2.5.0, une connexion met fin aux sessions de ce compte dans les autres navigateurs et sur les autres appareils. Donnez à chacun son propre compte."
+                    "text": "Une connexion met désormais fin aux sessions de ce compte dans les autres navigateurs et sur les autres appareils. Donnez à chacun son propre compte."
                   }
                 ]
               },
@@ -404,7 +405,7 @@
                     "items": [
                       {
                         "title": "Une deuxième étape après votre mot de passe.",
-                        "text": "Choisissez une application d'authentification, un code par e-mail ou une clé d'accès dans Profil, Sécurité. Vous pouvez faire confiance à un navigateur pendant 30 jours."
+                        "text": "Choisissez une application d'authentification, un code par e-mail ou une clé d'accès dans Profil, Vérification en deux étapes. Vous pouvez faire confiance à un navigateur pendant 30 jours."
                       },
                       {
                         "title": "Se connecter avec une clé d'accès.",

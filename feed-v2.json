@@ -1,15 +1,16 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T15:00:00Z",
+  "updatedAt": "2026-12-16T16:00:00Z",
   "announcements": [
     {
       "id": "release-2.5.2",
-      "type": "upcoming",
+      "type": "release",
       "publishedAt": "2026-12-16T00:00:00Z",
-      "revision": 1,
+      "revision": 2,
       "releaseNotes": {
         "version": "2.5.2",
-        "status": "upcoming",
+        "status": "released",
+        "released_on": "2026-12-16",
         "icon": "ph-fingerprint",
         "locales": {
           "en-GB": {

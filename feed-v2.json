@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T13:00:00Z",
+  "updatedAt": "2026-12-16T14:00:00Z",
   "announcements": [
     {
       "id": "release-2.5.0",
       "type": "release",
       "publishedAt": "2026-12-09T00:00:00Z",
-      "revision": 4,
+      "revision": 5,
       "releaseNotes": {
         "version": "2.5.0",
         "status": "released",
@@ -21,10 +21,6 @@
                 "kind": "action",
                 "heading": "Check after the update",
                 "items": [
-                  {
-                    "title": "Does another system fetch attachments from Skwirrel, such as a webshop?",
-                    "text": "Stored files now need a login. Product images stay available without a login, so a webshop that shows them keeps working. For other attachments, such as PDFs, and for internal images, the system must send its API token in a header, and its web service client needs the right to fetch files. Clients that may already read products or attachments get that right with the update. Do you want product images to be available only through the API as well? Let us know. Please inform the people who built the connection now."
-                  },
                   {
                     "title": "Do you send exports with links to files?",
                     "text": "Recipients such as 2BA cannot log in, so an export profile can write links that open without a login. These links do not expire by default. Existing profiles of the supported formats start with links switched on and no expiry. You can set an expiry of 1 to 365 days per export profile; Skwirrel warns when links could expire between two exports. A link stops when you switch links off or revoke them, or when the file becomes internal or is removed."
@@ -141,10 +137,6 @@
                 "heading": "Controleren na de update",
                 "items": [
                   {
-                    "title": "Haalt een ander systeem bijlagen uit Skwirrel, zoals een webshop?",
-                    "text": "Voor opgeslagen bestanden is nu een login nodig. Productafbeeldingen blijven zonder login beschikbaar, zodat een webshop die ze toont gewoon blijft werken. Voor andere bijlagen, zoals pdf's, en voor interne afbeeldingen moet het systeem zijn API-token in een header meesturen, en zijn webserviceclient heeft het recht nodig om bestanden op te halen. Clients die al producten of bijlagen mogen lezen, krijgen dat recht met de update. Wil je dat ook productafbeeldingen alleen via de API te gebruiken zijn? Laat het ons weten. Informeer nu de bouwers van de koppeling."
-                  },
-                  {
                     "title": "Verstuur je exports met links naar bestanden?",
                     "text": "Ontvangers zoals 2BA kunnen niet inloggen, dus een exportprofiel kan links schrijven die zonder login openen. Die links verlopen standaard niet. Bestaande profielen van de ondersteunde formaten beginnen met links aan en zonder vervaldatum. Per exportprofiel kun je een termijn van 1 tot 365 dagen instellen; Skwirrel waarschuwt als links tussen twee exports kunnen verlopen. Een link stopt als je links uitzet of intrekt, of als het bestand intern wordt of verwijderd is."
                   },
@@ -260,10 +252,6 @@
                 "heading": "Nach dem Update prüfen",
                 "items": [
                   {
-                    "title": "Holt ein anderes System Anhänge aus Skwirrel, etwa ein Webshop?",
-                    "text": "Gespeicherte Dateien brauchen jetzt eine Anmeldung. Produktbilder bleiben ohne Anmeldung verfügbar, sodass ein Webshop, der sie zeigt, weiter funktioniert. Für andere Anhänge, etwa PDFs, und für interne Bilder muss das System sein API-Token in einem Header mitsenden, und sein Webservice-Client braucht das Recht, Dateien abzurufen. Clients, die bereits Produkte oder Anhänge lesen dürfen, erhalten dieses Recht mit dem Update. Sollen auch Produktbilder nur über die API nutzbar sein? Sagen Sie uns Bescheid. Bitte informieren Sie jetzt die Entwickler der Anbindung."
-                  },
-                  {
                     "title": "Versenden Sie Exporte mit Links zu Dateien?",
                     "text": "Empfänger wie 2BA können sich nicht anmelden, daher kann ein Exportprofil Links schreiben, die sich ohne Anmeldung öffnen. Standardmäßig laufen diese Links standardmäßig nicht ab. Bestehende Profile der unterstützten Formate beginnen mit eingeschalteten Links ohne Ablaufdatum. Pro Exportprofil können Sie eine Gültigkeit von 1 bis 365 Tagen festlegen; Skwirrel warnt, wenn Links zwischen zwei Exporten ablaufen könnten. Ein Link endet, wenn Sie Links ausschalten oder widerrufen oder wenn die Datei intern wird oder entfernt wird."
                   },
@@ -378,10 +366,6 @@
                 "kind": "action",
                 "heading": "À vérifier après la mise à jour",
                 "items": [
-                  {
-                    "title": "Un autre système récupère-t-il des pièces jointes dans Skwirrel, comme une boutique en ligne ?",
-                    "text": "Les fichiers stockés demandent désormais une connexion. Les images produit restent disponibles sans connexion : une boutique en ligne qui les affiche continue de fonctionner. Pour les autres pièces jointes, comme les PDF, et pour les images internes, le système doit envoyer son jeton d'API dans un en-tête, et son client de service web a besoin du droit de récupérer des fichiers. Les clients qui peuvent déjà lire les produits ou les pièces jointes reçoivent ce droit avec la mise à jour. Vous souhaitez que les images produit ne soient utilisables que via l'API ? Dites-le-nous. Prévenez dès maintenant les personnes qui ont construit la connexion."
-                  },
                   {
                     "title": "Envoyez-vous des exports avec des liens vers des fichiers ?",
                     "text": "Les destinataires comme 2BA ne peuvent pas se connecter : un profil d'export peut donc écrire des liens qui s'ouvrent sans connexion. Ces liens n'expirent pas par défaut. Les profils existants des formats pris en charge commencent avec les liens activés, sans date d'expiration. Vous pouvez fixer une durée de 1 à 365 jours par profil d'export ; Skwirrel vous avertit si des liens risquent d'expirer entre deux exports. Un lien cesse de fonctionner quand vous désactivez ou révoquez les liens, ou quand le fichier devient interne ou est supprimé."

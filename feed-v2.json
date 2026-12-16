@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T16:00:00Z",
+  "updatedAt": "2026-12-16T17:00:00Z",
   "announcements": [
     {
       "id": "release-2.5.2",
       "type": "release",
       "publishedAt": "2026-12-16T00:00:00Z",
-      "revision": 2,
+      "revision": 3,
       "releaseNotes": {
         "version": "2.5.2",
         "status": "released",
@@ -15,7 +15,7 @@
         "locales": {
           "en-GB": {
             "title": "Passkey sign-in below the login button",
-            "intro": "Skwirrel 2.5.2 is a small update to the login screen.",
+            "intro": "Skwirrel 2.5.2 is a small update. Passkey sign-in moves below the login button, and you manage two-step verification right in your profile.",
             "sections": [
               {
                 "kind": "changed",
@@ -24,6 +24,10 @@
                   {
                     "title": "Signing in with a passkey is the alternative option.",
                     "text": "On the login screen, Sign in with a passkey and Confirm with a passkey now sit below the main button, after \"or\". You sign in as before."
+                  },
+                  {
+                    "title": "Manage two-step verification in your profile.",
+                    "text": "Under Profile, the Two-step verification card shows every method and whether it is Active. Set up opens the authenticator app, passkey or email code right below the row, and Manage under Recovery codes lets you Make new codes. You no longer go to a separate page."
                   }
                 ]
               }
@@ -31,7 +35,7 @@
           },
           "nl-NL": {
             "title": "Inloggen met een passkey onder de inlogknop",
-            "intro": "Skwirrel 2.5.2 is een kleine update van het inlogscherm.",
+            "intro": "Skwirrel 2.5.2 is een kleine update. Inloggen met een passkey staat onder de inlogknop, en je beheert tweestapsverificatie direct in je profiel.",
             "sections": [
               {
                 "kind": "changed",
@@ -40,6 +44,10 @@
                   {
                     "title": "Inloggen met een passkey is de andere optie.",
                     "text": "Op het inlogscherm staan Inloggen met een passkey en Bevestigen met een passkey nu onder de hoofdknop, na \"of\". Je logt in zoals eerst."
+                  },
+                  {
+                    "title": "Tweestapsverificatie beheren in je profiel.",
+                    "text": "Onder Profiel toont de kaart Tweestapsverificatie elke methode en of die Actief is. Instellen opent de authenticator-app, passkey of e-mailcode direct onder de rij, en via Beheren bij Herstelcodes kies je Nieuwe codes aanmaken. Je hoeft niet meer naar een aparte pagina."
                   }
                 ]
               }
@@ -47,7 +55,7 @@
           },
           "de-DE": {
             "title": "Anmeldung mit Passkey unter der Anmeldeschaltfläche",
-            "intro": "Skwirrel 2.5.2 ist ein kleines Update des Anmeldebildschirms.",
+            "intro": "Skwirrel 2.5.2 ist ein kleines Update. Die Anmeldung mit Passkey steht unter der Anmeldeschaltfläche, und Sie verwalten die Bestätigung in zwei Schritten direkt in Ihrem Profil.",
             "sections": [
               {
                 "kind": "changed",
@@ -56,6 +64,10 @@
                   {
                     "title": "Die Anmeldung mit einem Passkey ist die andere Option.",
                     "text": "Auf dem Anmeldebildschirm stehen Mit einem Passkey anmelden und Mit einem Passkey bestätigen jetzt unter der Hauptschaltfläche, nach „oder“. Sie melden sich an wie bisher."
+                  },
+                  {
+                    "title": "Bestätigung in zwei Schritten im Profil verwalten.",
+                    "text": "Unter Profil zeigt die Karte Bestätigung in zwei Schritten jede Methode und ob sie Aktiv ist. Einrichten öffnet Authenticator-App, Passkey oder E-Mail-Code direkt unter der Zeile, und über Verwalten bei Wiederherstellungscodes wählen Sie Neue Codes erstellen. Eine eigene Seite ist nicht mehr nötig."
                   }
                 ]
               }
@@ -63,7 +75,7 @@
           },
           "fr-FR": {
             "title": "Connexion avec une clé d'accès sous le bouton de connexion",
-            "intro": "Skwirrel 2.5.2 est une petite mise à jour de l'écran de connexion.",
+            "intro": "Skwirrel 2.5.2 est une petite mise à jour. La connexion avec une clé d'accès passe sous le bouton de connexion, et vous gérez la vérification en deux étapes directement dans votre profil.",
             "sections": [
               {
                 "kind": "changed",
@@ -72,6 +84,10 @@
                   {
                     "title": "Se connecter avec une clé d'accès devient l'autre option.",
                     "text": "Sur l'écran de connexion, Se connecter avec une clé d'accès et Confirmer avec une clé d'accès se trouvent désormais sous le bouton principal, après « ou ». Vous vous connectez comme avant."
+                  },
+                  {
+                    "title": "Gérer la vérification en deux étapes dans votre profil.",
+                    "text": "Dans Profil, la carte Vérification en deux étapes affiche chaque méthode et indique si elle est active. Configurer ouvre l'application d'authentification, la clé d'accès ou le code par e-mail juste sous la ligne, et Gérer sous Codes de récupération permet de Générer de nouveaux codes. Plus besoin de passer par une page à part."
                   }
                 ]
               }

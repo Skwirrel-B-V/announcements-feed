@@ -1,7 +1,178 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T14:00:00Z",
+  "updatedAt": "2026-12-16T15:00:00Z",
   "announcements": [
+    {
+      "id": "release-2.5.2",
+      "type": "upcoming",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.5.2",
+        "status": "upcoming",
+        "icon": "ph-fingerprint",
+        "locales": {
+          "en-GB": {
+            "title": "Passkey sign-in below the login button",
+            "intro": "Skwirrel 2.5.2 is a small update to the login screen.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Changed",
+                "items": [
+                  {
+                    "title": "Signing in with a passkey is the alternative option.",
+                    "text": "On the login screen, Sign in with a passkey and Confirm with a passkey now sit below the main button, after \"or\". You sign in as before."
+                  }
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Inloggen met een passkey onder de inlogknop",
+            "intro": "Skwirrel 2.5.2 is een kleine update van het inlogscherm.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Gewijzigd",
+                "items": [
+                  {
+                    "title": "Inloggen met een passkey is de andere optie.",
+                    "text": "Op het inlogscherm staan Inloggen met een passkey en Bevestigen met een passkey nu onder de hoofdknop, na \"of\". Je logt in zoals eerst."
+                  }
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Anmeldung mit Passkey unter der Anmeldeschaltfläche",
+            "intro": "Skwirrel 2.5.2 ist ein kleines Update des Anmeldebildschirms.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Geändert",
+                "items": [
+                  {
+                    "title": "Die Anmeldung mit einem Passkey ist die andere Option.",
+                    "text": "Auf dem Anmeldebildschirm stehen Mit einem Passkey anmelden und Mit einem Passkey bestätigen jetzt unter der Hauptschaltfläche, nach „oder“. Sie melden sich an wie bisher."
+                  }
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Connexion avec une clé d'accès sous le bouton de connexion",
+            "intro": "Skwirrel 2.5.2 est une petite mise à jour de l'écran de connexion.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Modifié",
+                "items": [
+                  {
+                    "title": "Se connecter avec une clé d'accès devient l'autre option.",
+                    "text": "Sur l'écran de connexion, Se connecter avec une clé d'accès et Confirmer avec une clé d'accès se trouvent désormais sous le bouton principal, après « ou ». Vous vous connectez comme avant."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "release-2.5.1",
+      "type": "release",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.5.1",
+        "status": "released",
+        "released_on": "2026-12-16",
+        "icon": "ph-funnel",
+        "locales": {
+          "en-GB": {
+            "title": "Product list filters fixed",
+            "intro": "Skwirrel 2.5.1 is a small update with two fixes to the filters of the new product list.",
+            "sections": [
+              {
+                "kind": "fixed",
+                "heading": "Fixed",
+                "items": [
+                  {
+                    "title": "Bulk entry shows your selection at once.",
+                    "text": "After Create selection, the list shows only the products of the codes you pasted. Before, it kept showing every product. This also works in the trade item overview and on dashboards with Bulk entry."
+                  },
+                  {
+                    "title": "More filters lists its choices again.",
+                    "text": "Supplier, Allowance group, Buying group and Custom group, and the long lists you add with Add filter, show their choices again. Before, they only showed \"No supplier\" and the like."
+                  }
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Filters in de productlijst hersteld",
+            "intro": "Skwirrel 2.5.1 is een kleine update met twee oplossingen voor de filters van de nieuwe productlijst.",
+            "sections": [
+              {
+                "kind": "fixed",
+                "heading": "Opgelost",
+                "items": [
+                  {
+                    "title": "Bulkinvoer toont je selectie meteen.",
+                    "text": "Na Maak selectie toont de lijst alleen de producten van de codes die je hebt geplakt. Eerst bleef hij alle producten tonen. Dit werkt ook in het handelsartikeloverzicht en op dashboards met Bulkinvoer."
+                  },
+                  {
+                    "title": "Meer filters toont de keuzes weer.",
+                    "text": "Leverancier, Kortingsgroep, Afnamegroep en Speciale groep, en de lange lijsten die je toevoegt met Filter toevoegen, tonen hun keuzes weer. Eerst stond er alleen \"Geen leverancier\" en dergelijke."
+                  }
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Filter der Produktliste behoben",
+            "intro": "Skwirrel 2.5.1 ist ein kleines Update mit zwei Korrekturen an den Filtern der neuen Produktliste.",
+            "sections": [
+              {
+                "kind": "fixed",
+                "heading": "Behoben",
+                "items": [
+                  {
+                    "title": "Der Massenguteintrag zeigt Ihre Auswahl sofort.",
+                    "text": "Nach Auswahl erstellen zeigt die Liste nur die Produkte der eingefügten Codes. Vorher zeigte sie weiterhin alle Produkte. Das gilt auch für die Handelsartikelübersicht und für Dashboards mit Massenguteintrag."
+                  },
+                  {
+                    "title": "Weitere Filter zeigt die Auswahlmöglichkeiten wieder.",
+                    "text": "Lieferant, Rabattgruppe, Einkaufsgruppe und Benutzerdefinierte Gruppe sowie die langen Listen, die Sie mit Filter hinzufügen ergänzen, zeigen ihre Auswahlmöglichkeiten wieder. Vorher stand dort nur „Kein Lieferant“ und Ähnliches."
+                  }
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Filtres de la liste des produits corrigés",
+            "intro": "Skwirrel 2.5.1 est une petite mise à jour avec deux corrections des filtres de la nouvelle liste des produits.",
+            "sections": [
+              {
+                "kind": "fixed",
+                "heading": "Corrigé",
+                "items": [
+                  {
+                    "title": "L'entrée en bloc affiche votre sélection tout de suite.",
+                    "text": "Après Créer une sélection, la liste n'affiche que les produits des codes collés. Avant, elle continuait d'afficher tous les produits. Cela vaut aussi pour la vue d'ensemble des articles commerciaux et pour les tableaux de bord avec l'entrée en bloc."
+                  },
+                  {
+                    "title": "Plus de filtres affiche de nouveau ses choix.",
+                    "text": "Fournisseur, Groupe de remise, Groupe d'achat et Groupe personnalisé, ainsi que les longues listes ajoutées avec Ajouter un filtre, affichent de nouveau leurs choix. Avant, seul « Aucun fournisseur » ou équivalent s'affichait."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
     {
       "id": "release-2.5.0",
       "type": "release",

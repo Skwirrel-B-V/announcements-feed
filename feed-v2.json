@@ -493,6 +493,128 @@
       }
     },
     {
+      "id": "release-2.4.9",
+      "type": "release",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.4.9",
+        "status": "released",
+        "released_on": "2026-12-14",
+        "icon": "ph-list-checks",
+        "locales": {
+          "en-GB": {
+            "title": "Change status on its own page",
+            "intro": "Skwirrel 2.4.9 is a small update. Change status in the product list opens its own page, where you see and change the status of every selected product. The search history is readable again.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Changed",
+                "items": [
+                  {
+                    "title": "Change status has its own page.",
+                    "text": "Under Catalogue, Products, Change status shows the selected products in a table, one per row, with their status. Change it per row, or give a whole column one value. Changed rows are marked, Discard puts everything back, and one Save saves it all. If your changes go through review, a change request is made per product."
+                  },
+                  {
+                    "title": "Extra modules can add their own tabs.",
+                    "text": "An extra module can show its own columns on the Change status page, in a tab of its own."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Fixed",
+                "items": [
+                  "The Clear history button under the search bar is readable without hovering over it."
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Status wijzigen op een eigen pagina",
+            "intro": "Skwirrel 2.4.9 is een kleine update. Status wijzigen in de productlijst opent een eigen pagina, waar je de status van elk geselecteerd product ziet en aanpast. De zoekgeschiedenis is weer leesbaar.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Gewijzigd",
+                "items": [
+                  {
+                    "title": "Status wijzigen heeft een eigen pagina.",
+                    "text": "Onder Catalogus, Producten toont Status wijzigen de geselecteerde producten in een tabel, één per rij, met hun status. Pas die per rij aan, of geef een hele kolom één waarde. Gewijzigde rijen worden gemarkeerd, Verwerpen zet alles terug en één keer Opslaan slaat alles op. Gaan je wijzigingen via een beoordeling, dan wordt per product een wijzigingsverzoek gemaakt."
+                  },
+                  {
+                    "title": "Extra modules kunnen eigen tabbladen toevoegen.",
+                    "text": "Een extra module kan eigen kolommen tonen op de pagina Status wijzigen, in een eigen tabblad."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Opgelost",
+                "items": [
+                  "De knop Geschiedenis wissen onder de zoekbalk is leesbaar zonder er met de muis overheen te gaan."
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Status ändern auf einer eigenen Seite",
+            "intro": "Skwirrel 2.4.9 ist ein kleines Update. Status ändern in der Produktliste öffnet eine eigene Seite, auf der Sie den Status jedes ausgewählten Produkts sehen und ändern. Der Suchverlauf ist wieder lesbar.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Geändert",
+                "items": [
+                  {
+                    "title": "Status ändern hat eine eigene Seite.",
+                    "text": "Unter Katalog, Produkte zeigt Status ändern die ausgewählten Produkte in einer Tabelle, ein Produkt pro Zeile, mit ihrem Status. Ändern Sie ihn pro Zeile, oder geben Sie einer ganzen Spalte einen Wert. Geänderte Zeilen werden markiert, Verwerfen setzt alles zurück, und ein Speichern speichert alles. Laufen Ihre Änderungen über eine Prüfung, wird pro Produkt eine Änderungsanfrage erstellt."
+                  },
+                  {
+                    "title": "Zusatzmodule können eigene Registerkarten hinzufügen.",
+                    "text": "Ein Zusatzmodul kann auf der Seite Status ändern eigene Spalten zeigen, in einer eigenen Registerkarte."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Behoben",
+                "items": [
+                  "Die Schaltfläche Verlauf löschen unter der Suchleiste ist lesbar, ohne mit der Maus darüberzufahren."
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Modifier le statut sur une page à part",
+            "intro": "Skwirrel 2.4.9 est une petite mise à jour. Modifier le statut, dans la liste des produits, ouvre une page à part où vous voyez et modifiez le statut de chaque produit sélectionné. L'historique de recherche est de nouveau lisible.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Modifié",
+                "items": [
+                  {
+                    "title": "Modifier le statut a sa propre page.",
+                    "text": "Dans Catalogue, Produits, Modifier le statut affiche les produits sélectionnés dans un tableau, un par ligne, avec leur statut. Modifiez-le ligne par ligne, ou donnez une seule valeur à toute une colonne. Les lignes modifiées sont signalées, Rejeter annule tout, et un seul Enregistrer enregistre l'ensemble. Si vos modifications passent par une validation, une demande de modification est créée par produit."
+                  },
+                  {
+                    "title": "Les modules complémentaires peuvent ajouter leurs propres onglets.",
+                    "text": "Un module complémentaire peut afficher ses propres colonnes sur la page Modifier le statut, dans un onglet à part."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Corrigé",
+                "items": [
+                  "Le bouton Effacer l'historique, sous la barre de recherche, est lisible sans le survoler."
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
       "id": "release-2.4.8",
       "type": "release",
       "publishedAt": "2026-12-10T00:00:00Z",

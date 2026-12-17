@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-17T17:00:00Z",
+  "updatedAt": "2026-12-17T18:00:00Z",
   "announcements": [
     {
       "id": "release-2.5.3",
       "type": "upcoming",
       "publishedAt": "2026-12-17T00:00:00Z",
-      "revision": 2,
+      "revision": 3,
       "releaseNotes": {
         "version": "2.5.3",
         "status": "upcoming",
@@ -142,7 +142,7 @@
                     "items": [
                       {
                         "title": "Les groupes de produits en colonnes.",
-                        "text": "Sous Organisation dans Ajouter un champ, vous pouvez ajouter Groupe du réduction, Groupe d’achat et Groupes personnalisés en colonnes. Chaque groupe affiche son code et son nom. Plusieurs groupes personnalisés s'affichent dans l'ordre des codes, séparés par des virgules."
+                        "text": "Sous Organisation dans Ajouter un champ, vous pouvez ajouter Groupe de réduction, Groupe d’achat et Groupes personnalisés en colonnes. Chaque groupe affiche son code et son nom. Plusieurs groupes personnalisés s'affichent dans l'ordre des codes, séparés par des virgules."
                       }
                     ]
                   }

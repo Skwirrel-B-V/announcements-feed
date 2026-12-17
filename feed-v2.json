@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-17T16:00:00Z",
+  "updatedAt": "2026-12-17T17:00:00Z",
   "announcements": [
     {
       "id": "release-2.5.3",
       "type": "upcoming",
       "publishedAt": "2026-12-17T00:00:00Z",
-      "revision": 1,
+      "revision": 2,
       "releaseNotes": {
         "version": "2.5.3",
         "status": "upcoming",
@@ -14,8 +14,23 @@
         "locales": {
           "en-GB": {
             "title": "Links to files in exports never expire",
-            "intro": "Skwirrel 2.5.3 is a small update. Export profiles have one setting left for links to files.",
+            "intro": "Skwirrel 2.5.3 is a small update. You can show product groups as columns in the product list, and export profiles have one setting left for links to files.",
             "sections": [
+              {
+                "kind": "new",
+                "heading": "New",
+                "groups": [
+                  {
+                    "title": "Product list",
+                    "items": [
+                      {
+                        "title": "Product groups as columns.",
+                        "text": "Under Organisation in Add a field you can add Allowance group, Buying group and Custom groups as columns. Each group shows its code and name. Several custom groups are shown in code order, separated by commas."
+                      }
+                    ]
+                  }
+                ]
+              },
               {
                 "kind": "changed",
                 "heading": "Changed",
@@ -27,6 +42,10 @@
                   {
                     "title": "Switching links off closes them for good.",
                     "text": "Switch Links open without a login off and save, and the links of that profile stop working right away. If you switch them on again later, the next export makes new links. The old ones stay closed."
+                  },
+                  {
+                    "title": "Technical update.",
+                    "text": "Skwirrel now runs on a newer server operating system. You do not have to do anything for this."
                   }
                 ]
               }
@@ -34,8 +53,23 @@
           },
           "nl-NL": {
             "title": "Links naar bestanden in exports verlopen nooit",
-            "intro": "Skwirrel 2.5.3 is een kleine update. Een exportprofiel heeft nog één instelling voor links naar bestanden.",
+            "intro": "Skwirrel 2.5.3 is een kleine update. Je kunt productgroepen als kolommen tonen in de productlijst, en een exportprofiel heeft nog één instelling voor links naar bestanden.",
             "sections": [
+              {
+                "kind": "new",
+                "heading": "Nieuw",
+                "groups": [
+                  {
+                    "title": "Productlijst",
+                    "items": [
+                      {
+                        "title": "Productgroepen als kolommen.",
+                        "text": "Onder Organisatie in Veld toevoegen kun je Kortingsgroep, Afnamegroep en Speciale groepen als kolom toevoegen. Elke groep toont zijn code en naam. Meerdere speciale groepen staan op volgorde van code, gescheiden door komma's."
+                      }
+                    ]
+                  }
+                ]
+              },
               {
                 "kind": "changed",
                 "heading": "Gewijzigd",
@@ -47,6 +81,10 @@
                   {
                     "title": "Links uitzetten sluit ze voorgoed.",
                     "text": "Zet je Links openen zonder in te loggen uit en sla je op, dan werken de links van dat profiel meteen niet meer. Zet je ze later weer aan, dan maakt de volgende export nieuwe links. De oude blijven dicht."
+                  },
+                  {
+                    "title": "Technische update.",
+                    "text": "Skwirrel draait nu op een nieuwer besturingssysteem op de server. Je hoeft hiervoor niets te doen."
                   }
                 ]
               }
@@ -54,8 +92,23 @@
           },
           "de-DE": {
             "title": "Links zu Dateien in Exporten laufen nicht mehr ab",
-            "intro": "Skwirrel 2.5.3 ist ein kleines Update. Ein Exportprofil hat nur noch eine Einstellung für Links zu Dateien.",
+            "intro": "Skwirrel 2.5.3 ist ein kleines Update. Sie können Produktgruppen als Spalten in der Produktliste anzeigen, und ein Exportprofil hat nur noch eine Einstellung für Links zu Dateien.",
             "sections": [
+              {
+                "kind": "new",
+                "heading": "Neu",
+                "groups": [
+                  {
+                    "title": "Produktliste",
+                    "items": [
+                      {
+                        "title": "Produktgruppen als Spalten.",
+                        "text": "Unter Organisation in Feld hinzufügen können Sie Zulassungsgruppe, Einkaufsgruppe und Benutzerdefinierte Gruppen als Spalten hinzufügen. Jede Gruppe zeigt ihren Code und Namen. Mehrere benutzerdefinierte Gruppen stehen nach Code sortiert, durch Kommas getrennt."
+                      }
+                    ]
+                  }
+                ]
+              },
               {
                 "kind": "changed",
                 "heading": "Geändert",
@@ -67,6 +120,10 @@
                   {
                     "title": "Links ausschalten schließt sie endgültig.",
                     "text": "Schalten Sie die Option Links öffnen sich ohne Anmeldung aus und speichern Sie, dann funktionieren die Links dieses Profils sofort nicht mehr. Schalten Sie sie später wieder ein, erstellt der nächste Export neue Links. Die alten bleiben geschlossen."
+                  },
+                  {
+                    "title": "Technisches Update.",
+                    "text": "Skwirrel läuft jetzt auf einem neueren Server-Betriebssystem. Sie müssen dafür nichts tun."
                   }
                 ]
               }
@@ -74,8 +131,23 @@
           },
           "fr-FR": {
             "title": "Les liens vers les fichiers dans les exports n'expirent plus",
-            "intro": "Skwirrel 2.5.3 est une petite mise à jour. Un profil d'export n'a plus qu'un réglage pour les liens vers les fichiers.",
+            "intro": "Skwirrel 2.5.3 est une petite mise à jour. Vous pouvez afficher les groupes de produits en colonnes dans la liste des produits, et un profil d'export n'a plus qu'un réglage pour les liens vers les fichiers.",
             "sections": [
+              {
+                "kind": "new",
+                "heading": "Nouveau",
+                "groups": [
+                  {
+                    "title": "Liste des produits",
+                    "items": [
+                      {
+                        "title": "Les groupes de produits en colonnes.",
+                        "text": "Sous Organisation dans Ajouter un champ, vous pouvez ajouter Groupe du réduction, Groupe d’achat et Groupes personnalisés en colonnes. Chaque groupe affiche son code et son nom. Plusieurs groupes personnalisés s'affichent dans l'ordre des codes, séparés par des virgules."
+                      }
+                    ]
+                  }
+                ]
+              },
               {
                 "kind": "changed",
                 "heading": "Modifié",
@@ -87,6 +159,10 @@
                   {
                     "title": "Désactiver les liens les ferme définitivement.",
                     "text": "Désactivez l'option Les liens s'ouvrent sans connexion et enregistrez : les liens de ce profil cessent aussitôt de fonctionner. Si vous les réactivez plus tard, le prochain export crée de nouveaux liens. Les anciens restent fermés."
+                  },
+                  {
+                    "title": "Mise à jour technique.",
+                    "text": "Skwirrel fonctionne désormais sur un système d'exploitation serveur plus récent. Vous n'avez rien à faire."
                   }
                 ]
               }

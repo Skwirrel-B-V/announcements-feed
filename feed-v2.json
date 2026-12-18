@@ -1,15 +1,134 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-17T18:00:00Z",
+  "updatedAt": "2026-12-18T12:30:00Z",
   "announcements": [
     {
+      "id": "release-2.5.4",
+      "type": "release",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.5.4",
+        "status": "released",
+        "released_on": "2026-12-18",
+        "icon": "ph-paperclip",
+        "locales": {
+          "en-GB": {
+            "title": "Documents on attachments open without a login",
+            "intro": "Skwirrel 2.5.4 is a small update. The For internal use box of an attachment now alone decides whether its file needs a login, for pictures and documents alike.",
+            "sections": [
+              {
+                "kind": "action",
+                "heading": "Check after the update",
+                "items": [
+                  {
+                    "title": "Do you keep documents that only your own team may see?",
+                    "text": "Open those attachments and switch on For internal use. Without it, anyone who has the link to such a file can open it."
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Changed",
+                "items": [
+                  {
+                    "title": "Documents open like pictures.",
+                    "text": "A file on an attachment that is not For internal use opens without a login at its address, so a webshop can link to a PDF, manual or certificate as it already could to a picture. This also counts for an attachment that is on no product, or only on a category. An attachment with For internal use switched on still needs a login or an API token."
+                  }
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Documenten bij bijlagen openen zonder inloggen",
+            "intro": "Skwirrel 2.5.4 is een kleine update. Het vakje Voor intern gebruik van een bijlage bepaalt nu als enige of het bestand een login nodig heeft, voor afbeeldingen en documenten.",
+            "sections": [
+              {
+                "kind": "action",
+                "heading": "Controleren na de update",
+                "items": [
+                  {
+                    "title": "Heb je documenten die alleen je eigen team mag zien?",
+                    "text": "Open die bijlagen en zet Voor intern gebruik aan. Zonder dat vinkje kan iedereen met de link naar zo'n bestand het openen."
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Gewijzigd",
+                "items": [
+                  {
+                    "title": "Documenten openen zoals afbeeldingen.",
+                    "text": "Een bestand bij een bijlage die niet Voor intern gebruik is, opent zonder inloggen op zijn adres. Zo kan een webshop naar een pdf, handleiding of certificaat linken, zoals dat al kon met een afbeelding. Dit geldt ook voor een bijlage die bij geen enkel product hoort, of alleen bij een categorie. Een bijlage met Voor intern gebruik aan heeft nog steeds een login of een API-token nodig."
+                  }
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Dokumente in Anhängen öffnen ohne Anmeldung",
+            "intro": "Skwirrel 2.5.4 ist ein kleines Update. Das Kästchen Für den internen Gebrauch eines Anhangs entscheidet jetzt allein, ob seine Datei eine Anmeldung braucht, für Bilder und Dokumente gleichermaßen.",
+            "sections": [
+              {
+                "kind": "action",
+                "heading": "Nach dem Update prüfen",
+                "items": [
+                  {
+                    "title": "Haben Sie Dokumente, die nur Ihr eigenes Team sehen darf?",
+                    "text": "Öffnen Sie diese Anhänge und aktivieren Sie Für den internen Gebrauch. Ohne das kann jeder, der den Link zu einer solchen Datei hat, sie öffnen."
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Geändert",
+                "items": [
+                  {
+                    "title": "Dokumente öffnen wie Bilder.",
+                    "text": "Eine Datei in einem Anhang, der nicht Für den internen Gebrauch ist, öffnet sich ohne Anmeldung unter ihrer Adresse. So kann ein Webshop auf ein PDF, eine Anleitung oder ein Zertifikat verlinken, wie bisher schon auf ein Bild. Das gilt auch für einen Anhang, der zu keinem Produkt gehört oder nur zu einer Kategorie. Ein Anhang mit aktiviertem Für den internen Gebrauch braucht weiterhin eine Anmeldung oder ein API-Token."
+                  }
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Les documents des pièces jointes s'ouvrent sans connexion",
+            "intro": "Skwirrel 2.5.4 est une petite mise à jour. La case Pour un usage interne d'une pièce jointe décide désormais seule si son fichier demande une connexion, pour les images comme pour les documents.",
+            "sections": [
+              {
+                "kind": "action",
+                "heading": "À vérifier après la mise à jour",
+                "items": [
+                  {
+                    "title": "Avez-vous des documents que seule votre équipe doit voir ?",
+                    "text": "Ouvrez ces pièces jointes et activez Pour un usage interne. Sans cela, toute personne qui a le lien vers un tel fichier peut l'ouvrir."
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Modifié",
+                "items": [
+                  {
+                    "title": "Les documents s'ouvrent comme les images.",
+                    "text": "Un fichier d'une pièce jointe qui n'est pas Pour un usage interne s'ouvre sans connexion à son adresse. Une boutique en ligne peut ainsi pointer vers un PDF, un manuel ou un certificat, comme elle le pouvait déjà pour une image. Cela vaut aussi pour une pièce jointe liée à aucun produit, ou seulement à une catégorie. Une pièce jointe avec Pour un usage interne activé demande toujours une connexion ou un jeton d'API."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
       "id": "release-2.5.3",
-      "type": "upcoming",
+      "type": "release",
       "publishedAt": "2026-12-17T00:00:00Z",
-      "revision": 3,
+      "revision": 4,
       "releaseNotes": {
         "version": "2.5.3",
-        "status": "upcoming",
+        "status": "released",
+        "released_on": "2026-12-17",
         "icon": "ph-link",
         "locales": {
           "en-GB": {

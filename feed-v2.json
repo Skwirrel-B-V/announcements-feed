@@ -122,12 +122,13 @@
     },
     {
       "id": "release-2.5.3",
-      "type": "upcoming",
+      "type": "release",
       "publishedAt": "2026-12-17T00:00:00Z",
-      "revision": 3,
+      "revision": 4,
       "releaseNotes": {
         "version": "2.5.3",
-        "status": "upcoming",
+        "status": "released",
+        "released_on": "2026-12-17",
         "icon": "ph-link",
         "locales": {
           "en-GB": {

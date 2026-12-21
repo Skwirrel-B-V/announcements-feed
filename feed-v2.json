@@ -1,7 +1,160 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-21T13:43:01Z",
+  "updatedAt": "2026-12-21T20:30:00Z",
   "announcements": [
+    {
+      "id": "release-2.5.7",
+      "type": "upcoming",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.5.7",
+        "status": "upcoming",
+        "icon": "ph-archive",
+        "locales": {
+          "en-GB": {
+            "title": "Archive web service clients",
+            "intro": "Skwirrel 2.5.7 is a small update for administrators. A web service client can now be archived, and the list shows who made each client and when it was last used.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "New",
+                "groups": [
+                  {
+                    "title": "Web service clients",
+                    "items": [
+                      {
+                        "title": "Archive a client.",
+                        "text": "On the page Web service clients, Archive stops a client for good. Skwirrel asks first. From that moment every request with its token or client secret is refused. This cannot be undone: to connect again, make a new client."
+                      },
+                      {
+                        "title": "An archived client keeps its history.",
+                        "text": "It stays in the list as Archived, with its rights, its log and its proposals. You can still open it, but not change it."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Changed",
+                "items": [
+                  {
+                    "title": "More about each client.",
+                    "text": "The list and the page of a client show Status (Active, Inactive or Archived), Created by, Created on and Last used. Clients made before this update show Unknown."
+                  }
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Webservice clients archiveren",
+            "intro": "Skwirrel 2.5.7 is een kleine update voor beheerders. Een webservice client kan nu worden gearchiveerd, en de lijst toont wie elke client heeft gemaakt en wanneer hij voor het laatst is gebruikt.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Nieuw",
+                "groups": [
+                  {
+                    "title": "Webservice tokens",
+                    "items": [
+                      {
+                        "title": "Een client archiveren.",
+                        "text": "Op de pagina Webservice tokens stopt Archiveren een client voorgoed. Skwirrel vraagt het eerst. Vanaf dat moment wordt elk verzoek met het token of de client secret van die client geweigerd. Dit kan niet ongedaan worden gemaakt: maak een nieuwe client om opnieuw te verbinden."
+                      },
+                      {
+                        "title": "Een gearchiveerde client houdt zijn geschiedenis.",
+                        "text": "Hij blijft als Gearchiveerd in de lijst staan, met zijn rechten, zijn log en zijn voorstellen. Je kunt hem nog openen, maar niet meer wijzigen."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Gewijzigd",
+                "items": [
+                  {
+                    "title": "Meer over elke client.",
+                    "text": "De lijst en de pagina van een client tonen Status (Actief, Inactief of Gearchiveerd), Gemaakt door, Gemaakt op en Laatst gebruikt. Clients van voor deze update tonen Onbekend."
+                  }
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Webdienst-Clients archivieren",
+            "intro": "Skwirrel 2.5.7 ist ein kleines Update für Administratoren. Ein Webdienst-Client kann jetzt archiviert werden, und die Liste zeigt, wer jeden Client angelegt hat und wann er zuletzt verwendet wurde.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Neu",
+                "groups": [
+                  {
+                    "title": "Webdienst-Kunden",
+                    "items": [
+                      {
+                        "title": "Einen Client archivieren.",
+                        "text": "Auf der Seite Webdienst-Kunden stoppt Archivieren einen Client endgültig. Skwirrel fragt vorher nach. Ab diesem Moment wird jede Anfrage mit seinem Token oder Client-Geheimnis abgelehnt. Das kann nicht rückgängig gemacht werden: Legen Sie einen neuen Client an, um erneut zu verbinden."
+                      },
+                      {
+                        "title": "Ein archivierter Client behält seine Historie.",
+                        "text": "Er bleibt als Archiviert in der Liste, mit seinen Rechten, seinem Protokoll und seinen Vorschlägen. Sie können ihn noch öffnen, aber nicht mehr ändern."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Geändert",
+                "items": [
+                  {
+                    "title": "Mehr zu jedem Client.",
+                    "text": "Die Liste und die Seite eines Clients zeigen Status (Aktiv, Inaktiv oder Archiviert), Erstellt von, Erstellt am und Zuletzt verwendet. Clients von vor diesem Update zeigen Unbekannt."
+                  }
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Archiver les clients de services web",
+            "intro": "Skwirrel 2.5.7 est une petite mise à jour pour les administrateurs. Un client de service web peut désormais être archivé, et la liste indique qui a créé chaque client et quand il a été utilisé pour la dernière fois.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Nouveau",
+                "groups": [
+                  {
+                    "title": "Clients de services web",
+                    "items": [
+                      {
+                        "title": "Archiver un client.",
+                        "text": "Sur la page Clients de services web, Archiver arrête un client définitivement. Skwirrel vous le demande d'abord. À partir de ce moment, toute requête avec son jeton ou son secret client est refusée. C'est irréversible : pour vous reconnecter, créez un nouveau client."
+                      },
+                      {
+                        "title": "Un client archivé garde son historique.",
+                        "text": "Il reste dans la liste comme Archivé, avec ses droits, son journal et ses propositions. Vous pouvez encore l'ouvrir, mais plus le modifier."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Modifié",
+                "items": [
+                  {
+                    "title": "Plus d’informations sur chaque client.",
+                    "text": "La liste et la page d'un client affichent Statut (Actif, Inactif ou Archivé), Créé par, Créé le et Dernière utilisation. Les clients créés avant cette mise à jour affichent Inconnu."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
     {
       "id": "release-2.5.6",
       "type": "release",

@@ -1,15 +1,16 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-21T13:37:20Z",
+  "updatedAt": "2026-12-21T13:40:50Z",
   "announcements": [
     {
       "id": "release-2.5.6",
-      "type": "upcoming",
+      "type": "release",
       "publishedAt": "2026-12-21T00:00:00Z",
       "revision": 1,
       "releaseNotes": {
         "version": "2.5.6",
-        "status": "upcoming",
+        "status": "released",
+        "released_on": "2026-12-21",
         "icon": "ph-wrench",
         "locales": {
           "en-GB": {
@@ -91,24 +92,43 @@
         "icon": "ph-shield-check",
         "locales": {
           "en-GB": {
-            "title": "Signing in elsewhere no longer signs you out",
-            "intro": "Skwirrel 2.5.5 is a small update. When you sign in somewhere else, your other session waits instead of being signed out, and you get a mail when your password changes.",
+            "title": "Keep working when you sign in elsewhere",
+            "intro": "Skwirrel 2.5.5 is about signing in. Signing in somewhere else no longer costs you unsaved work, you get a mail when your password changes, and password links also work while you are still signed in.",
             "sections": [
+              {
+                "kind": "new",
+                "heading": "New",
+                "groups": [
+                  {
+                    "title": "Security",
+                    "items": [
+                      {
+                        "title": "A mail when your password changes.",
+                        "text": "Every time your password is changed or reset, you get a mail with the subject Your Skwirrel password was changed: after you reset a forgotten password, after a password link from your administrator, and after a change in your profile or by an administrator. The mail says when it happened. If it was not you, contact your administrator or support and reset your password again."
+                      }
+                    ]
+                  }
+                ]
+              },
               {
                 "kind": "changed",
                 "heading": "Changed",
                 "items": [
                   {
-                    "title": "Signing in elsewhere keeps your work.",
-                    "text": "If you sign in to Skwirrel in another browser or on another device, the place where you were working is no longer signed out. It shows the message This user is logged in elsewhere. Choose Resume here to go on where you were, with what you had typed still there. The other place then gets the same message. Choose Close to log out there."
+                    "title": "Signing in elsewhere no longer signs you out.",
+                    "text": "Until now, signing in to Skwirrel in another browser or on another device signed you out at the place where you were working, and what you had typed but not saved was lost. Now that place waits, and within a minute it shows the message This user is logged in elsewhere."
                   },
                   {
-                    "title": "Tabs of one browser keep working.",
-                    "text": "Several tabs in the same browser count as one place. Two different browsers on one computer are two places."
+                    "title": "Resume here to go on.",
+                    "text": "Choose Resume here and you continue where you were, with everything you typed still there. The other place then gets the message. You can switch back and forth this way; nobody is signed out."
                   },
                   {
-                    "title": "A mail when your password changes.",
-                    "text": "You get a mail when your password is changed or reset, whether you did it yourself or an administrator did. The mail says when it happened and what to do if it was not you."
+                    "title": "Close to log out.",
+                    "text": "Choose Close to log out at that place. The message cannot be closed in any other way, and as long as it shows, nothing can be saved from that place."
+                  },
+                  {
+                    "title": "One browser is one place.",
+                    "text": "Several tabs of the same browser keep working together. Two different browsers on one computer are two places."
                   }
                 ]
               },
@@ -117,32 +137,55 @@
                 "heading": "Fixed",
                 "items": [
                   {
-                    "title": "Password links while signed in.",
-                    "text": "Opening a link to set or reset a password in a browser that was still signed in ended in an error. Skwirrel now asks you to log out first and then returns to the link."
+                    "title": "Password links while you are still signed in.",
+                    "text": "Opening a link to set or reset a password in a browser that was still signed in ended in an error page. Skwirrel now says You are already logged in, lets you log out, and then returns to the link."
+                  },
+                  {
+                    "title": "An expired form.",
+                    "text": "A form that was open for too long now shows a message with Try again instead of an error page."
                   }
                 ]
               }
             ]
           },
           "nl-NL": {
-            "title": "Elders inloggen logt je niet meer uit",
-            "intro": "Skwirrel 2.5.5 is een kleine update. Als je ergens anders inlogt, wacht je andere sessie in plaats van uitgelogd te worden, en je krijgt een mail als je wachtwoord verandert.",
+            "title": "Blijf doorwerken als je ergens anders inlogt",
+            "intro": "Skwirrel 2.5.5 draait om inloggen. Ergens anders inloggen kost je geen niet-opgeslagen werk meer, je krijgt een mail als je wachtwoord verandert, en wachtwoordlinks werken ook als je nog bent ingelogd.",
             "sections": [
+              {
+                "kind": "new",
+                "heading": "Nieuw",
+                "groups": [
+                  {
+                    "title": "Beveiliging",
+                    "items": [
+                      {
+                        "title": "Een mail als je wachtwoord verandert.",
+                        "text": "Elke keer dat je wachtwoord wordt gewijzigd of opnieuw ingesteld, krijg je een mail met het onderwerp Je Skwirrel-wachtwoord is gewijzigd: nadat je een vergeten wachtwoord opnieuw hebt ingesteld, na een wachtwoordlink van je beheerder, en na een wijziging in je profiel of door een beheerder. In de mail staat wanneer het gebeurde. Was jij het niet, neem dan contact op met je beheerder of support en stel je wachtwoord opnieuw in."
+                      }
+                    ]
+                  }
+                ]
+              },
               {
                 "kind": "changed",
                 "heading": "Gewijzigd",
                 "items": [
                   {
-                    "title": "Elders inloggen bewaart je werk.",
-                    "text": "Log je in Skwirrel in met een andere browser of op een ander apparaat, dan wordt de plek waar je aan het werk was niet meer uitgelogd. Daar verschijnt de melding Deze gebruiker is elders ingelogd. Kies Hier verdergaan om door te gaan waar je was; wat je had getypt staat er nog. De andere plek krijgt dan dezelfde melding. Kies Sluiten om daar uit te loggen."
+                    "title": "Ergens anders inloggen logt je niet meer uit.",
+                    "text": "Tot nu toe werd je uitgelogd op de plek waar je werkte zodra je in een andere browser of op een ander apparaat inlogde, en was wat je had getypt maar nog niet opgeslagen weg. Nu wacht die plek, en binnen een minuut verschijnt daar de melding Deze gebruiker is elders ingelogd."
                   },
                   {
-                    "title": "Tabbladen van één browser blijven werken.",
-                    "text": "Meerdere tabbladen in dezelfde browser tellen als één plek. Twee verschillende browsers op één computer zijn twee plekken."
+                    "title": "Hier verdergaan om door te werken.",
+                    "text": "Kies Hier verdergaan en je gaat door waar je was; alles wat je had getypt staat er nog. De andere plek krijgt dan de melding. Zo kun je heen en weer wisselen; niemand wordt uitgelogd."
                   },
                   {
-                    "title": "Een mail als je wachtwoord verandert.",
-                    "text": "Je krijgt een mail als je wachtwoord is gewijzigd of opnieuw is ingesteld, of je dat nu zelf deed of een beheerder. In de mail staat wanneer het gebeurde en wat je kunt doen als jij het niet was."
+                    "title": "Sluiten om uit te loggen.",
+                    "text": "Kies Sluiten om op die plek uit te loggen. De melding gaat op geen andere manier weg, en zolang hij er staat kan er vanaf die plek niets worden opgeslagen."
+                  },
+                  {
+                    "title": "Eén browser is één plek.",
+                    "text": "Meerdere tabbladen van dezelfde browser blijven samen werken. Twee verschillende browsers op één computer zijn twee plekken."
                   }
                 ]
               },
@@ -151,32 +194,55 @@
                 "heading": "Opgelost",
                 "items": [
                   {
-                    "title": "Wachtwoordlinks terwijl je bent ingelogd.",
-                    "text": "Een link om een wachtwoord in te stellen of te herstellen openen in een browser die nog was ingelogd, eindigde in een foutmelding. Skwirrel vraagt je nu eerst uit te loggen en gaat daarna terug naar de link."
+                    "title": "Wachtwoordlinks terwijl je nog bent ingelogd.",
+                    "text": "Een link om een wachtwoord in te stellen of te herstellen openen in een browser die nog was ingelogd, eindigde in een foutpagina. Skwirrel meldt nu U bent al ingelogd, laat je uitloggen en gaat daarna terug naar de link."
+                  },
+                  {
+                    "title": "Een verlopen formulier.",
+                    "text": "Een formulier dat te lang openstond, geeft nu een melding met Probeer opnieuw in plaats van een foutpagina."
                   }
                 ]
               }
             ]
           },
           "de-DE": {
-            "title": "Anmeldung an anderer Stelle meldet Sie nicht mehr ab",
-            "intro": "Skwirrel 2.5.5 ist ein kleines Update. Wenn Sie sich an anderer Stelle anmelden, wartet Ihre andere Sitzung, statt abgemeldet zu werden, und Sie erhalten eine E-Mail, wenn sich Ihr Passwort ändert.",
+            "title": "Weiterarbeiten, wenn Sie sich woanders anmelden",
+            "intro": "Skwirrel 2.5.5 dreht sich um die Anmeldung. Eine Anmeldung an anderer Stelle kostet Sie keine ungespeicherte Arbeit mehr, Sie erhalten eine E-Mail, wenn sich Ihr Passwort ändert, und Passwort-Links funktionieren auch, wenn Sie noch angemeldet sind.",
             "sections": [
+              {
+                "kind": "new",
+                "heading": "Neu",
+                "groups": [
+                  {
+                    "title": "Sicherheit",
+                    "items": [
+                      {
+                        "title": "Eine E-Mail, wenn sich Ihr Passwort ändert.",
+                        "text": "Jedes Mal, wenn Ihr Passwort geändert oder zurückgesetzt wird, erhalten Sie eine E-Mail mit dem Betreff Ihr Skwirrel-Passwort wurde geändert: nachdem Sie ein vergessenes Passwort zurückgesetzt haben, nach einem Passwort-Link Ihres Administrators und nach einer Änderung in Ihrem Profil oder durch einen Administrator. Die E-Mail nennt den Zeitpunkt. Wenn Sie es nicht waren, wenden Sie sich an Ihren Administrator oder den Support und setzen Sie Ihr Passwort erneut zurück."
+                      }
+                    ]
+                  }
+                ]
+              },
               {
                 "kind": "changed",
                 "heading": "Geändert",
                 "items": [
                   {
-                    "title": "Anmeldung an anderer Stelle bewahrt Ihre Arbeit.",
-                    "text": "Wenn Sie sich in einem anderen Browser oder auf einem anderen Gerät bei Skwirrel anmelden, wird der Ort, an dem Sie gearbeitet haben, nicht mehr abgemeldet. Dort erscheint die Meldung Dieser Benutzer ist anderswo angemeldet. Wählen Sie Hier fortfahren, um dort weiterzuarbeiten, wo Sie waren; was Sie eingegeben hatten, ist noch da. Der andere Ort erhält dann dieselbe Meldung. Wählen Sie Schließen, um sich dort abzumelden."
+                    "title": "Eine Anmeldung an anderer Stelle meldet Sie nicht mehr ab.",
+                    "text": "Bisher wurden Sie dort abgemeldet, wo Sie gearbeitet haben, sobald Sie sich in einem anderen Browser oder auf einem anderen Gerät angemeldet haben, und was Sie eingegeben, aber noch nicht gespeichert hatten, ging verloren. Jetzt wartet dieser Ort und zeigt innerhalb einer Minute die Meldung Dieser Benutzer ist anderswo angemeldet."
                   },
                   {
-                    "title": "Tabs eines Browsers funktionieren weiter.",
-                    "text": "Mehrere Tabs im selben Browser zählen als ein Ort. Zwei verschiedene Browser auf einem Computer sind zwei Orte."
+                    "title": "Hier fortfahren, um weiterzuarbeiten.",
+                    "text": "Wählen Sie Hier fortfahren, und Sie arbeiten dort weiter, wo Sie waren; alles, was Sie eingegeben hatten, ist noch da. Der andere Ort erhält dann die Meldung. So können Sie hin und her wechseln; niemand wird abgemeldet."
                   },
                   {
-                    "title": "Eine E-Mail, wenn sich Ihr Passwort ändert.",
-                    "text": "Sie erhalten eine E-Mail, wenn Ihr Passwort geändert oder zurückgesetzt wurde, egal ob Sie das selbst getan haben oder ein Administrator. Die E-Mail nennt den Zeitpunkt und sagt, was zu tun ist, wenn Sie es nicht waren."
+                    "title": "Schließen, um sich abzumelden.",
+                    "text": "Wählen Sie Schließen, um sich an diesem Ort abzumelden. Die Meldung lässt sich auf keine andere Weise schließen, und solange sie angezeigt wird, kann von diesem Ort aus nichts gespeichert werden."
+                  },
+                  {
+                    "title": "Ein Browser ist ein Ort.",
+                    "text": "Mehrere Tabs desselben Browsers arbeiten weiter zusammen. Zwei verschiedene Browser auf einem Computer sind zwei Orte."
                   }
                 ]
               },
@@ -185,32 +251,55 @@
                 "heading": "Behoben",
                 "items": [
                   {
-                    "title": "Passwort-Links bei bestehender Anmeldung.",
-                    "text": "Das Öffnen eines Links zum Festlegen oder Zurücksetzen eines Passworts in einem Browser, der noch angemeldet war, endete mit einer Fehlermeldung. Skwirrel bittet Sie jetzt, sich zuerst abzumelden, und kehrt dann zum Link zurück."
+                    "title": "Passwort-Links, während Sie noch angemeldet sind.",
+                    "text": "Das Öffnen eines Links zum Festlegen oder Zurücksetzen eines Passworts in einem Browser, der noch angemeldet war, endete auf einer Fehlerseite. Skwirrel meldet jetzt Sie sind bereits eingeloggt, lässt Sie sich abmelden und kehrt dann zum Link zurück."
+                  },
+                  {
+                    "title": "Ein abgelaufenes Formular.",
+                    "text": "Ein Formular, das zu lange geöffnet war, zeigt jetzt eine Meldung mit Erneut versuchen statt einer Fehlerseite."
                   }
                 ]
               }
             ]
           },
           "fr-FR": {
-            "title": "Se connecter ailleurs ne vous déconnecte plus",
-            "intro": "Skwirrel 2.5.5 est une petite mise à jour. Lorsque vous vous connectez ailleurs, votre autre session attend au lieu d'être déconnectée, et vous recevez un e-mail lorsque votre mot de passe change.",
+            "title": "Continuez à travailler lorsque vous vous connectez ailleurs",
+            "intro": "Skwirrel 2.5.5 concerne la connexion. Se connecter ailleurs ne vous fait plus perdre de travail non enregistré, vous recevez un e-mail lorsque votre mot de passe change, et les liens de mot de passe fonctionnent aussi lorsque vous êtes encore connecté.",
             "sections": [
+              {
+                "kind": "new",
+                "heading": "Nouveau",
+                "groups": [
+                  {
+                    "title": "Sécurité",
+                    "items": [
+                      {
+                        "title": "Un e-mail lorsque votre mot de passe change.",
+                        "text": "Chaque fois que votre mot de passe est modifié ou réinitialisé, vous recevez un e-mail ayant pour objet Votre mot de passe Skwirrel a été modifié : après la réinitialisation d'un mot de passe oublié, après un lien de mot de passe envoyé par votre administrateur, et après une modification dans votre profil ou par un administrateur. L'e-mail indique quand cela s'est produit. Si ce n'était pas vous, contactez votre administrateur ou le support et réinitialisez à nouveau votre mot de passe."
+                      }
+                    ]
+                  }
+                ]
+              },
               {
                 "kind": "changed",
                 "heading": "Modifié",
                 "items": [
                   {
-                    "title": "Se connecter ailleurs préserve votre travail.",
-                    "text": "Si vous vous connectez à Skwirrel dans un autre navigateur ou sur un autre appareil, l'endroit où vous travailliez n'est plus déconnecté. Le message Cet utilisateur est connecté ailleurs s'y affiche. Choisissez Reprendre ici pour continuer là où vous étiez ; ce que vous aviez saisi est toujours là. L'autre endroit reçoit alors le même message. Choisissez Fermer pour vous y déconnecter."
+                    "title": "Se connecter ailleurs ne vous déconnecte plus.",
+                    "text": "Jusqu'à présent, vous étiez déconnecté de l'endroit où vous travailliez dès que vous vous connectiez dans un autre navigateur ou sur un autre appareil, et ce que vous aviez saisi sans l'enregistrer était perdu. Désormais, cet endroit attend et affiche en moins d'une minute le message Cet utilisateur est connecté ailleurs."
                   },
                   {
-                    "title": "Les onglets d'un même navigateur continuent de fonctionner.",
-                    "text": "Plusieurs onglets dans le même navigateur comptent comme un seul endroit. Deux navigateurs différents sur un même ordinateur sont deux endroits."
+                    "title": "Reprendre ici pour continuer.",
+                    "text": "Choisissez Reprendre ici et vous continuez là où vous étiez ; tout ce que vous aviez saisi est toujours là. L'autre endroit reçoit alors le message. Vous pouvez ainsi passer de l'un à l'autre ; personne n'est déconnecté."
                   },
                   {
-                    "title": "Un e-mail lorsque votre mot de passe change.",
-                    "text": "Vous recevez un e-mail lorsque votre mot de passe a été modifié ou réinitialisé, que vous l'ayez fait vous-même ou qu'un administrateur l'ait fait. L'e-mail indique quand cela s'est produit et quoi faire si ce n'était pas vous."
+                    "title": "Fermer pour vous déconnecter.",
+                    "text": "Choisissez Fermer pour vous déconnecter de cet endroit. Le message ne peut pas être fermé autrement et, tant qu'il est affiché, rien ne peut être enregistré depuis cet endroit."
+                  },
+                  {
+                    "title": "Un navigateur est un endroit.",
+                    "text": "Plusieurs onglets du même navigateur continuent de fonctionner ensemble. Deux navigateurs différents sur un même ordinateur sont deux endroits."
                   }
                 ]
               },
@@ -219,8 +308,12 @@
                 "heading": "Corrigé",
                 "items": [
                   {
-                    "title": "Liens de mot de passe en étant connecté.",
-                    "text": "L'ouverture d'un lien pour définir ou réinitialiser un mot de passe dans un navigateur encore connecté se terminait par une erreur. Skwirrel vous demande maintenant de vous déconnecter d'abord, puis revient au lien."
+                    "title": "Liens de mot de passe lorsque vous êtes encore connecté.",
+                    "text": "L'ouverture d'un lien pour définir ou réinitialiser un mot de passe dans un navigateur encore connecté se terminait par une page d'erreur. Skwirrel indique maintenant Vous êtes déjà connecté, vous laisse vous déconnecter, puis revient au lien."
+                  },
+                  {
+                    "title": "Un formulaire expiré.",
+                    "text": "Un formulaire resté ouvert trop longtemps affiche maintenant un message avec Réessayer au lieu d'une page d'erreur."
                   }
                 ]
               }

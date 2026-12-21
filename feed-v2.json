@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-21T13:40:50Z",
+  "updatedAt": "2026-12-21T13:43:01Z",
   "announcements": [
     {
       "id": "release-2.5.6",
@@ -3468,6 +3468,256 @@
                     ]
                   ]
                 }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "release-2.3.9",
+      "type": "release",
+      "publishedAt": "2026-11-19T00:00:00Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.3.9",
+        "status": "released",
+        "released_on": "2026-11-19",
+        "icon": "ph-shield-check",
+        "locales": {
+          "en-GB": {
+            "title": "Security update",
+            "intro": "Skwirrel 2.3.9 is a security update of the server software Skwirrel runs on. Nothing changes in the application, and you do not have to do anything.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Changed",
+                "items": [
+                  {
+                    "title": "Security update.",
+                    "text": "Skwirrel now runs on a newer version of its server software, with the latest security fixes. Nothing changes in how you work."
+                  }
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Beveiligingsupdate",
+            "intro": "Skwirrel 2.3.9 is een beveiligingsupdate van de serversoftware waar Skwirrel op draait. In de applicatie verandert niets, en je hoeft er niets voor te doen.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Gewijzigd",
+                "items": [
+                  {
+                    "title": "Beveiligingsupdate.",
+                    "text": "Skwirrel draait nu op een nieuwere versie van de serversoftware, met de laatste beveiligingsoplossingen. Aan hoe je werkt verandert niets."
+                  }
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Sicherheitsupdate",
+            "intro": "Skwirrel 2.3.9 ist ein Sicherheitsupdate der Serversoftware, auf der Skwirrel läuft. In der Anwendung ändert sich nichts, und Sie müssen dafür nichts tun.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Geändert",
+                "items": [
+                  {
+                    "title": "Sicherheitsupdate.",
+                    "text": "Skwirrel läuft jetzt auf einer neueren Version der Serversoftware mit den neuesten Sicherheitskorrekturen. An Ihrer Arbeitsweise ändert sich nichts."
+                  }
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Mise à jour de sécurité",
+            "intro": "Skwirrel 2.3.9 est une mise à jour de sécurité du logiciel serveur sur lequel Skwirrel fonctionne. Rien ne change dans l'application, et vous n'avez rien à faire.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Modifié",
+                "items": [
+                  {
+                    "title": "Mise à jour de sécurité.",
+                    "text": "Skwirrel fonctionne maintenant sur une version plus récente du logiciel serveur, avec les derniers correctifs de sécurité. Rien ne change dans votre façon de travailler."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "release-2.3.7",
+      "type": "release",
+      "publishedAt": "2026-11-12T00:00:00Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.3.7",
+        "status": "released",
+        "released_on": "2026-11-12",
+        "icon": "ph-key",
+        "locales": {
+          "en-GB": {
+            "title": "Web service clients with a static token can be created again",
+            "intro": "Skwirrel 2.3.7 is a small update with two fixes: creating a web service client with a static token, and creating a user without a password.",
+            "sections": [
+              {
+                "kind": "fixed",
+                "heading": "Fixed",
+                "items": [
+                  {
+                    "title": "Creating a web service client with a static token works again.",
+                    "text": "Under Settings → Web service clients, saving a new client with a static token ended in an error. The client is now saved and its token is shown. New tokens are 32 characters long; tokens you already use keep working."
+                  },
+                  {
+                    "title": "Creating a user without a password works again.",
+                    "text": "Under Settings → Users you can create a user without a password again, for example to send a password link afterwards. Such a user cannot log in until a password is set."
+                  }
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Een webserviceclient met een statisch token aanmaken werkt weer",
+            "intro": "Skwirrel 2.3.7 is een kleine update met twee oplossingen: een webserviceclient met een statisch token aanmaken, en een gebruiker zonder wachtwoord aanmaken.",
+            "sections": [
+              {
+                "kind": "fixed",
+                "heading": "Opgelost",
+                "items": [
+                  {
+                    "title": "Een webserviceclient met een statisch token aanmaken werkt weer.",
+                    "text": "Onder Instellingen → Webservice tokens eindigde het opslaan van een nieuwe client met een statisch token in een foutmelding. De client wordt nu opgeslagen en het token wordt getoond. Nieuwe tokens zijn 32 tekens lang; tokens die je al gebruikt blijven werken."
+                  },
+                  {
+                    "title": "Een gebruiker zonder wachtwoord aanmaken werkt weer.",
+                    "text": "Onder Instellingen → Gebruikers kun je weer een gebruiker zonder wachtwoord aanmaken, bijvoorbeeld om daarna een wachtwoordlink te sturen. Zo'n gebruiker kan pas inloggen als er een wachtwoord is ingesteld."
+                  }
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Webdienst-Kunden mit statischem Token lassen sich wieder anlegen",
+            "intro": "Skwirrel 2.3.7 ist ein kleines Update mit zwei Korrekturen: das Anlegen eines Webdienst-Kunden mit statischem Token und das Anlegen eines Benutzers ohne Passwort.",
+            "sections": [
+              {
+                "kind": "fixed",
+                "heading": "Behoben",
+                "items": [
+                  {
+                    "title": "Das Anlegen eines Webdienst-Kunden mit statischem Token funktioniert wieder.",
+                    "text": "Unter Webdienst-Kunden in den Einstellungen endete das Speichern eines neuen Kunden mit statischem Token mit einer Fehlermeldung. Der Kunde wird jetzt gespeichert und sein Token angezeigt. Neue Token sind 32 Zeichen lang; Token, die Sie bereits verwenden, funktionieren weiter."
+                  },
+                  {
+                    "title": "Das Anlegen eines Benutzers ohne Passwort funktioniert wieder.",
+                    "text": "Unter Benutzer in den Einstellungen können Sie wieder einen Benutzer ohne Passwort anlegen, zum Beispiel um anschließend einen Passwort-Link zu senden. Ein solcher Benutzer kann sich erst anmelden, wenn ein Passwort festgelegt wurde."
+                  }
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Les clients de services web avec un jeton statique peuvent de nouveau être créés",
+            "intro": "Skwirrel 2.3.7 est une petite mise à jour avec deux corrections : la création d'un client de services web avec un jeton statique, et la création d'un utilisateur sans mot de passe.",
+            "sections": [
+              {
+                "kind": "fixed",
+                "heading": "Corrigé",
+                "items": [
+                  {
+                    "title": "La création d'un client de services web avec un jeton statique fonctionne de nouveau.",
+                    "text": "Sous Paramètres → Clients de services web, l'enregistrement d'un nouveau client avec un jeton statique se terminait par une erreur. Le client est maintenant enregistré et son jeton est affiché. Les nouveaux jetons comptent 32 caractères ; les jetons que vous utilisez déjà continuent de fonctionner."
+                  },
+                  {
+                    "title": "La création d'un utilisateur sans mot de passe fonctionne de nouveau.",
+                    "text": "Sous Paramètres → Utilisateurs, vous pouvez de nouveau créer un utilisateur sans mot de passe, par exemple pour envoyer ensuite un lien de mot de passe. Un tel utilisateur ne peut pas se connecter tant qu'aucun mot de passe n'est défini."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "release-2.3.5",
+      "type": "release",
+      "publishedAt": "2026-11-09T00:00:00Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.3.5",
+        "status": "released",
+        "released_on": "2026-11-09",
+        "icon": "ph-wrench",
+        "locales": {
+          "en-GB": {
+            "title": "Technical update",
+            "intro": "Skwirrel 2.3.5 is a technical update. It adds tools that Skwirrel uses to move customers from Skwirrel 1 to Skwirrel 2. Nothing changes in how you work.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Changed",
+                "items": [
+                  {
+                    "title": "Tools for moving from Skwirrel 1.",
+                    "text": "This release contains the tools with which the Skwirrel team moves a customer's data from Skwirrel 1 to Skwirrel 2. You do not have to do anything for this."
+                  }
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Technische update",
+            "intro": "Skwirrel 2.3.5 is een technische update. Er komen hulpmiddelen bij waarmee Skwirrel klanten van Skwirrel 1 naar Skwirrel 2 overzet. Aan hoe je werkt verandert niets.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Gewijzigd",
+                "items": [
+                  {
+                    "title": "Hulpmiddelen voor de overstap van Skwirrel 1.",
+                    "text": "Deze versie bevat de hulpmiddelen waarmee het Skwirrel-team de gegevens van een klant van Skwirrel 1 naar Skwirrel 2 overzet. Je hoeft hier niets voor te doen."
+                  }
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Technisches Update",
+            "intro": "Skwirrel 2.3.5 ist ein technisches Update. Es bringt Werkzeuge mit, mit denen Skwirrel Kunden von Skwirrel 1 auf Skwirrel 2 umzieht. An Ihrer Arbeitsweise ändert sich nichts.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Geändert",
+                "items": [
+                  {
+                    "title": "Werkzeuge für den Umzug von Skwirrel 1.",
+                    "text": "Diese Version enthält die Werkzeuge, mit denen das Skwirrel-Team die Daten eines Kunden von Skwirrel 1 auf Skwirrel 2 überträgt. Sie müssen dafür nichts tun."
+                  }
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Mise à jour technique",
+            "intro": "Skwirrel 2.3.5 est une mise à jour technique. Elle ajoute des outils avec lesquels Skwirrel fait passer ses clients de Skwirrel 1 à Skwirrel 2. Rien ne change dans votre façon de travailler.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Modifié",
+                "items": [
+                  {
+                    "title": "Outils pour le passage depuis Skwirrel 1.",
+                    "text": "Cette version contient les outils avec lesquels l'équipe Skwirrel transfère les données d'un client de Skwirrel 1 vers Skwirrel 2. Vous n'avez rien à faire pour cela."
+                  }
+                ]
               }
             ]
           }

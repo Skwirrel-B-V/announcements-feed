@@ -1,7 +1,234 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-18T12:30:00Z",
+  "updatedAt": "2026-12-21T13:37:20Z",
   "announcements": [
+    {
+      "id": "release-2.5.6",
+      "type": "upcoming",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.5.6",
+        "status": "upcoming",
+        "icon": "ph-wrench",
+        "locales": {
+          "en-GB": {
+            "title": "Technical update",
+            "intro": "Skwirrel 2.5.6 is a small technical update. You do not have to do anything for it.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Changed",
+                "items": [
+                  {
+                    "title": "Technical update.",
+                    "text": "A small update of the web server Skwirrel runs on. You do not have to do anything for this."
+                  }
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Technische update",
+            "intro": "Skwirrel 2.5.6 is een kleine technische update. Je hoeft er niets voor te doen.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Gewijzigd",
+                "items": [
+                  {
+                    "title": "Technische update.",
+                    "text": "Een kleine update van de webserver waar Skwirrel op draait. Je hoeft hier niets voor te doen."
+                  }
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Technisches Update",
+            "intro": "Skwirrel 2.5.6 ist ein kleines technisches Update. Sie müssen dafür nichts tun.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Geändert",
+                "items": [
+                  {
+                    "title": "Technisches Update.",
+                    "text": "Ein kleines Update des Webservers, auf dem Skwirrel läuft. Sie müssen dafür nichts tun."
+                  }
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Mise à jour technique",
+            "intro": "Skwirrel 2.5.6 est une petite mise à jour technique. Vous n'avez rien à faire.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Modifié",
+                "items": [
+                  {
+                    "title": "Mise à jour technique.",
+                    "text": "Une petite mise à jour du serveur web sur lequel Skwirrel fonctionne. Vous n'avez rien à faire pour cela."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "release-2.5.5",
+      "type": "release",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.5.5",
+        "status": "released",
+        "released_on": "2026-12-21",
+        "icon": "ph-shield-check",
+        "locales": {
+          "en-GB": {
+            "title": "Signing in elsewhere no longer signs you out",
+            "intro": "Skwirrel 2.5.5 is a small update. When you sign in somewhere else, your other session waits instead of being signed out, and you get a mail when your password changes.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Changed",
+                "items": [
+                  {
+                    "title": "Signing in elsewhere keeps your work.",
+                    "text": "If you sign in to Skwirrel in another browser or on another device, the place where you were working is no longer signed out. It shows the message This user is logged in elsewhere. Choose Resume here to go on where you were, with what you had typed still there. The other place then gets the same message. Choose Close to log out there."
+                  },
+                  {
+                    "title": "Tabs of one browser keep working.",
+                    "text": "Several tabs in the same browser count as one place. Two different browsers on one computer are two places."
+                  },
+                  {
+                    "title": "A mail when your password changes.",
+                    "text": "You get a mail when your password is changed or reset, whether you did it yourself or an administrator did. The mail says when it happened and what to do if it was not you."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Fixed",
+                "items": [
+                  {
+                    "title": "Password links while signed in.",
+                    "text": "Opening a link to set or reset a password in a browser that was still signed in ended in an error. Skwirrel now asks you to log out first and then returns to the link."
+                  }
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Elders inloggen logt je niet meer uit",
+            "intro": "Skwirrel 2.5.5 is een kleine update. Als je ergens anders inlogt, wacht je andere sessie in plaats van uitgelogd te worden, en je krijgt een mail als je wachtwoord verandert.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Gewijzigd",
+                "items": [
+                  {
+                    "title": "Elders inloggen bewaart je werk.",
+                    "text": "Log je in Skwirrel in met een andere browser of op een ander apparaat, dan wordt de plek waar je aan het werk was niet meer uitgelogd. Daar verschijnt de melding Deze gebruiker is elders ingelogd. Kies Hier verdergaan om door te gaan waar je was; wat je had getypt staat er nog. De andere plek krijgt dan dezelfde melding. Kies Sluiten om daar uit te loggen."
+                  },
+                  {
+                    "title": "Tabbladen van één browser blijven werken.",
+                    "text": "Meerdere tabbladen in dezelfde browser tellen als één plek. Twee verschillende browsers op één computer zijn twee plekken."
+                  },
+                  {
+                    "title": "Een mail als je wachtwoord verandert.",
+                    "text": "Je krijgt een mail als je wachtwoord is gewijzigd of opnieuw is ingesteld, of je dat nu zelf deed of een beheerder. In de mail staat wanneer het gebeurde en wat je kunt doen als jij het niet was."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Opgelost",
+                "items": [
+                  {
+                    "title": "Wachtwoordlinks terwijl je bent ingelogd.",
+                    "text": "Een link om een wachtwoord in te stellen of te herstellen openen in een browser die nog was ingelogd, eindigde in een foutmelding. Skwirrel vraagt je nu eerst uit te loggen en gaat daarna terug naar de link."
+                  }
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Anmeldung an anderer Stelle meldet Sie nicht mehr ab",
+            "intro": "Skwirrel 2.5.5 ist ein kleines Update. Wenn Sie sich an anderer Stelle anmelden, wartet Ihre andere Sitzung, statt abgemeldet zu werden, und Sie erhalten eine E-Mail, wenn sich Ihr Passwort ändert.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Geändert",
+                "items": [
+                  {
+                    "title": "Anmeldung an anderer Stelle bewahrt Ihre Arbeit.",
+                    "text": "Wenn Sie sich in einem anderen Browser oder auf einem anderen Gerät bei Skwirrel anmelden, wird der Ort, an dem Sie gearbeitet haben, nicht mehr abgemeldet. Dort erscheint die Meldung Dieser Benutzer ist anderswo angemeldet. Wählen Sie Hier fortfahren, um dort weiterzuarbeiten, wo Sie waren; was Sie eingegeben hatten, ist noch da. Der andere Ort erhält dann dieselbe Meldung. Wählen Sie Schließen, um sich dort abzumelden."
+                  },
+                  {
+                    "title": "Tabs eines Browsers funktionieren weiter.",
+                    "text": "Mehrere Tabs im selben Browser zählen als ein Ort. Zwei verschiedene Browser auf einem Computer sind zwei Orte."
+                  },
+                  {
+                    "title": "Eine E-Mail, wenn sich Ihr Passwort ändert.",
+                    "text": "Sie erhalten eine E-Mail, wenn Ihr Passwort geändert oder zurückgesetzt wurde, egal ob Sie das selbst getan haben oder ein Administrator. Die E-Mail nennt den Zeitpunkt und sagt, was zu tun ist, wenn Sie es nicht waren."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Behoben",
+                "items": [
+                  {
+                    "title": "Passwort-Links bei bestehender Anmeldung.",
+                    "text": "Das Öffnen eines Links zum Festlegen oder Zurücksetzen eines Passworts in einem Browser, der noch angemeldet war, endete mit einer Fehlermeldung. Skwirrel bittet Sie jetzt, sich zuerst abzumelden, und kehrt dann zum Link zurück."
+                  }
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Se connecter ailleurs ne vous déconnecte plus",
+            "intro": "Skwirrel 2.5.5 est une petite mise à jour. Lorsque vous vous connectez ailleurs, votre autre session attend au lieu d'être déconnectée, et vous recevez un e-mail lorsque votre mot de passe change.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Modifié",
+                "items": [
+                  {
+                    "title": "Se connecter ailleurs préserve votre travail.",
+                    "text": "Si vous vous connectez à Skwirrel dans un autre navigateur ou sur un autre appareil, l'endroit où vous travailliez n'est plus déconnecté. Le message Cet utilisateur est connecté ailleurs s'y affiche. Choisissez Reprendre ici pour continuer là où vous étiez ; ce que vous aviez saisi est toujours là. L'autre endroit reçoit alors le même message. Choisissez Fermer pour vous y déconnecter."
+                  },
+                  {
+                    "title": "Les onglets d'un même navigateur continuent de fonctionner.",
+                    "text": "Plusieurs onglets dans le même navigateur comptent comme un seul endroit. Deux navigateurs différents sur un même ordinateur sont deux endroits."
+                  },
+                  {
+                    "title": "Un e-mail lorsque votre mot de passe change.",
+                    "text": "Vous recevez un e-mail lorsque votre mot de passe a été modifié ou réinitialisé, que vous l'ayez fait vous-même ou qu'un administrateur l'ait fait. L'e-mail indique quand cela s'est produit et quoi faire si ce n'était pas vous."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Corrigé",
+                "items": [
+                  {
+                    "title": "Liens de mot de passe en étant connecté.",
+                    "text": "L'ouverture d'un lien pour définir ou réinitialiser un mot de passe dans un navigateur encore connecté se terminait par une erreur. Skwirrel vous demande maintenant de vous déconnecter d'abord, puis revient au lien."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
     {
       "id": "release-2.5.4",
       "type": "release",

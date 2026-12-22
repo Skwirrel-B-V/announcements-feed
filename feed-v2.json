@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T13:30:00Z",
+  "updatedAt": "2026-12-22T16:00:00Z",
   "announcements": [
     {
       "id": "release-2.5.8",
       "type": "upcoming",
       "publishedAt": "2026-12-22T00:00:00Z",
-      "revision": 3,
+      "revision": 4,
       "releaseNotes": {
         "version": "2.5.8",
         "status": "upcoming",
@@ -48,7 +48,7 @@
                   },
                   {
                     "title": "Web service clients.",
-                    "text": "In the list, Delete, Archive and Edit are now small icon buttons with a tooltip. Archive is the red box; it still asks first."
+                    "text": "Archive is now called Withdraw, as for AI clients. In the list, Withdraw is the red box, and Delete and Edit are small icon buttons with a tooltip. A withdrawn client can now be restored, as Inactive, or deleted. Each asks first."
                   },
                   {
                     "title": "Price updates.",
@@ -120,7 +120,7 @@
                   },
                   {
                     "title": "Webservice tokens.",
-                    "text": "In de lijst zijn Verwijderen, Archiveren en Bewerken nu kleine icoonknoppen met een tooltip. Archiveren is het rode doosje; het vraagt nog steeds eerst."
+                    "text": "Archiveren heet nu Intrekken, zoals bij AI-clients. In de lijst is Intrekken het rode doosje, en Verwijderen en Bewerken zijn kleine icoonknoppen met een tooltip. Een ingetrokken client kun je nu terugzetten, als Inactief, of verwijderen. Elk vraagt eerst."
                   },
                   {
                     "title": "Prijsupdates.",
@@ -192,7 +192,7 @@
                   },
                   {
                     "title": "Webdienst-Kunden.",
-                    "text": "In der Liste sind Löschen, Archivieren und Bearbeiten jetzt kleine Symbolknöpfe mit Tooltip. Archivieren ist die rote Box; es fragt weiterhin vorher nach."
+                    "text": "Archivieren heißt jetzt Widerrufen, wie bei KI-Clients. In der Liste ist Widerrufen die rote Box, Löschen und Bearbeiten sind kleine Symbolknöpfe mit Tooltip. Einen widerrufenen Client können Sie jetzt wiederherstellen, als Inaktiv, oder löschen. Jede Aktion fragt vorher nach."
                   },
                   {
                     "title": "Preisaktualisierungen.",
@@ -264,7 +264,7 @@
                   },
                   {
                     "title": "Clients de services web.",
-                    "text": "Dans la liste, Supprimer, Archiver et Modifier sont désormais de petits boutons à icône avec une info-bulle. Archiver est la boîte rouge ; une confirmation est toujours demandée."
+                    "text": "Archiver s'appelle désormais Révoquer, comme pour les clients IA. Dans la liste, Révoquer est la boîte rouge, et Supprimer et Modifier sont de petits boutons à icône avec une info-bulle. Un client révoqué peut désormais être restauré, comme Inactif, ou supprimé. Une confirmation est toujours demandée."
                   },
                   {
                     "title": "Mises à jour de prix.",

@@ -1,7 +1,180 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T09:30:00Z",
+  "updatedAt": "2026-12-22T12:00:00Z",
   "announcements": [
+    {
+      "id": "release-2.5.8",
+      "type": "upcoming",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.5.8",
+        "status": "upcoming",
+        "icon": "ph-paint-brush",
+        "locales": {
+          "en-GB": {
+            "title": "Clearer screens and copy buttons",
+            "intro": "Skwirrel 2.5.8 is a small update that makes several screens clearer and more alike. Nothing changes in how your data works.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Changed",
+                "items": [
+                  {
+                    "title": "Choices stand out more.",
+                    "text": "When you pick an option shown as a card, the chosen card now gets a blue border, and the round button in it is dark. You see at a glance what is selected."
+                  },
+                  {
+                    "title": "Copy works the same everywhere.",
+                    "text": "Copy buttons, for example for recovery codes, in the export preview and in the side panel, now show Copied with a tick for two seconds and then switch back. If your browser does not allow copying, the text is selected so you can copy it yourself."
+                  },
+                  {
+                    "title": "Notices in windows are easier to see.",
+                    "text": "A blue notice inside a window, a card or the side panel now has a light blue background, so it no longer disappears against the white."
+                  },
+                  {
+                    "title": "Web service clients.",
+                    "text": "In the list, Delete, Archive and Edit are now small icon buttons with a tooltip. Archive is the red box; it still asks first."
+                  },
+                  {
+                    "title": "Price updates.",
+                    "text": "The search box has a magnifying glass and room for longer search texts, and the notices on this page show their icon at the same size as elsewhere."
+                  },
+                  {
+                    "title": "Web hook documentation.",
+                    "text": "The two code examples now open in the side panel, each with a Copy button."
+                  },
+                  {
+                    "title": "Sorting the attachment list.",
+                    "text": "Column headings you can sort on now darken when you point at them, as in the product list."
+                  }
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Duidelijkere schermen en kopieerknoppen",
+            "intro": "Skwirrel 2.5.8 is een kleine update die een aantal schermen duidelijker en meer gelijk maakt. Aan de werking van je data verandert niets.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Gewijzigd",
+                "items": [
+                  {
+                    "title": "Keuzes vallen meer op.",
+                    "text": "Kies je een optie die als kaart wordt getoond, dan krijgt de gekozen kaart nu een blauwe rand en is het rondje erin donker. Je ziet in één oogopslag wat er gekozen is."
+                  },
+                  {
+                    "title": "Kopiëren werkt overal hetzelfde.",
+                    "text": "Kopieerknoppen, bijvoorbeeld bij herstelcodes, in de exportvoorbeeldweergave en in het zijpaneel, tonen nu twee seconden Gekopieerd met een vinkje en springen daarna terug. Staat je browser kopiëren niet toe, dan wordt de tekst geselecteerd zodat je hem zelf kunt kopiëren."
+                  },
+                  {
+                    "title": "Meldingen in vensters zijn beter te zien.",
+                    "text": "Een blauwe melding in een venster, een kaart of het zijpaneel heeft nu een lichtblauwe achtergrond, zodat hij niet meer wegvalt tegen het wit."
+                  },
+                  {
+                    "title": "Webservice tokens.",
+                    "text": "In de lijst zijn Verwijderen, Archiveren en Bewerken nu kleine icoonknoppen met een tooltip. Archiveren is het rode doosje; het vraagt nog steeds eerst."
+                  },
+                  {
+                    "title": "Prijsupdates.",
+                    "text": "Het zoekveld heeft een vergrootglas en ruimte voor langere zoekteksten, en de meldingen op deze pagina tonen hun icoon even groot als elders."
+                  },
+                  {
+                    "title": "Webhook-documentatie.",
+                    "text": "De twee codevoorbeelden openen nu in het zijpaneel, elk met een knop Kopiëren."
+                  },
+                  {
+                    "title": "Sorteren in de bijlagenlijst.",
+                    "text": "Kolomkoppen waarop je kunt sorteren worden nu donkerder als je erop wijst, net als in de productlijst."
+                  }
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Klarere Ansichten und Kopierknöpfe",
+            "intro": "Skwirrel 2.5.8 ist ein kleines Update, das mehrere Ansichten klarer und einheitlicher macht. An der Funktionsweise Ihrer Daten ändert sich nichts.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Geändert",
+                "items": [
+                  {
+                    "title": "Auswahlen fallen mehr auf.",
+                    "text": "Wenn Sie eine Option wählen, die als Karte angezeigt wird, erhält die gewählte Karte jetzt einen blauen Rahmen, und der runde Knopf darin ist dunkel. So sehen Sie auf einen Blick, was ausgewählt ist."
+                  },
+                  {
+                    "title": "Kopieren funktioniert überall gleich.",
+                    "text": "Kopierknöpfe, zum Beispiel bei Wiederherstellungscodes, in der Exportvorschau und im Seitenbereich, zeigen jetzt zwei Sekunden lang Kopiert mit einem Häkchen und wechseln dann zurück. Erlaubt Ihr Browser das Kopieren nicht, wird der Text markiert, damit Sie ihn selbst kopieren können."
+                  },
+                  {
+                    "title": "Hinweise in Fenstern sind besser sichtbar.",
+                    "text": "Ein blauer Hinweis in einem Fenster, einer Karte oder dem Seitenbereich hat jetzt einen hellblauen Hintergrund und geht nicht mehr im Weiß unter."
+                  },
+                  {
+                    "title": "Webdienst-Kunden.",
+                    "text": "In der Liste sind Löschen, Archivieren und Bearbeiten jetzt kleine Symbolknöpfe mit Tooltip. Archivieren ist die rote Box; es fragt weiterhin vorher nach."
+                  },
+                  {
+                    "title": "Preisaktualisierungen.",
+                    "text": "Das Suchfeld hat eine Lupe und Platz für längere Suchtexte, und die Hinweise auf dieser Seite zeigen ihr Symbol in derselben Größe wie anderswo."
+                  },
+                  {
+                    "title": "Webhook-Dokumentation.",
+                    "text": "Die beiden Codebeispiele öffnen sich jetzt im Seitenbereich, jeweils mit einem Knopf Kopieren."
+                  },
+                  {
+                    "title": "Sortieren in der Anhangsliste.",
+                    "text": "Sortierbare Spaltenüberschriften werden jetzt dunkler, wenn Sie darauf zeigen, wie in der Produktliste."
+                  }
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Des écrans plus clairs et des boutons Copier",
+            "intro": "Skwirrel 2.5.8 est une petite mise à jour qui rend plusieurs écrans plus clairs et plus homogènes. Rien ne change dans le fonctionnement de vos données.",
+            "sections": [
+              {
+                "kind": "changed",
+                "heading": "Modifié",
+                "items": [
+                  {
+                    "title": "Les choix se voient mieux.",
+                    "text": "Lorsque vous choisissez une option présentée sous forme de carte, la carte choisie a désormais une bordure bleue et le bouton rond qu'elle contient est foncé. Vous voyez d'un coup d'œil ce qui est sélectionné."
+                  },
+                  {
+                    "title": "Copier fonctionne partout de la même façon.",
+                    "text": "Les boutons Copier, par exemple pour les codes de récupération, dans l'aperçu d'export et dans le panneau latéral, affichent désormais Copié avec une coche pendant deux secondes, puis reviennent à leur état initial. Si votre navigateur n'autorise pas la copie, le texte est sélectionné pour que vous puissiez le copier vous-même."
+                  },
+                  {
+                    "title": "Les messages dans les fenêtres sont plus visibles.",
+                    "text": "Un message bleu dans une fenêtre, une carte ou le panneau latéral a désormais un fond bleu clair, pour ne plus se perdre sur le blanc."
+                  },
+                  {
+                    "title": "Clients de services web.",
+                    "text": "Dans la liste, Supprimer, Archiver et Modifier sont désormais de petits boutons à icône avec une info-bulle. Archiver est la boîte rouge ; une confirmation est toujours demandée."
+                  },
+                  {
+                    "title": "Mises à jour de prix.",
+                    "text": "Le champ de recherche a une loupe et de la place pour des textes de recherche plus longs, et les messages de cette page affichent leur icône à la même taille qu'ailleurs."
+                  },
+                  {
+                    "title": "Documentation des webhooks.",
+                    "text": "Les deux exemples de code s'ouvrent désormais dans le panneau latéral, chacun avec un bouton Copier."
+                  },
+                  {
+                    "title": "Tri de la liste des pièces jointes.",
+                    "text": "Les en-têtes de colonne triables s'assombrissent désormais au survol, comme dans la liste des produits."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
     {
       "id": "release-2.5.7",
       "type": "release",

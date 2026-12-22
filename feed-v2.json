@@ -1,20 +1,20 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T16:00:00Z",
+  "updatedAt": "2026-12-22T16:30:00Z",
   "announcements": [
     {
       "id": "release-2.5.8",
       "type": "upcoming",
       "publishedAt": "2026-12-22T00:00:00Z",
-      "revision": 4,
+      "revision": 5,
       "releaseNotes": {
         "version": "2.5.8",
         "status": "upcoming",
         "icon": "ph-paint-brush",
         "locales": {
           "en-GB": {
-            "title": "Clearer screens and copy buttons",
-            "intro": "Skwirrel 2.5.8 is a small update that makes several screens clearer and more alike. Nothing changes in how your data works. Pictures of categories now also open without a login.",
+            "title": "Your own Data Dashboard, and clearer screens",
+            "intro": "With Skwirrel 2.5.8 you decide what your Data Dashboard shows and which products an issue checks. Several screens are clearer and more alike. Pictures of categories now also open without a login.",
             "sections": [
               {
                 "kind": "action",
@@ -23,6 +23,46 @@
                   {
                     "title": "Do you have category pictures that only your own team may see?",
                     "text": "Remove those pictures from the category. Anyone who has the address of a category picture can open it."
+                  }
+                ]
+              },
+              {
+                "kind": "new",
+                "heading": "New",
+                "groups": [
+                  {
+                    "title": "Data Dashboard",
+                    "items": [
+                      {
+                        "title": "Issue list.",
+                        "text": "A new kind of block that shows the issues you choose, with the number of products that have them. Click a row to open those products."
+                      },
+                      {
+                        "title": "Shortcuts.",
+                        "text": "Put several of your blocks together in one block. Each becomes a row with its number and a link to its list."
+                      },
+                      {
+                        "title": "Arrange.",
+                        "text": "Click Arrange to drag your own blocks to another place. A block can now also be three columns wide."
+                      },
+                      {
+                        "title": "Hide what you do not use.",
+                        "text": "Under Parts, an administrator can hide fixed parts of the dashboard, such as Product health, and bring them back. This applies to everyone in your environment."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Product issues",
+                    "items": [
+                      {
+                        "title": "Check only the products that matter.",
+                        "text": "Under Settings, Product issues, an administrator can limit an issue to product categories and product groups. Other products no longer get that issue, also not in the checks for 2BA. If you choose nothing, the issue checks all products, as before."
+                      },
+                      {
+                        "title": "A category or group in use stays.",
+                        "text": "You cannot delete a category or product group while an issue is limited to it. The message names the issue."
+                      }
+                    ]
                   }
                 ]
               },
@@ -85,8 +125,8 @@
             ]
           },
           "nl-NL": {
-            "title": "Duidelijkere schermen en kopieerknoppen",
-            "intro": "Skwirrel 2.5.8 is een kleine update die een aantal schermen duidelijker en meer gelijk maakt. Aan de werking van je data verandert niets. Afbeeldingen van categorieën openen nu ook zonder inloggen.",
+            "title": "Je eigen Data Dashboard en duidelijkere schermen",
+            "intro": "Met Skwirrel 2.5.8 bepaal je zelf wat je Data Dashboard laat zien en welke producten een issue controleert. Een aantal schermen is duidelijker en meer gelijk. Afbeeldingen van categorieën openen nu ook zonder inloggen.",
             "sections": [
               {
                 "kind": "action",
@@ -95,6 +135,46 @@
                   {
                     "title": "Heb je categorieafbeeldingen die alleen je eigen team mag zien?",
                     "text": "Haal die afbeeldingen weg bij de categorie. Iedereen met het adres van een categorieafbeelding kan die openen."
+                  }
+                ]
+              },
+              {
+                "kind": "new",
+                "heading": "Nieuw",
+                "groups": [
+                  {
+                    "title": "Data Dashboard",
+                    "items": [
+                      {
+                        "title": "Issuelijst.",
+                        "text": "Een nieuw soort blok dat de issues toont die jij kiest, met het aantal producten dat ze heeft. Klik op een rij om die producten te openen."
+                      },
+                      {
+                        "title": "Snelkoppelingen.",
+                        "text": "Zet meerdere blokken bij elkaar in één blok. Elk blok wordt een rij met het aantal en een link naar de lijst."
+                      },
+                      {
+                        "title": "Aanpassen.",
+                        "text": "Klik op Aanpassen om je eigen blokken naar een andere plek te slepen. Een blok kan nu ook drie kolommen breed zijn."
+                      },
+                      {
+                        "title": "Verberg wat je niet gebruikt.",
+                        "text": "Onder Onderdelen kan een beheerder vaste onderdelen van het dashboard verbergen, zoals de productgezondheid, en weer terugzetten. Dit geldt voor iedereen in je omgeving."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Product issues",
+                    "items": [
+                      {
+                        "title": "Controleer alleen de producten die ertoe doen.",
+                        "text": "Bij Instellingen, Product issues kan een beheerder een issue beperken tot productcategorieën en productgroepen. Andere producten krijgen dat issue niet meer, ook niet in de controles voor 2BA. Kies je niets, dan controleert het issue alle producten, zoals voorheen."
+                      },
+                      {
+                        "title": "Een categorie of groep in gebruik blijft staan.",
+                        "text": "Je kunt een categorie of productgroep niet verwijderen zolang een issue daartoe beperkt is. De melding noemt het issue."
+                      }
+                    ]
                   }
                 ]
               },
@@ -157,8 +237,8 @@
             ]
           },
           "de-DE": {
-            "title": "Klarere Ansichten und Kopierknöpfe",
-            "intro": "Skwirrel 2.5.8 ist ein kleines Update, das mehrere Ansichten klarer und einheitlicher macht. An der Funktionsweise Ihrer Daten ändert sich nichts. Bilder von Kategorien öffnen sich jetzt auch ohne Anmeldung.",
+            "title": "Ihr eigenes Data Dashboard und klarere Ansichten",
+            "intro": "Mit Skwirrel 2.5.8 bestimmen Sie selbst, was Ihr Data Dashboard zeigt und welche Produkte ein Problem prüft. Mehrere Ansichten sind klarer und einheitlicher. Bilder von Kategorien öffnen sich jetzt auch ohne Anmeldung.",
             "sections": [
               {
                 "kind": "action",
@@ -167,6 +247,46 @@
                   {
                     "title": "Haben Sie Kategoriebilder, die nur Ihr eigenes Team sehen darf?",
                     "text": "Entfernen Sie diese Bilder aus der Kategorie. Jeder, der die Adresse eines Kategoriebildes hat, kann es öffnen."
+                  }
+                ]
+              },
+              {
+                "kind": "new",
+                "heading": "Neu",
+                "groups": [
+                  {
+                    "title": "Data Dashboard",
+                    "items": [
+                      {
+                        "title": "Problemliste.",
+                        "text": "Eine neue Art von Block, der die von Ihnen gewählten Probleme zeigt, mit der Anzahl der betroffenen Produkte. Klicken Sie auf eine Zeile, um diese Produkte zu öffnen."
+                      },
+                      {
+                        "title": "Verknüpfungen.",
+                        "text": "Fassen Sie mehrere Blöcke in einem Block zusammen. Jeder wird zu einer Zeile mit seiner Anzahl und einem Link zur Liste."
+                      },
+                      {
+                        "title": "Anordnen.",
+                        "text": "Klicken Sie auf Anordnen, um Ihre eigenen Blöcke an eine andere Stelle zu ziehen. Ein Block kann jetzt auch drei Spalten breit sein."
+                      },
+                      {
+                        "title": "Blenden Sie aus, was Sie nicht nutzen.",
+                        "text": "Unter Bereiche kann ein Administrator feste Teile des Dashboards ausblenden, zum Beispiel die Produktdatenqualität, und wieder einblenden. Das gilt für alle in Ihrer Umgebung."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Produktprobleme",
+                    "items": [
+                      {
+                        "title": "Prüfen Sie nur die Produkte, auf die es ankommt.",
+                        "text": "Unter Einstellungen, Produktprobleme kann ein Administrator ein Problem auf Produktkategorien und Produktgruppen beschränken. Andere Produkte erhalten dieses Problem nicht mehr, auch nicht in den Prüfungen für 2BA. Wählen Sie nichts, werden wie bisher alle Produkte geprüft."
+                      },
+                      {
+                        "title": "Eine verwendete Kategorie oder Gruppe bleibt bestehen.",
+                        "text": "Sie können eine Kategorie oder Produktgruppe nicht löschen, solange ein Problem darauf beschränkt ist. Die Meldung nennt das Problem."
+                      }
+                    ]
                   }
                 ]
               },
@@ -229,8 +349,8 @@
             ]
           },
           "fr-FR": {
-            "title": "Des écrans plus clairs et des boutons Copier",
-            "intro": "Skwirrel 2.5.8 est une petite mise à jour qui rend plusieurs écrans plus clairs et plus homogènes. Rien ne change dans le fonctionnement de vos données. Les images des catégories s'ouvrent désormais aussi sans connexion.",
+            "title": "Votre propre Data Dashboard et des écrans plus clairs",
+            "intro": "Avec Skwirrel 2.5.8, vous décidez de ce que montre votre Data Dashboard et des produits qu'un problème contrôle. Plusieurs écrans sont plus clairs et plus homogènes. Les images des catégories s'ouvrent désormais aussi sans connexion.",
             "sections": [
               {
                 "kind": "action",
@@ -239,6 +359,46 @@
                   {
                     "title": "Avez-vous des images de catégorie que seule votre équipe doit voir ?",
                     "text": "Retirez ces images de la catégorie. Toute personne qui a l'adresse d'une image de catégorie peut l'ouvrir."
+                  }
+                ]
+              },
+              {
+                "kind": "new",
+                "heading": "Nouveau",
+                "groups": [
+                  {
+                    "title": "Data Dashboard",
+                    "items": [
+                      {
+                        "title": "Liste des problèmes.",
+                        "text": "Un nouveau type de bloc qui affiche les problèmes que vous choisissez, avec le nombre de produits concernés. Cliquez sur une ligne pour ouvrir ces produits."
+                      },
+                      {
+                        "title": "Raccourcis.",
+                        "text": "Regroupez plusieurs blocs en un seul. Chacun devient une ligne avec son nombre et un lien vers sa liste."
+                      },
+                      {
+                        "title": "Réorganiser.",
+                        "text": "Cliquez sur Réorganiser pour faire glisser vos propres blocs à un autre endroit. Un bloc peut désormais aussi occuper trois colonnes."
+                      },
+                      {
+                        "title": "Masquez ce que vous n'utilisez pas.",
+                        "text": "Sous Éléments, un administrateur peut masquer des parties fixes du tableau de bord, comme la qualité des données produit, et les réafficher. Cela s'applique à tous les utilisateurs de votre environnement."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Problèmes de produits",
+                    "items": [
+                      {
+                        "title": "Contrôlez uniquement les produits concernés.",
+                        "text": "Sous Paramètres, Problèmes de produits, un administrateur peut limiter un problème à des catégories et à des groupes de produits. Les autres produits ne reçoivent plus ce problème, y compris dans les contrôles pour 2BA. Si vous ne choisissez rien, tous les produits sont contrôlés, comme avant."
+                      },
+                      {
+                        "title": "Une catégorie ou un groupe utilisé est conservé.",
+                        "text": "Vous ne pouvez pas supprimer une catégorie ou un groupe de produits tant qu'un problème y est limité. Le message indique le problème concerné."
+                      }
+                    ]
                   }
                 ]
               },

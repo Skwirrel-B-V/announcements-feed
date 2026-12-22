@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T12:00:00Z",
+  "updatedAt": "2026-12-22T13:00:00Z",
   "announcements": [
     {
       "id": "release-2.5.8",
       "type": "upcoming",
       "publishedAt": "2026-12-22T00:00:00Z",
-      "revision": 1,
+      "revision": 2,
       "releaseNotes": {
         "version": "2.5.8",
         "status": "upcoming",
@@ -14,12 +14,26 @@
         "locales": {
           "en-GB": {
             "title": "Clearer screens and copy buttons",
-            "intro": "Skwirrel 2.5.8 is a small update that makes several screens clearer and more alike. Nothing changes in how your data works.",
+            "intro": "Skwirrel 2.5.8 is a small update that makes several screens clearer and more alike. Nothing changes in how your data works. Pictures of categories now also open without a login.",
             "sections": [
+              {
+                "kind": "action",
+                "heading": "Check after the update",
+                "items": [
+                  {
+                    "title": "Do you have category pictures that only your own team may see?",
+                    "text": "Remove those pictures from the category. Anyone who has the address of a category picture can open it."
+                  }
+                ]
+              },
               {
                 "kind": "changed",
                 "heading": "Changed",
                 "items": [
+                  {
+                    "title": "Category pictures open without a login.",
+                    "text": "The picture of a category now opens without a login at its address, so a webshop can show it, as it already could with the pictures of products. Another kind of file on a category, such as a PDF, still needs a login or an API token."
+                  },
                   {
                     "title": "Choices stand out more.",
                     "text": "When you pick an option shown as a card, the chosen card now gets a blue border, and the round button in it is dark. You see at a glance what is selected."
@@ -54,12 +68,26 @@
           },
           "nl-NL": {
             "title": "Duidelijkere schermen en kopieerknoppen",
-            "intro": "Skwirrel 2.5.8 is een kleine update die een aantal schermen duidelijker en meer gelijk maakt. Aan de werking van je data verandert niets.",
+            "intro": "Skwirrel 2.5.8 is een kleine update die een aantal schermen duidelijker en meer gelijk maakt. Aan de werking van je data verandert niets. Afbeeldingen van categorieën openen nu ook zonder inloggen.",
             "sections": [
+              {
+                "kind": "action",
+                "heading": "Controleren na de update",
+                "items": [
+                  {
+                    "title": "Heb je categorieafbeeldingen die alleen je eigen team mag zien?",
+                    "text": "Haal die afbeeldingen weg bij de categorie. Iedereen met het adres van een categorieafbeelding kan die openen."
+                  }
+                ]
+              },
               {
                 "kind": "changed",
                 "heading": "Gewijzigd",
                 "items": [
+                  {
+                    "title": "Categorieafbeeldingen openen zonder inloggen.",
+                    "text": "De afbeelding van een categorie opent nu zonder inloggen op zijn adres. Zo kan een webshop die tonen, zoals dat al kon met afbeeldingen van producten. Een ander soort bestand bij een categorie, zoals een pdf, heeft nog steeds een login of een API-token nodig."
+                  },
                   {
                     "title": "Keuzes vallen meer op.",
                     "text": "Kies je een optie die als kaart wordt getoond, dan krijgt de gekozen kaart nu een blauwe rand en is het rondje erin donker. Je ziet in één oogopslag wat er gekozen is."
@@ -94,12 +122,26 @@
           },
           "de-DE": {
             "title": "Klarere Ansichten und Kopierknöpfe",
-            "intro": "Skwirrel 2.5.8 ist ein kleines Update, das mehrere Ansichten klarer und einheitlicher macht. An der Funktionsweise Ihrer Daten ändert sich nichts.",
+            "intro": "Skwirrel 2.5.8 ist ein kleines Update, das mehrere Ansichten klarer und einheitlicher macht. An der Funktionsweise Ihrer Daten ändert sich nichts. Bilder von Kategorien öffnen sich jetzt auch ohne Anmeldung.",
             "sections": [
+              {
+                "kind": "action",
+                "heading": "Nach dem Update prüfen",
+                "items": [
+                  {
+                    "title": "Haben Sie Kategoriebilder, die nur Ihr eigenes Team sehen darf?",
+                    "text": "Entfernen Sie diese Bilder aus der Kategorie. Jeder, der die Adresse eines Kategoriebildes hat, kann es öffnen."
+                  }
+                ]
+              },
               {
                 "kind": "changed",
                 "heading": "Geändert",
                 "items": [
+                  {
+                    "title": "Kategoriebilder öffnen sich ohne Anmeldung.",
+                    "text": "Das Bild einer Kategorie öffnet sich jetzt ohne Anmeldung unter seiner Adresse. So kann ein Webshop es anzeigen, wie bisher schon die Bilder von Produkten. Eine andere Datei an einer Kategorie, zum Beispiel ein PDF, braucht weiterhin eine Anmeldung oder ein API-Token."
+                  },
                   {
                     "title": "Auswahlen fallen mehr auf.",
                     "text": "Wenn Sie eine Option wählen, die als Karte angezeigt wird, erhält die gewählte Karte jetzt einen blauen Rahmen, und der runde Knopf darin ist dunkel. So sehen Sie auf einen Blick, was ausgewählt ist."
@@ -134,12 +176,26 @@
           },
           "fr-FR": {
             "title": "Des écrans plus clairs et des boutons Copier",
-            "intro": "Skwirrel 2.5.8 est une petite mise à jour qui rend plusieurs écrans plus clairs et plus homogènes. Rien ne change dans le fonctionnement de vos données.",
+            "intro": "Skwirrel 2.5.8 est une petite mise à jour qui rend plusieurs écrans plus clairs et plus homogènes. Rien ne change dans le fonctionnement de vos données. Les images des catégories s'ouvrent désormais aussi sans connexion.",
             "sections": [
+              {
+                "kind": "action",
+                "heading": "À vérifier après la mise à jour",
+                "items": [
+                  {
+                    "title": "Avez-vous des images de catégorie que seule votre équipe doit voir ?",
+                    "text": "Retirez ces images de la catégorie. Toute personne qui a l'adresse d'une image de catégorie peut l'ouvrir."
+                  }
+                ]
+              },
               {
                 "kind": "changed",
                 "heading": "Modifié",
                 "items": [
+                  {
+                    "title": "Les images de catégorie s'ouvrent sans connexion.",
+                    "text": "L'image d'une catégorie s'ouvre désormais sans connexion à son adresse. Une boutique en ligne peut ainsi l'afficher, comme elle le pouvait déjà pour les images des produits. Un autre type de fichier sur une catégorie, comme un PDF, demande toujours une connexion ou un jeton d'API."
+                  },
                   {
                     "title": "Les choix se voient mieux.",
                     "text": "Lorsque vous choisissez une option présentée sous forme de carte, la carte choisie a désormais une bordure bleue et le bouton rond qu'elle contient est foncé. Vous voyez d'un coup d'œil ce qui est sélectionné."

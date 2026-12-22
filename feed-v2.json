@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T13:00:00Z",
+  "updatedAt": "2026-12-22T13:30:00Z",
   "announcements": [
     {
       "id": "release-2.5.8",
       "type": "upcoming",
       "publishedAt": "2026-12-22T00:00:00Z",
-      "revision": 2,
+      "revision": 3,
       "releaseNotes": {
         "version": "2.5.8",
         "status": "upcoming",
@@ -63,6 +63,24 @@
                     "text": "Column headings you can sort on now darken when you point at them, as in the product list."
                   }
                 ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Fixed",
+                "items": [
+                  {
+                    "title": "Right times for attachments.",
+                    "text": "On the Attachments tab of a product, Created on and Updated on now show the time in your own time zone, the same as in the attachment list. Before, they could be an hour or more off."
+                  },
+                  {
+                    "title": "Dates on categories and attachment groups.",
+                    "text": "Created on and Updated on are now filled in for the attachments of a category or an attachment group. They were always empty there."
+                  },
+                  {
+                    "title": "Internal attachments in an attachment group.",
+                    "text": "The column Internal now shows whether an attachment is for internal use. It always said No there."
+                  }
+                ]
               }
             ]
           },
@@ -115,6 +133,24 @@
                   {
                     "title": "Sorteren in de bijlagenlijst.",
                     "text": "Kolomkoppen waarop je kunt sorteren worden nu donkerder als je erop wijst, net als in de productlijst."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Opgelost",
+                "items": [
+                  {
+                    "title": "Juiste tijden bij bijlagen.",
+                    "text": "Op het tabblad Bijlagen van een product tonen Gemaakt op en Bijgewerkt op nu de tijd in je eigen tijdzone, net als in de bijlagenlijst. Eerder konden ze een uur of meer afwijken."
+                  },
+                  {
+                    "title": "Datums bij categorieën en bijlagegroepen.",
+                    "text": "Gemaakt op en Bijgewerkt op zijn nu ingevuld bij de bijlagen van een categorie of een bijlagegroep. Daar waren ze altijd leeg."
+                  },
+                  {
+                    "title": "Interne bijlagen in een bijlagegroep.",
+                    "text": "De kolom Intern laat nu zien of een bijlage voor intern gebruik is. Daar stond altijd Nee."
                   }
                 ]
               }
@@ -171,6 +207,24 @@
                     "text": "Sortierbare Spaltenüberschriften werden jetzt dunkler, wenn Sie darauf zeigen, wie in der Produktliste."
                   }
                 ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Behoben",
+                "items": [
+                  {
+                    "title": "Richtige Zeiten bei Anhängen.",
+                    "text": "Im Reiter Anhänge eines Produkts zeigen Erstellt am und Aktualisiert am jetzt die Zeit in Ihrer eigenen Zeitzone, wie in der Anhangsliste. Bisher konnten sie um eine Stunde oder mehr abweichen."
+                  },
+                  {
+                    "title": "Daten bei Kategorien und Anhangsgruppen.",
+                    "text": "Erstellt am und Aktualisiert am sind jetzt auch bei den Anhängen einer Kategorie oder einer Anhangsgruppe ausgefüllt. Dort waren sie immer leer."
+                  },
+                  {
+                    "title": "Interne Anhänge in einer Anhangsgruppe.",
+                    "text": "Die Spalte Intern zeigt jetzt, ob ein Anhang für den internen Gebrauch ist. Dort stand immer Nein."
+                  }
+                ]
               }
             ]
           },
@@ -223,6 +277,24 @@
                   {
                     "title": "Tri de la liste des pièces jointes.",
                     "text": "Les en-têtes de colonne triables s'assombrissent désormais au survol, comme dans la liste des produits."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Corrigé",
+                "items": [
+                  {
+                    "title": "Des heures correctes pour les pièces jointes.",
+                    "text": "Dans l'onglet Pièces jointes d'un produit, Créé le et Mise à jour le affichent désormais l'heure de votre propre fuseau horaire, comme dans la liste des pièces jointes. Auparavant, elles pouvaient avoir une heure de décalage ou plus."
+                  },
+                  {
+                    "title": "Les dates sur les catégories et les groupes de pièces jointes.",
+                    "text": "Créé le et Mise à jour le sont désormais remplis pour les pièces jointes d'une catégorie ou d'un groupe de pièces jointes. Ils y étaient toujours vides."
+                  },
+                  {
+                    "title": "Les pièces jointes internes dans un groupe de pièces jointes.",
+                    "text": "La colonne Interne indique désormais si une pièce jointe est réservée à un usage interne. Elle y affichait toujours Non."
                   }
                 ]
               }

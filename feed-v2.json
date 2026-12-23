@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T16:43:00Z",
+  "updatedAt": "2026-12-23T07:14:00Z",
   "announcements": [
     {
       "id": "release-2.5.8",
@@ -62,6 +62,15 @@
                       {
                         "title": "A category or group in use stays.",
                         "text": "You cannot delete a category or product group while an issue is limited to it. The message names the issue."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Product list",
+                    "items": [
+                      {
+                        "title": "Select all results.",
+                        "text": "Select every product on the page and, when there are more results, click Select all products above the table. Bulk edit, Move to trash, Add to shortlist and Download then work on every product your filter finds. Actions that cannot handle that many products are switched off or tell you so."
                       }
                     ]
                   }
@@ -176,6 +185,15 @@
                         "text": "Je kunt een categorie of productgroep niet verwijderen zolang een issue daartoe beperkt is. De melding noemt het issue."
                       }
                     ]
+                  },
+                  {
+                    "title": "Productlijst",
+                    "items": [
+                      {
+                        "title": "Selecteer alle resultaten.",
+                        "text": "Selecteer alle producten op de pagina en klik, als er meer resultaten zijn, boven de tabel op Alle producten selecteren. Bulk bewerken, Naar prullenbak, Naar shortlist en Download werken dan op alle producten die je filter vindt. Acties die niet zoveel producten aankunnen, staan uit of melden dat."
+                      }
+                    ]
                   }
                 ]
               },
@@ -288,6 +306,15 @@
                         "text": "Sie können eine Kategorie oder Produktgruppe nicht löschen, solange ein Problem darauf beschränkt ist. Die Meldung nennt das Problem."
                       }
                     ]
+                  },
+                  {
+                    "title": "Produktliste",
+                    "items": [
+                      {
+                        "title": "Alle Ergebnisse auswählen.",
+                        "text": "Wählen Sie alle Produkte auf der Seite aus und klicken Sie, wenn es weitere Ergebnisse gibt, über der Tabelle auf Alle Produkte auswählen. Massenbearbeitung, In den Papierkorb, Zur Merkliste und Download gelten dann für alle Produkte, die Ihr Filter findet. Aktionen, die nicht so viele Produkte verarbeiten können, sind ausgeschaltet oder weisen darauf hin."
+                      }
+                    ]
                   }
                 ]
               },
@@ -398,6 +425,15 @@
                       {
                         "title": "Une catégorie ou un groupe utilisé est conservé.",
                         "text": "Vous ne pouvez pas supprimer une catégorie ou un groupe de produits tant qu'un problème y est limité. Le message indique le problème concerné."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Liste des produits",
+                    "items": [
+                      {
+                        "title": "Sélectionner tous les résultats.",
+                        "text": "Sélectionnez tous les produits de la page puis, s'il y a d'autres résultats, cliquez sur Sélectionner les produits au-dessus du tableau. Modification groupée, Mettre à la corbeille, Ajouter à la sélection et Télécharger s'appliquent alors à tous les produits trouvés par votre filtre. Les actions qui ne peuvent pas traiter autant de produits sont désactivées ou vous le signalent."
                       }
                     ]
                   }

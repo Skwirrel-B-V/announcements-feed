@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T09:12:52Z",
+  "updatedAt": "2026-12-28T12:45:14Z",
   "announcements": [
     {
       "id": "release-2.6.0",
@@ -500,6 +500,366 @@
                   "Les pièces jointes gardent leurs informations quand un enregistrement est refusé.",
                   "Législation : les modifications proposées ne se mélangent plus quand quelqu'un d'autre modifie les lignes entre-temps.",
                   "Feuilles de calcul : une cellule ODS avec FAUX est lue comme non, et une formule sans résultat enregistré comme vide."
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "release-2.5.10",
+      "type": "release",
+      "publishedAt": "2026-12-23T12:32:08Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.5.10",
+        "status": "released",
+        "released_on": "2026-12-23",
+        "icon": "ph-wrench",
+        "locales": {
+          "en-GB": {
+            "title": "A complete list export and fewer interruptions",
+            "intro": "Skwirrel 2.5.10 puts every column you see into \"Excel (this view)\", and you can keep saving products while the quality statistics are recounted.",
+            "sections": [
+              {
+                "kind": "action",
+                "heading": "Check after the update",
+                "items": [
+                  {
+                    "title": "Do you upload the file of \"Excel (this view)\" again?",
+                    "text": "That file is now for reading only. To get a file that you can upload, use **Download**."
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Changed",
+                "items": [
+                  {
+                    "title": "\"Excel (this view)\" follows your list.",
+                    "text": "The file has the columns and rows in the same order as the list, with names and texts in your language. Manufacturer, brand and groups show their names."
+                  },
+                  {
+                    "title": "Download tells you what is missing.",
+                    "text": "If you download the visible columns, you now see which of them are not in the file."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Fixed",
+                "items": [
+                  {
+                    "title": "All columns in \"Excel (this view)\".",
+                    "text": "Columns such as short description, model, ETIM class, quality and trade items were left out without a message."
+                  },
+                  {
+                    "title": "Saving during a recount.",
+                    "text": "Saving products, bulk edits and background jobs could fail while the quality statistics were recounted."
+                  },
+                  {
+                    "title": "Filtered Data Dashboard.",
+                    "text": "With a filter on a large catalogue, the issue counts could take too long to load."
+                  }
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Een volledige export van de lijst en minder onderbrekingen",
+            "intro": "Skwirrel 2.5.10 zet elke kolom die je ziet in \"Excel (deze weergave)\", en je kunt producten blijven opslaan terwijl de kwaliteitsstatistieken opnieuw worden geteld.",
+            "sections": [
+              {
+                "kind": "action",
+                "heading": "Controleer na de update",
+                "items": [
+                  {
+                    "title": "Upload je het bestand van \"Excel (deze weergave)\" weer terug?",
+                    "text": "Dat bestand is nu alleen om te lezen. Gebruik **Download** voor een bestand dat je kunt uploaden."
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Gewijzigd",
+                "items": [
+                  {
+                    "title": "\"Excel (deze weergave)\" volgt je lijst.",
+                    "text": "Het bestand heeft de kolommen en regels in dezelfde volgorde als de lijst, met namen en teksten in jouw taal. Fabrikant, merk en groepen staan er met hun naam in."
+                  },
+                  {
+                    "title": "Download meldt wat ontbreekt.",
+                    "text": "Download je de zichtbare kolommen, dan zie je nu welke daarvan niet in het bestand staan."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Opgelost",
+                "items": [
+                  {
+                    "title": "Alle kolommen in \"Excel (deze weergave)\".",
+                    "text": "Kolommen zoals korte omschrijving, model, ETIM-klasse, kwaliteit en handelsartikelen vielen zonder melding weg."
+                  },
+                  {
+                    "title": "Opslaan tijdens een hertelling.",
+                    "text": "Producten opslaan, bulkbewerkingen en achtergrondtaken konden mislukken terwijl de kwaliteitsstatistieken opnieuw werden geteld."
+                  },
+                  {
+                    "title": "Gefilterd Data Dashboard.",
+                    "text": "Met een filter op een grote catalogus kon het te lang duren om de aantallen issues te laden."
+                  }
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Vollständiger Listenexport und weniger Unterbrechungen",
+            "intro": "Skwirrel 2.5.10 schreibt jede sichtbare Spalte in \"Excel (diese Ansicht)\", und Sie können Produkte weiter speichern, während die Qualitätsstatistiken neu berechnet werden.",
+            "sections": [
+              {
+                "kind": "action",
+                "heading": "Nach dem Update prüfen",
+                "items": [
+                  {
+                    "title": "Laden Sie die Datei aus \"Excel (diese Ansicht)\" wieder hoch?",
+                    "text": "Diese Datei ist jetzt nur zum Lesen. Für eine Datei, die Sie hochladen können, nutzen Sie **Download**."
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Geändert",
+                "items": [
+                  {
+                    "title": "\"Excel (diese Ansicht)\" folgt Ihrer Liste.",
+                    "text": "Die Datei hat Spalten und Zeilen in derselben Reihenfolge wie die Liste, mit Namen und Texten in Ihrer Sprache. Hersteller, Marke und Gruppen stehen mit ihrem Namen darin."
+                  },
+                  {
+                    "title": "Download nennt, was fehlt.",
+                    "text": "Wenn Sie die sichtbaren Spalten herunterladen, sehen Sie jetzt, welche davon nicht in der Datei sind."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Behoben",
+                "items": [
+                  {
+                    "title": "Alle Spalten in \"Excel (diese Ansicht)\".",
+                    "text": "Spalten wie Kurzbeschreibung, Modell, ETIM-Klasse, Qualität und Handelsartikel fehlten ohne Meldung."
+                  },
+                  {
+                    "title": "Speichern während der Neuberechnung.",
+                    "text": "Das Speichern von Produkten, Massenbearbeitungen und Hintergrundaufgaben konnten fehlschlagen, während die Qualitätsstatistiken neu berechnet wurden."
+                  },
+                  {
+                    "title": "Gefiltertes Data Dashboard.",
+                    "text": "Mit einem Filter auf einem großen Katalog konnte das Laden der Anzahl der Probleme zu lange dauern."
+                  }
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Un export complet de la liste et moins d'interruptions",
+            "intro": "Skwirrel 2.5.10 place chaque colonne visible dans \"Excel (cette vue)\", et vous pouvez continuer à enregistrer des produits pendant le recalcul des statistiques de qualité.",
+            "sections": [
+              {
+                "kind": "action",
+                "heading": "À vérifier après la mise à jour",
+                "items": [
+                  {
+                    "title": "Retéléversez-vous le fichier de \"Excel (cette vue)\" ?",
+                    "text": "Ce fichier sert désormais uniquement à la lecture. Pour obtenir un fichier à téléverser, utilisez **Télécharger**."
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Modifié",
+                "items": [
+                  {
+                    "title": "\"Excel (cette vue)\" suit votre liste.",
+                    "text": "Le fichier présente les colonnes et les lignes dans le même ordre que la liste, avec les noms et les textes dans votre langue. Le fabricant, la marque et les groupes y figurent avec leur nom."
+                  },
+                  {
+                    "title": "Le téléchargement signale ce qui manque.",
+                    "text": "Si vous téléchargez les colonnes visibles, vous voyez maintenant lesquelles ne sont pas dans le fichier."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Corrigé",
+                "items": [
+                  {
+                    "title": "Toutes les colonnes dans \"Excel (cette vue)\".",
+                    "text": "Des colonnes comme la description courte, le modèle, la classe ETIM, la qualité et les articles commerciaux étaient omises sans message."
+                  },
+                  {
+                    "title": "Enregistrement pendant le recalcul.",
+                    "text": "L'enregistrement de produits, les modifications en masse et les tâches en arrière-plan pouvaient échouer pendant le recalcul des statistiques de qualité."
+                  },
+                  {
+                    "title": "Data Dashboard filtré.",
+                    "text": "Avec un filtre sur un grand catalogue, le chargement du nombre de problèmes pouvait prendre trop de temps."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "release-2.5.9",
+      "type": "release",
+      "publishedAt": "2026-12-22T22:46:32Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.5.9",
+        "status": "released",
+        "released_on": "2026-12-22",
+        "icon": "ph-upload-simple",
+        "locales": {
+          "en-GB": {
+            "title": "Upload large Excel and CSV files",
+            "intro": "Skwirrel 2.5.9 processes a large Excel or CSV upload in the background, so it no longer stops halfway.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "New",
+                "groups": [
+                  {
+                    "title": "Upload from Excel or CSV",
+                    "items": [
+                      {
+                        "title": "In the background.",
+                        "text": "A large file, from about 10 MB unpacked or 2,000 rows, is read, checked and imported in the background. The page shows the progress. You may leave the page and come back while you are signed in."
+                      },
+                      {
+                        "title": "Faster check.",
+                        "text": "Checking a large file with custom features of products takes much less time, and uploads need less memory."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Fixed",
+                "items": [
+                  {
+                    "title": "Large uploads.",
+                    "text": "A large file could fail because processing it took too long."
+                  }
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Grote Excel- en CSV-bestanden uploaden",
+            "intro": "Skwirrel 2.5.9 verwerkt een grote Excel- of CSV-upload op de achtergrond, zodat die niet meer halverwege stopt.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Nieuw",
+                "groups": [
+                  {
+                    "title": "Upload uit Excel of CSV",
+                    "items": [
+                      {
+                        "title": "Op de achtergrond.",
+                        "text": "Een groot bestand, vanaf ongeveer 10 MB uitgepakt of 2.000 regels, wordt op de achtergrond gelezen, gecontroleerd en geïmporteerd. De pagina toont de voortgang. Je mag de pagina verlaten en later terugkomen zolang je ingelogd bent."
+                      },
+                      {
+                        "title": "Sneller controleren.",
+                        "text": "Een groot bestand met eigen kenmerken van producten controleren duurt veel korter, en uploads gebruiken minder geheugen."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Opgelost",
+                "items": [
+                  {
+                    "title": "Grote uploads.",
+                    "text": "Een groot bestand kon mislukken omdat de verwerking te lang duurde."
+                  }
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Große Excel- und CSV-Dateien hochladen",
+            "intro": "Skwirrel 2.5.9 verarbeitet einen großen Excel- oder CSV-Upload im Hintergrund, damit er nicht mehr mittendrin abbricht.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Neu",
+                "groups": [
+                  {
+                    "title": "Upload aus Excel oder CSV",
+                    "items": [
+                      {
+                        "title": "Im Hintergrund.",
+                        "text": "Eine große Datei, ab etwa 10 MB entpackt oder 2.000 Zeilen, wird im Hintergrund gelesen, geprüft und importiert. Die Seite zeigt den Fortschritt. Sie können die Seite verlassen und zurückkehren, solange Sie angemeldet sind."
+                      },
+                      {
+                        "title": "Schnellere Prüfung.",
+                        "text": "Die Prüfung einer großen Datei mit eigenen Merkmalen von Produkten dauert deutlich kürzer, und Uploads brauchen weniger Speicher."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Behoben",
+                "items": [
+                  {
+                    "title": "Große Uploads.",
+                    "text": "Eine große Datei konnte fehlschlagen, weil die Verarbeitung zu lange dauerte."
+                  }
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Téléverser de grands fichiers Excel et CSV",
+            "intro": "Skwirrel 2.5.9 traite un grand fichier Excel ou CSV en arrière-plan, pour que le téléversement ne s'arrête plus en cours de route.",
+            "sections": [
+              {
+                "kind": "new",
+                "heading": "Nouveau",
+                "groups": [
+                  {
+                    "title": "Téléversement Excel ou CSV",
+                    "items": [
+                      {
+                        "title": "En arrière-plan.",
+                        "text": "Un grand fichier, à partir d'environ 10 Mo décompressés ou de 2 000 lignes, est lu, contrôlé et importé en arrière-plan. La page affiche la progression. Vous pouvez quitter la page et y revenir tant que vous êtes connecté."
+                      },
+                      {
+                        "title": "Contrôle plus rapide.",
+                        "text": "Le contrôle d'un grand fichier avec des caractéristiques personnalisées de produits prend beaucoup moins de temps, et les téléversements utilisent moins de mémoire."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Corrigé",
+                "items": [
+                  {
+                    "title": "Grands téléversements.",
+                    "text": "Un grand fichier pouvait échouer parce que son traitement prenait trop de temps."
+                  }
                 ]
               }
             ]

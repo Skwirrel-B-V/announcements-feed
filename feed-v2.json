@@ -1,7 +1,512 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T07:14:00Z",
+  "updatedAt": "2026-12-28T09:12:52Z",
   "announcements": [
+    {
+      "id": "release-2.6.0",
+      "type": "upcoming",
+      "publishedAt": "2026-12-28T09:12:52Z",
+      "revision": 1,
+      "releaseNotes": {
+        "version": "2.6.0",
+        "status": "upcoming",
+        "icon": "ph-layout",
+        "locales": {
+          "en-GB": {
+            "title": "A new product page",
+            "intro": "Skwirrel 2.6.0 gives the product page a menu, an overview of what is still missing and a search for fields. You can save several parts at once, and your unsaved changes are kept. Check the points below if they apply to you.",
+            "sections": [
+              {
+                "kind": "action",
+                "heading": "Check after the update",
+                "items": [
+                  {
+                    "title": "Did you hide or sort the tabs of the product page?",
+                    "text": "Your own tab settings for products are gone: everyone now sees the same layout. An admin sets it under Settings, Product page layout."
+                  },
+                  {
+                    "title": "Do you use an AI app that is connected to Skwirrel?",
+                    "text": "An app that was not used for 30 days has to sign in again."
+                  }
+                ]
+              },
+              {
+                "kind": "new",
+                "heading": "New",
+                "groups": [
+                  {
+                    "title": "Product page",
+                    "items": [
+                      {
+                        "title": "A menu instead of tabs.",
+                        "text": "The parts of a product are in a menu on the left, grouped by subject. Every part has its own address, so you can share a link to it. Your old links keep working."
+                      },
+                      {
+                        "title": "See how complete a product is.",
+                        "text": "The Product overview shows how many required fields are filled in, which required ETIM features have no value, and the open change requests and issues. Click a number to go there."
+                      },
+                      {
+                        "title": "Find a field by its name.",
+                        "text": "Or show only the fields that are empty, required or have a change request."
+                      },
+                      {
+                        "title": "Save several parts at once.",
+                        "text": "A dot in the menu shows where you have unsaved changes. They stay in your browser for 14 days, so you can go on later."
+                      },
+                      {
+                        "title": "Change requests next to the field.",
+                        "text": "You see the proposed value where it belongs, and accept or reject it there."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Set up the product page for everyone",
+                    "items": [
+                      {
+                        "title": "Choose what everyone sees.",
+                        "text": "Under Settings, Product page layout, an admin chooses the parts of the product page and their order."
+                      },
+                      "Sort the fields of a part, and the features per ETIM class.",
+                      "Give a field your own name, per language. Exports and the API keep the standard names."
+                    ]
+                  },
+                  {
+                    "title": "Create a product",
+                    "items": [
+                      {
+                        "title": "New product opens on the product list.",
+                        "text": "Start from a template, a copy of another product, an empty product or a new template."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Search",
+                    "items": [
+                      {
+                        "title": "Search in your own language.",
+                        "text": "With universal search, results in your language come first, and other forms of a word are found too: \"brackets\" also finds \"bracket\". This works for Dutch, English, German and French."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Seymour",
+                    "items": [
+                      {
+                        "title": "Ask Seymour how something works.",
+                        "text": "Seymour looks it up in the help center, gives you the steps and links to the article."
+                      },
+                      "Google Gemini is a new AI provider you can choose, next to Anthropic, OpenAI and DeepSeek."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Changed",
+                "items": [
+                  {
+                    "title": "The attachment overview hides empty columns.",
+                    "text": "A column without any value on the page is hidden. Show empty columns brings it back."
+                  },
+                  {
+                    "title": "Needs attention counts what needs work.",
+                    "text": "Attachments without a title no longer count. Files that are missing do. The status filter shows how many attachments have each status."
+                  },
+                  {
+                    "title": "Two people in the same product.",
+                    "text": "If someone else changed the same part after you opened it, you choose which value to keep, instead of overwriting it without knowing."
+                  },
+                  {
+                    "title": "The export preview takes you to the right place.",
+                    "text": "A point of attention has a button to the part of the product where you fix it."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Fixed",
+                "items": [
+                  "Custom classes: a stored value that the class no longer offers stays when you save. It was cleared.",
+                  "Something you remove from a list on the product page and add again stays, also when you change the order.",
+                  "Attachments keep their details when a save is refused.",
+                  "Legislation: proposed changes are no longer mixed up when someone else changes the rows in the meantime.",
+                  "Spreadsheets: an ODS cell with FALSE is read as no, and a formula without a saved result as empty."
+                ]
+              }
+            ]
+          },
+          "nl-NL": {
+            "title": "Een nieuwe productpagina",
+            "intro": "Skwirrel 2.6.0 geeft de productpagina een menu, een overzicht van wat er nog ontbreekt en een zoekveld voor velden. Je slaat meerdere onderdelen in één keer op en je niet-opgeslagen wijzigingen blijven bewaard. Bekijk de punten hieronder als ze voor jou gelden.",
+            "sections": [
+              {
+                "kind": "action",
+                "heading": "Controleren na de update",
+                "items": [
+                  {
+                    "title": "Had je tabbladen van de productpagina verborgen of gesorteerd?",
+                    "text": "Je eigen instellingen voor de tabbladen van producten vervallen: iedereen ziet nu dezelfde indeling. Een beheerder stelt die in onder Instellingen, Indeling productpagina."
+                  },
+                  {
+                    "title": "Gebruik je een AI-app die met Skwirrel is verbonden?",
+                    "text": "Een app die 30 dagen niet is gebruikt, moet opnieuw inloggen."
+                  }
+                ]
+              },
+              {
+                "kind": "new",
+                "heading": "Nieuw",
+                "groups": [
+                  {
+                    "title": "Productpagina",
+                    "items": [
+                      {
+                        "title": "Een menu in plaats van tabbladen.",
+                        "text": "De onderdelen van een product staan links in een menu, per onderwerp. Elk onderdeel heeft een eigen adres, dus je kunt er een link naar delen. Je oude links blijven werken."
+                      },
+                      {
+                        "title": "Zie hoe compleet een product is.",
+                        "text": "Het Productoverzicht toont hoeveel verplichte velden zijn ingevuld, welke verplichte ETIM-kenmerken geen waarde hebben en welke wijzigingsverzoeken en issues openstaan. Klik op een getal om erheen te gaan."
+                      },
+                      {
+                        "title": "Vind een veld op naam.",
+                        "text": "Of toon alleen de velden die leeg of verplicht zijn of een wijzigingsverzoek hebben."
+                      },
+                      {
+                        "title": "Sla meerdere onderdelen in één keer op.",
+                        "text": "Een stip in het menu laat zien waar je niet-opgeslagen wijzigingen hebt. Ze blijven 14 dagen in je browser staan, zodat je later verder kunt."
+                      },
+                      {
+                        "title": "Wijzigingsverzoeken naast het veld.",
+                        "text": "Je ziet de voorgestelde waarde op de plek waar die hoort en accepteert of wijst die daar af."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "De productpagina instellen voor iedereen",
+                    "items": [
+                      {
+                        "title": "Kies wat iedereen ziet.",
+                        "text": "Onder Instellingen, Indeling productpagina kiest een beheerder de onderdelen van de productpagina en hun volgorde."
+                      },
+                      "Sorteer de velden van een onderdeel en de kenmerken per ETIM-klasse.",
+                      "Geef een veld een eigen naam, per taal. Exports en de API houden de standaardnamen."
+                    ]
+                  },
+                  {
+                    "title": "Een product aanmaken",
+                    "items": [
+                      {
+                        "title": "Nieuw product opent op de productlijst.",
+                        "text": "Begin met een sjabloon, een kopie van een ander product, een leeg product of een nieuw sjabloon."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Zoeken",
+                    "items": [
+                      {
+                        "title": "Zoek in je eigen taal.",
+                        "text": "Met universeel zoeken staan resultaten in jouw taal bovenaan en worden ook andere vormen van een woord gevonden: \"lampen\" vindt ook \"lamp\". Dit werkt voor Nederlands, Engels, Duits en Frans."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Seymour",
+                    "items": [
+                      {
+                        "title": "Vraag Seymour hoe iets werkt.",
+                        "text": "Seymour zoekt het op in het helpcentrum, geeft je de stappen en een link naar het artikel."
+                      },
+                      "Google Gemini is een nieuwe AI-aanbieder die je kunt kiezen, naast Anthropic, OpenAI en DeepSeek."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Gewijzigd",
+                "items": [
+                  {
+                    "title": "Het bijlageoverzicht verbergt lege kolommen.",
+                    "text": "Een kolom zonder waarde op de pagina is verborgen. Met Lege kolommen tonen komt die terug."
+                  },
+                  {
+                    "title": "Aandacht nodig telt wat werk vraagt.",
+                    "text": "Bijlagen zonder titel tellen niet meer mee, ontbrekende bestanden wel. Het statusfilter toont hoeveel bijlagen elke status hebben."
+                  },
+                  {
+                    "title": "Met zijn tweeën in hetzelfde product.",
+                    "text": "Heeft iemand anders hetzelfde onderdeel gewijzigd nadat jij het opende, dan kies je welke waarde blijft, in plaats van die ongemerkt te overschrijven."
+                  },
+                  {
+                    "title": "Het exportvoorbeeld brengt je naar de juiste plek.",
+                    "text": "Een aandachtspunt heeft een knop naar het onderdeel van het product waar je het oplost."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Opgelost",
+                "items": [
+                  "Custom klassen: een opgeslagen waarde die de klasse niet meer aanbiedt, blijft staan als je opslaat. Die werd gewist.",
+                  "Iets wat je op de productpagina uit een lijst haalt en weer toevoegt, blijft staan, ook als je de volgorde wijzigt.",
+                  "Bijlagen houden hun gegevens als opslaan wordt geweigerd.",
+                  "Wetgeving: voorgestelde wijzigingen raken niet meer door elkaar als iemand anders ondertussen de rijen wijzigt.",
+                  "Spreadsheets: een ODS-cel met ONWAAR wordt gelezen als nee, en een formule zonder opgeslagen resultaat als leeg."
+                ]
+              }
+            ]
+          },
+          "de-DE": {
+            "title": "Eine neue Produktseite",
+            "intro": "Skwirrel 2.6.0 gibt der Produktseite ein Menü, eine Übersicht über das, was noch fehlt, und eine Suche nach Feldern. Sie speichern mehrere Teile auf einmal, und Ihre nicht gespeicherten Änderungen bleiben erhalten. Prüfen Sie die folgenden Punkte, wenn sie Sie betreffen.",
+            "sections": [
+              {
+                "kind": "action",
+                "heading": "Nach dem Update prüfen",
+                "items": [
+                  {
+                    "title": "Haben Sie Registerkarten der Produktseite ausgeblendet oder sortiert?",
+                    "text": "Ihre eigenen Einstellungen für die Registerkarten von Produkten entfallen: Alle sehen jetzt dasselbe Layout. Ein Administrator legt es unter Einstellungen, Layout der Produktseite fest."
+                  },
+                  {
+                    "title": "Nutzen Sie eine KI-App, die mit Skwirrel verbunden ist?",
+                    "text": "Eine App, die 30 Tage nicht genutzt wurde, muss sich neu anmelden."
+                  }
+                ]
+              },
+              {
+                "kind": "new",
+                "heading": "Neu",
+                "groups": [
+                  {
+                    "title": "Produktseite",
+                    "items": [
+                      {
+                        "title": "Ein Menü statt Registerkarten.",
+                        "text": "Die Teile eines Produkts stehen links in einem Menü, nach Thema geordnet. Jeder Teil hat eine eigene Adresse, sodass Sie einen Link darauf teilen können. Ihre alten Links funktionieren weiterhin."
+                      },
+                      {
+                        "title": "Sehen Sie, wie vollständig ein Produkt ist.",
+                        "text": "Die Produktübersicht zeigt, wie viele Pflichtfelder ausgefüllt sind, welche erforderlichen ETIM-Merkmale keinen Wert haben und welche Änderungswünsche und Probleme offen sind. Klicken Sie auf eine Zahl, um dorthin zu gelangen."
+                      },
+                      {
+                        "title": "Finden Sie ein Feld über seinen Namen.",
+                        "text": "Oder zeigen Sie nur die Felder, die leer oder erforderlich sind oder einen Änderungswunsch haben."
+                      },
+                      {
+                        "title": "Speichern Sie mehrere Teile auf einmal.",
+                        "text": "Ein Punkt im Menü zeigt, wo Sie nicht gespeicherte Änderungen haben. Sie bleiben 14 Tage in Ihrem Browser, sodass Sie später weitermachen können."
+                      },
+                      {
+                        "title": "Änderungswünsche neben dem Feld.",
+                        "text": "Sie sehen den vorgeschlagenen Wert an der richtigen Stelle und akzeptieren ihn dort oder lehnen ihn ab."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Die Produktseite für alle einrichten",
+                    "items": [
+                      {
+                        "title": "Wählen Sie, was alle sehen.",
+                        "text": "Unter Einstellungen, Layout der Produktseite wählt ein Administrator die Teile der Produktseite und ihre Reihenfolge."
+                      },
+                      "Sortieren Sie die Felder eines Teils und die Merkmale pro ETIM-Klasse.",
+                      "Geben Sie einem Feld einen eigenen Namen, pro Sprache. Exporte und die API behalten die Standardnamen."
+                    ]
+                  },
+                  {
+                    "title": "Ein Produkt anlegen",
+                    "items": [
+                      {
+                        "title": "Neues Produkt öffnet sich in der Produktliste.",
+                        "text": "Beginnen Sie mit einer Vorlage, der Kopie eines anderen Produkts, einem leeren Produkt oder einer neuen Vorlage."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Suche",
+                    "items": [
+                      {
+                        "title": "Suchen Sie in Ihrer Sprache.",
+                        "text": "Mit der universellen Suche stehen Ergebnisse in Ihrer Sprache oben, und auch andere Formen eines Wortes werden gefunden: \"Lampen\" findet auch \"Lampe\". Das gilt für Niederländisch, Englisch, Deutsch und Französisch."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Seymour",
+                    "items": [
+                      {
+                        "title": "Fragen Sie Seymour, wie etwas funktioniert.",
+                        "text": "Seymour schlägt im Hilfe-Center nach, nennt Ihnen die Schritte und verlinkt den Artikel."
+                      },
+                      "Google Gemini ist ein neuer KI-Anbieter, den Sie neben Anthropic, OpenAI und DeepSeek wählen können."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Geändert",
+                "items": [
+                  {
+                    "title": "Die Anhangsübersicht blendet leere Spalten aus.",
+                    "text": "Eine Spalte ohne Wert auf der Seite ist ausgeblendet. Mit Leere Spalten anzeigen kommt sie zurück."
+                  },
+                  {
+                    "title": "Erfordert Aufmerksamkeit zählt, was Arbeit braucht.",
+                    "text": "Anhänge ohne Titel zählen nicht mehr mit, fehlende Dateien schon. Der Statusfilter zeigt, wie viele Anhänge jeden Status haben."
+                  },
+                  {
+                    "title": "Zu zweit im selben Produkt.",
+                    "text": "Hat jemand anderes denselben Teil geändert, nachdem Sie ihn geöffnet haben, wählen Sie, welcher Wert bleibt, statt ihn unbemerkt zu überschreiben."
+                  },
+                  {
+                    "title": "Die Exportvorschau führt Sie an die richtige Stelle.",
+                    "text": "Ein Hinweis hat eine Schaltfläche zu dem Teil des Produkts, in dem Sie ihn beheben."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Behoben",
+                "items": [
+                  "Benutzerdefinierte Klassen: Ein gespeicherter Wert, den die Klasse nicht mehr anbietet, bleibt beim Speichern erhalten. Er wurde gelöscht.",
+                  "Was Sie auf der Produktseite aus einer Liste entfernen und wieder hinzufügen, bleibt erhalten, auch wenn Sie die Reihenfolge ändern.",
+                  "Anhänge behalten ihre Angaben, wenn das Speichern abgelehnt wird.",
+                  "Gesetzgebung: Vorgeschlagene Änderungen geraten nicht mehr durcheinander, wenn jemand anderes in der Zwischenzeit die Zeilen ändert.",
+                  "Tabellen: Eine ODS-Zelle mit FALSCH wird als Nein gelesen und eine Formel ohne gespeichertes Ergebnis als leer."
+                ]
+              }
+            ]
+          },
+          "fr-FR": {
+            "title": "Une nouvelle page produit",
+            "intro": "Skwirrel 2.6.0 donne à la page produit un menu, une vue d'ensemble de ce qui manque encore et une recherche de champs. Vous enregistrez plusieurs parties en une fois, et vos modifications non enregistrées sont conservées. Vérifiez les points ci-dessous s'ils vous concernent.",
+            "sections": [
+              {
+                "kind": "action",
+                "heading": "À vérifier après la mise à jour",
+                "items": [
+                  {
+                    "title": "Aviez-vous masqué ou trié les onglets de la page produit ?",
+                    "text": "Vos propres réglages d'onglets pour les produits disparaissent : tout le monde voit désormais la même mise en page. Un administrateur la définit sous Paramètres, Mise en page de la page produit."
+                  },
+                  {
+                    "title": "Utilisez-vous une application d'IA connectée à Skwirrel ?",
+                    "text": "Une application qui n'a pas été utilisée pendant 30 jours doit se reconnecter."
+                  }
+                ]
+              },
+              {
+                "kind": "new",
+                "heading": "Nouveau",
+                "groups": [
+                  {
+                    "title": "Page produit",
+                    "items": [
+                      {
+                        "title": "Un menu à la place des onglets.",
+                        "text": "Les parties d'un produit se trouvent dans un menu à gauche, par sujet. Chaque partie a sa propre adresse, vous pouvez donc en partager le lien. Vos anciens liens continuent de fonctionner."
+                      },
+                      {
+                        "title": "Voyez si un produit est complet.",
+                        "text": "La Vue d'ensemble du produit montre combien de champs obligatoires sont remplis, quelles caractéristiques ETIM obligatoires n'ont pas de valeur, ainsi que les demandes de modification et les problèmes ouverts. Cliquez sur un nombre pour y aller."
+                      },
+                      {
+                        "title": "Trouvez un champ par son nom.",
+                        "text": "Ou affichez seulement les champs vides, obligatoires ou avec une demande de modification."
+                      },
+                      {
+                        "title": "Enregistrez plusieurs parties en une fois.",
+                        "text": "Un point dans le menu indique où vous avez des modifications non enregistrées. Elles restent 14 jours dans votre navigateur, pour que vous puissiez continuer plus tard."
+                      },
+                      {
+                        "title": "Les demandes de modification à côté du champ.",
+                        "text": "Vous voyez la valeur proposée à sa place, et vous l'acceptez ou la rejetez à cet endroit."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Configurer la page produit pour tous",
+                    "items": [
+                      {
+                        "title": "Choisissez ce que tout le monde voit.",
+                        "text": "Sous Paramètres, Mise en page de la page produit, un administrateur choisit les parties de la page produit et leur ordre."
+                      },
+                      "Triez les champs d'une partie et les caractéristiques par classe ETIM.",
+                      "Donnez à un champ votre propre nom, par langue. Les exports et l'API gardent les noms standard."
+                    ]
+                  },
+                  {
+                    "title": "Créer un produit",
+                    "items": [
+                      {
+                        "title": "Nouveau produit s'ouvre dans la liste de produits.",
+                        "text": "Partez d'un modèle, d'une copie d'un autre produit, d'un produit vide ou d'un nouveau modèle."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Recherche",
+                    "items": [
+                      {
+                        "title": "Cherchez dans votre langue.",
+                        "text": "Avec la recherche universelle, les résultats dans votre langue viennent en premier et les autres formes d'un mot sont aussi trouvées : \"lampes\" trouve aussi \"lampe\". Cela fonctionne pour le néerlandais, l'anglais, l'allemand et le français."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Seymour",
+                    "items": [
+                      {
+                        "title": "Demandez à Seymour comment faire.",
+                        "text": "Seymour cherche dans le centre d'aide, vous donne les étapes et un lien vers l'article."
+                      },
+                      "Google Gemini est un nouveau fournisseur d'IA que vous pouvez choisir, à côté d'Anthropic, OpenAI et DeepSeek."
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "changed",
+                "heading": "Modifié",
+                "items": [
+                  {
+                    "title": "La vue d'ensemble des pièces jointes masque les colonnes vides.",
+                    "text": "Une colonne sans aucune valeur sur la page est masquée. Afficher les colonnes vides la fait revenir."
+                  },
+                  {
+                    "title": "À traiter compte ce qui demande du travail.",
+                    "text": "Les pièces jointes sans titre ne comptent plus, les fichiers manquants si. Le filtre de statut montre combien de pièces jointes ont chaque statut."
+                  },
+                  {
+                    "title": "À deux dans le même produit.",
+                    "text": "Si quelqu'un d'autre a modifié la même partie après que vous l'avez ouverte, vous choisissez la valeur à garder, au lieu de l'écraser sans le savoir."
+                  },
+                  {
+                    "title": "L'aperçu de l'export vous mène au bon endroit.",
+                    "text": "Un point d'attention a un bouton vers la partie du produit où vous le corrigez."
+                  }
+                ]
+              },
+              {
+                "kind": "fixed",
+                "heading": "Corrigé",
+                "items": [
+                  "Classes personnalisées : une valeur enregistrée que la classe ne propose plus est conservée à l'enregistrement. Elle était effacée.",
+                  "Ce que vous retirez d'une liste de la page produit puis ajoutez à nouveau est conservé, même si vous changez l'ordre.",
+                  "Les pièces jointes gardent leurs informations quand un enregistrement est refusé.",
+                  "Législation : les modifications proposées ne se mélangent plus quand quelqu'un d'autre modifie les lignes entre-temps.",
+                  "Feuilles de calcul : une cellule ODS avec FAUX est lue comme non, et une formule sans résultat enregistré comme vide."
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
     {
       "id": "release-2.5.8",
       "type": "release",

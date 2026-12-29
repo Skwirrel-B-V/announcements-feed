@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T12:45:14Z",
+  "updatedAt": "2026-12-29T13:49:52Z",
   "announcements": [
     {
       "id": "release-2.6.0",
       "type": "upcoming",
       "publishedAt": "2026-12-28T09:12:52Z",
-      "revision": 1,
+      "revision": 2,
       "releaseNotes": {
         "version": "2.6.0",
         "status": "upcoming",
@@ -76,6 +76,27 @@
                       {
                         "title": "New product opens on the product list.",
                         "text": "Start from a template, a copy of another product, an empty product or a new template."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Classes",
+                    "items": [
+                      {
+                        "title": "Everything about your own classes on one page.",
+                        "text": "Under Base data, Classes, you find the collections, classes, features, values and units together. The list is on the left. On the right you see the one you opened and where it is used."
+                      },
+                      {
+                        "title": "Change a class without leaving the page.",
+                        "text": "Drag the features into the right order, add a feature with its values or unit, or take one out. You save everything at once."
+                      },
+                      {
+                        "title": "Link from either side.",
+                        "text": "Add a feature to a class from the feature itself, or link a value or unit to a feature from the value or unit."
+                      },
+                      {
+                        "title": "See what is filled in before you take something out.",
+                        "text": "Skwirrel shows how often a feature or value is filled in and links to the products. After you take a feature out of a class, what was filled in for it there can no longer be seen."
                       }
                     ]
                   },
@@ -203,6 +224,27 @@
                     ]
                   },
                   {
+                    "title": "Klassen",
+                    "items": [
+                      {
+                        "title": "Alles over je eigen klassen op één pagina.",
+                        "text": "Onder Basisgegevens, Klassen vind je de verzamelingen, klassen, kenmerken, waarden en eenheden bij elkaar. Links staat de lijst. Rechts zie je wat je hebt geopend en waar het wordt gebruikt."
+                      },
+                      {
+                        "title": "Wijzig een klasse zonder de pagina te verlaten.",
+                        "text": "Sleep de kenmerken in de juiste volgorde, voeg een kenmerk toe met zijn waarden of eenheid, of haal er een uit. Je slaat alles in één keer op."
+                      },
+                      {
+                        "title": "Koppel van beide kanten.",
+                        "text": "Voeg een kenmerk vanuit het kenmerk zelf toe aan een klasse, of koppel een waarde of eenheid vanuit die waarde of eenheid aan een kenmerk."
+                      },
+                      {
+                        "title": "Zie wat is ingevuld voordat je iets weghaalt.",
+                        "text": "Skwirrel toont hoe vaak een kenmerk of waarde is ingevuld en linkt naar de producten. Haal je een kenmerk uit een klasse, dan is wat daar was ingevuld niet meer te zien."
+                      }
+                    ]
+                  },
+                  {
                     "title": "Zoeken",
                     "items": [
                       {
@@ -326,6 +368,27 @@
                     ]
                   },
                   {
+                    "title": "Klassen",
+                    "items": [
+                      {
+                        "title": "Alles über Ihre eigenen Klassen auf einer Seite.",
+                        "text": "Unter Basisdaten, Klassen finden Sie die Sammlungen, Klassen, Merkmale, Werte und Einheiten zusammen. Links steht die Liste. Rechts sehen Sie, was Sie geöffnet haben und wo es verwendet wird."
+                      },
+                      {
+                        "title": "Ändern Sie eine Klasse, ohne die Seite zu verlassen.",
+                        "text": "Ziehen Sie die Merkmale in die richtige Reihenfolge, fügen Sie ein Merkmal mit seinen Werten oder seiner Einheit hinzu oder nehmen Sie eines heraus. Sie speichern alles auf einmal."
+                      },
+                      {
+                        "title": "Verknüpfen Sie von beiden Seiten.",
+                        "text": "Fügen Sie ein Merkmal direkt vom Merkmal aus zu einer Klasse hinzu, oder verknüpfen Sie einen Wert oder eine Einheit von dort aus mit einem Merkmal."
+                      },
+                      {
+                        "title": "Sehen Sie, was ausgefüllt ist, bevor Sie etwas herausnehmen.",
+                        "text": "Skwirrel zeigt, wie oft ein Merkmal oder Wert ausgefüllt ist, und verlinkt die Produkte. Nehmen Sie ein Merkmal aus einer Klasse heraus, ist das dort Ausgefüllte nicht mehr sichtbar."
+                      }
+                    ]
+                  },
+                  {
                     "title": "Suche",
                     "items": [
                       {
@@ -445,6 +508,27 @@
                       {
                         "title": "Nouveau produit s'ouvre dans la liste de produits.",
                         "text": "Partez d'un modèle, d'une copie d'un autre produit, d'un produit vide ou d'un nouveau modèle."
+                      }
+                    ]
+                  },
+                  {
+                    "title": "Classes",
+                    "items": [
+                      {
+                        "title": "Tout sur vos propres classes sur une seule page.",
+                        "text": "Sous Données de base, Classes, vous trouvez ensemble les collections, classes, caractéristiques, valeurs et unités. La liste est à gauche. À droite, vous voyez l'élément ouvert et où il est utilisé."
+                      },
+                      {
+                        "title": "Modifiez une classe sans quitter la page.",
+                        "text": "Faites glisser les caractéristiques dans le bon ordre, ajoutez une caractéristique avec ses valeurs ou son unité, ou retirez-en une. Vous enregistrez tout en une fois."
+                      },
+                      {
+                        "title": "Liez des deux côtés.",
+                        "text": "Ajoutez une caractéristique à une classe depuis la caractéristique elle-même, ou liez une valeur ou une unité à une caractéristique depuis cette valeur ou cette unité."
+                      },
+                      {
+                        "title": "Voyez ce qui est rempli avant de retirer un élément.",
+                        "text": "Skwirrel montre combien de fois une caractéristique ou une valeur est remplie, avec un lien vers les produits. Si vous retirez une caractéristique d'une classe, ce qui y était rempli n'est plus visible."
                       }
                     ]
                   },

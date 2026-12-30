@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-29T13:49:52Z",
+  "updatedAt": "2026-12-30T07:57:21Z",
   "announcements": [
     {
       "id": "release-2.6.0",
       "type": "upcoming",
       "publishedAt": "2026-12-28T09:12:52Z",
-      "revision": 2,
+      "revision": 3,
       "releaseNotes": {
         "version": "2.6.0",
         "status": "upcoming",
@@ -14,7 +14,7 @@
         "locales": {
           "en-GB": {
             "title": "A new product page",
-            "intro": "Skwirrel 2.6.0 gives the product page a menu, an overview of what is still missing and a search for fields. You can save several parts at once, and your unsaved changes are kept. Check the points below if they apply to you.",
+            "intro": "Skwirrel 2.6.0 gives the product page a menu and an overview of what is still missing. You can save several parts at once, and your unsaved changes are kept. Check the points below if they apply to you.",
             "sections": [
               {
                 "kind": "action",
@@ -44,10 +44,6 @@
                       {
                         "title": "See how complete a product is.",
                         "text": "The Product overview shows how many required fields are filled in, which required ETIM features have no value, and the open change requests and issues. Click a number to go there."
-                      },
-                      {
-                        "title": "Find a field by its name.",
-                        "text": "Or show only the fields that are empty, required or have a change request."
                       },
                       {
                         "title": "Save several parts at once.",
@@ -158,7 +154,7 @@
           },
           "nl-NL": {
             "title": "Een nieuwe productpagina",
-            "intro": "Skwirrel 2.6.0 geeft de productpagina een menu, een overzicht van wat er nog ontbreekt en een zoekveld voor velden. Je slaat meerdere onderdelen in één keer op en je niet-opgeslagen wijzigingen blijven bewaard. Bekijk de punten hieronder als ze voor jou gelden.",
+            "intro": "Skwirrel 2.6.0 geeft de productpagina een menu en een overzicht van wat er nog ontbreekt. Je slaat meerdere onderdelen in één keer op en je niet-opgeslagen wijzigingen blijven bewaard. Bekijk de punten hieronder als ze voor jou gelden.",
             "sections": [
               {
                 "kind": "action",
@@ -188,10 +184,6 @@
                       {
                         "title": "Zie hoe compleet een product is.",
                         "text": "Het Productoverzicht toont hoeveel verplichte velden zijn ingevuld, welke verplichte ETIM-kenmerken geen waarde hebben en welke wijzigingsverzoeken en issues openstaan. Klik op een getal om erheen te gaan."
-                      },
-                      {
-                        "title": "Vind een veld op naam.",
-                        "text": "Of toon alleen de velden die leeg of verplicht zijn of een wijzigingsverzoek hebben."
                       },
                       {
                         "title": "Sla meerdere onderdelen in één keer op.",
@@ -302,7 +294,7 @@
           },
           "de-DE": {
             "title": "Eine neue Produktseite",
-            "intro": "Skwirrel 2.6.0 gibt der Produktseite ein Menü, eine Übersicht über das, was noch fehlt, und eine Suche nach Feldern. Sie speichern mehrere Teile auf einmal, und Ihre nicht gespeicherten Änderungen bleiben erhalten. Prüfen Sie die folgenden Punkte, wenn sie Sie betreffen.",
+            "intro": "Skwirrel 2.6.0 gibt der Produktseite ein Menü und eine Übersicht über das, was noch fehlt. Sie speichern mehrere Teile auf einmal, und Ihre nicht gespeicherten Änderungen bleiben erhalten. Prüfen Sie die folgenden Punkte, wenn sie Sie betreffen.",
             "sections": [
               {
                 "kind": "action",
@@ -332,10 +324,6 @@
                       {
                         "title": "Sehen Sie, wie vollständig ein Produkt ist.",
                         "text": "Die Produktübersicht zeigt, wie viele Pflichtfelder ausgefüllt sind, welche erforderlichen ETIM-Merkmale keinen Wert haben und welche Änderungswünsche und Probleme offen sind. Klicken Sie auf eine Zahl, um dorthin zu gelangen."
-                      },
-                      {
-                        "title": "Finden Sie ein Feld über seinen Namen.",
-                        "text": "Oder zeigen Sie nur die Felder, die leer oder erforderlich sind oder einen Änderungswunsch haben."
                       },
                       {
                         "title": "Speichern Sie mehrere Teile auf einmal.",
@@ -446,7 +434,7 @@
           },
           "fr-FR": {
             "title": "Une nouvelle page produit",
-            "intro": "Skwirrel 2.6.0 donne à la page produit un menu, une vue d'ensemble de ce qui manque encore et une recherche de champs. Vous enregistrez plusieurs parties en une fois, et vos modifications non enregistrées sont conservées. Vérifiez les points ci-dessous s'ils vous concernent.",
+            "intro": "Skwirrel 2.6.0 donne à la page produit un menu et une vue d'ensemble de ce qui manque encore. Vous enregistrez plusieurs parties en une fois, et vos modifications non enregistrées sont conservées. Vérifiez les points ci-dessous s'ils vous concernent.",
             "sections": [
               {
                 "kind": "action",
@@ -476,10 +464,6 @@
                       {
                         "title": "Voyez si un produit est complet.",
                         "text": "La Vue d'ensemble du produit montre combien de champs obligatoires sont remplis, quelles caractéristiques ETIM obligatoires n'ont pas de valeur, ainsi que les demandes de modification et les problèmes ouverts. Cliquez sur un nombre pour y aller."
-                      },
-                      {
-                        "title": "Trouvez un champ par son nom.",
-                        "text": "Ou affichez seulement les champs vides, obligatoires ou avec une demande de modification."
                       },
                       {
                         "title": "Enregistrez plusieurs parties en une fois.",

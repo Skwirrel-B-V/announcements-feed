@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T07:57:21Z",
+  "updatedAt": "2026-12-31T17:10:51Z",
   "announcements": [
     {
       "id": "release-2.6.0",
       "type": "upcoming",
       "publishedAt": "2026-12-28T09:12:52Z",
-      "revision": 3,
+      "revision": 4,
       "releaseNotes": {
         "version": "2.6.0",
         "status": "upcoming",
@@ -27,6 +27,10 @@
                   {
                     "title": "Do you use an AI app that is connected to Skwirrel?",
                     "text": "An app that was not used for 30 days has to sign in again."
+                  },
+                  {
+                    "title": "Did you make your own roles for reviewers?",
+                    "text": "A reviewer only sees change requests for what they may view. Give your own roles the right to view categories, custom classes, brands and so on. Everybody who may propose changes to products and to what they are linked to can now open grouped products and propose changes there too."
                   }
                 ]
               },
@@ -97,6 +101,23 @@
                     ]
                   },
                   {
+                    "title": "Propose changes",
+                    "items": [
+                      {
+                        "title": "Add to changes in many more places.",
+                        "text": "You can now propose a change to categories, custom classes, groups, attachments, brands, manufacturers, suppliers, price lists, price strategies, charges and dictionaries, just like on a product. Nothing changes until a reviewer accepts it."
+                      },
+                      {
+                        "title": "Propose a batch edit.",
+                        "text": "Add to changes also works when you edit many products at once. Every product gets its own change request, and a reviewer can accept or reject them together."
+                      },
+                      {
+                        "title": "Decide who may propose.",
+                        "text": "Roles have a new right Add to changes per subject. Roles that may already edit get it automatically. With only that right, someone can propose but not save."
+                      }
+                    ]
+                  },
+                  {
                     "title": "Search",
                     "items": [
                       {
@@ -111,6 +132,10 @@
                       {
                         "title": "Ask Seymour how something works.",
                         "text": "Seymour looks it up in the help center, gives you the steps and links to the article."
+                      },
+                      {
+                        "title": "Let Seymour propose a change.",
+                        "text": "On the page of, for example, a category, custom class, brand, supplier or attachment, Seymour can propose a missing translation or a better name. You choose what to add to the changes, and a reviewer decides."
                       },
                       "Google Gemini is a new AI provider you can choose, next to Anthropic, OpenAI and DeepSeek."
                     ]
@@ -167,6 +192,10 @@
                   {
                     "title": "Gebruik je een AI-app die met Skwirrel is verbonden?",
                     "text": "Een app die 30 dagen niet is gebruikt, moet opnieuw inloggen."
+                  },
+                  {
+                    "title": "Heb je eigen rollen voor reviewers gemaakt?",
+                    "text": "Een reviewer ziet alleen wijzigingsverzoeken voor wat die mag bekijken. Geef je eigen rollen het recht om categorieën, custom klassen, merken enzovoort te bekijken. Iedereen die wijzigingen mag voorstellen voor producten en wat eraan gekoppeld is, kan nu ook gegroepeerde producten openen en daar wijzigingen voorstellen."
                   }
                 ]
               },
@@ -237,6 +266,23 @@
                     ]
                   },
                   {
+                    "title": "Wijzigingen voorstellen",
+                    "items": [
+                      {
+                        "title": "Toevoegen aan wijzigingen op veel meer plekken.",
+                        "text": "Je kunt nu ook een wijziging voorstellen voor categorieën, custom klassen, groepen, bijlagen, merken, fabrikanten, leveranciers, prijslijsten, prijsstrategieën, toeslagen en woordenboeken, net als bij een product. Er verandert niets totdat een reviewer het accepteert."
+                      },
+                      {
+                        "title": "Stel een bulkbewerking voor.",
+                        "text": "Toevoegen aan wijzigingen werkt ook als je veel producten tegelijk bewerkt. Elk product krijgt een eigen wijzigingsverzoek, en een reviewer kan ze samen accepteren of afwijzen."
+                      },
+                      {
+                        "title": "Bepaal wie mag voorstellen.",
+                        "text": "Rollen hebben per onderwerp een nieuw recht Toevoegen aan wijzigingen. Rollen die al mogen bewerken, krijgen het automatisch. Met alleen dat recht kan iemand wel voorstellen, maar niet opslaan."
+                      }
+                    ]
+                  },
+                  {
                     "title": "Zoeken",
                     "items": [
                       {
@@ -251,6 +297,10 @@
                       {
                         "title": "Vraag Seymour hoe iets werkt.",
                         "text": "Seymour zoekt het op in het helpcentrum, geeft je de stappen en een link naar het artikel."
+                      },
+                      {
+                        "title": "Laat Seymour een wijziging voorstellen.",
+                        "text": "Op de pagina van bijvoorbeeld een categorie, custom klasse, merk, leverancier of bijlage kan Seymour een ontbrekende vertaling of een betere naam voorstellen. Jij kiest wat je aan de wijzigingen toevoegt, en een reviewer beslist."
                       },
                       "Google Gemini is een nieuwe AI-aanbieder die je kunt kiezen, naast Anthropic, OpenAI en DeepSeek."
                     ]
@@ -307,6 +357,10 @@
                   {
                     "title": "Nutzen Sie eine KI-App, die mit Skwirrel verbunden ist?",
                     "text": "Eine App, die 30 Tage nicht genutzt wurde, muss sich neu anmelden."
+                  },
+                  {
+                    "title": "Haben Sie eigene Rollen für Reviewer angelegt?",
+                    "text": "Ein Reviewer sieht nur Änderungswünsche zu dem, was er ansehen darf. Geben Sie Ihren eigenen Rollen das Recht, Kategorien, benutzerdefinierte Klassen, Marken usw. anzusehen. Wer Änderungen an Produkten und ihren Verknüpfungen vorschlagen darf, kann jetzt auch gruppierte Produkte öffnen und dort Änderungen vorschlagen."
                   }
                 ]
               },
@@ -377,6 +431,23 @@
                     ]
                   },
                   {
+                    "title": "Änderungen vorschlagen",
+                    "items": [
+                      {
+                        "title": "Zu Änderungen hinzufügen an viel mehr Stellen.",
+                        "text": "Sie können jetzt auch Änderungen an Kategorien, benutzerdefinierten Klassen, Gruppen, Anhängen, Marken, Herstellern, Lieferanten, Preislisten, Preisstrategien, Gebühren und Wörterbüchern vorschlagen, genau wie bei einem Produkt. Es ändert sich nichts, bis ein Reviewer den Vorschlag annimmt."
+                      },
+                      {
+                        "title": "Schlagen Sie eine Massenbearbeitung vor.",
+                        "text": "Zu Änderungen hinzufügen funktioniert auch, wenn Sie viele Produkte auf einmal bearbeiten. Jedes Produkt erhält einen eigenen Änderungswunsch, und ein Reviewer kann sie gemeinsam annehmen oder ablehnen."
+                      },
+                      {
+                        "title": "Legen Sie fest, wer vorschlagen darf.",
+                        "text": "Rollen haben pro Thema ein neues Recht Zu Änderungen hinzufügen. Rollen, die bereits bearbeiten dürfen, erhalten es automatisch. Nur mit diesem Recht kann jemand vorschlagen, aber nicht speichern."
+                      }
+                    ]
+                  },
+                  {
                     "title": "Suche",
                     "items": [
                       {
@@ -391,6 +462,10 @@
                       {
                         "title": "Fragen Sie Seymour, wie etwas funktioniert.",
                         "text": "Seymour schlägt im Hilfe-Center nach, nennt Ihnen die Schritte und verlinkt den Artikel."
+                      },
+                      {
+                        "title": "Lassen Sie Seymour eine Änderung vorschlagen.",
+                        "text": "Auf der Seite zum Beispiel einer Kategorie, einer benutzerdefinierten Klasse, einer Marke, eines Lieferanten oder eines Anhangs kann Seymour eine fehlende Übersetzung oder einen besseren Namen vorschlagen. Sie wählen, was zu den Änderungen kommt, und ein Reviewer entscheidet."
                       },
                       "Google Gemini ist ein neuer KI-Anbieter, den Sie neben Anthropic, OpenAI und DeepSeek wählen können."
                     ]
@@ -447,6 +522,10 @@
                   {
                     "title": "Utilisez-vous une application d'IA connectée à Skwirrel ?",
                     "text": "Une application qui n'a pas été utilisée pendant 30 jours doit se reconnecter."
+                  },
+                  {
+                    "title": "Avez-vous créé vos propres rôles pour les relecteurs ?",
+                    "text": "Un relecteur ne voit que les demandes de modification portant sur ce qu'il peut consulter. Donnez à vos propres rôles le droit de consulter les catégories, les classes personnalisées, les marques, etc. Toute personne qui peut proposer des modifications sur les produits et leurs liens peut désormais aussi ouvrir les produits groupés et y proposer des modifications."
                   }
                 ]
               },
@@ -517,6 +596,23 @@
                     ]
                   },
                   {
+                    "title": "Proposer des modifications",
+                    "items": [
+                      {
+                        "title": "Ajouter aux modifications à bien plus d'endroits.",
+                        "text": "Vous pouvez désormais aussi proposer une modification pour les catégories, classes personnalisées, groupes, pièces jointes, marques, fabricants, fournisseurs, listes de prix, stratégies de prix, frais et dictionnaires, comme pour un produit. Rien ne change tant qu'un relecteur ne l'a pas acceptée."
+                      },
+                      {
+                        "title": "Proposez une modification en masse.",
+                        "text": "Ajouter aux modifications fonctionne aussi quand vous modifiez plusieurs produits à la fois. Chaque produit reçoit sa propre demande de modification, et un relecteur peut les accepter ou les refuser ensemble."
+                      },
+                      {
+                        "title": "Décidez qui peut proposer.",
+                        "text": "Les rôles ont un nouveau droit Ajouter aux modifications par sujet. Les rôles qui peuvent déjà modifier le reçoivent automatiquement. Avec ce seul droit, une personne peut proposer, mais pas enregistrer."
+                      }
+                    ]
+                  },
+                  {
                     "title": "Recherche",
                     "items": [
                       {
@@ -531,6 +627,10 @@
                       {
                         "title": "Demandez à Seymour comment faire.",
                         "text": "Seymour cherche dans le centre d'aide, vous donne les étapes et un lien vers l'article."
+                      },
+                      {
+                        "title": "Laissez Seymour proposer une modification.",
+                        "text": "Sur la page, par exemple, d'une catégorie, d'une classe personnalisée, d'une marque, d'un fournisseur ou d'une pièce jointe, Seymour peut proposer une traduction manquante ou un meilleur nom. Vous choisissez ce que vous ajoutez aux modifications, et un relecteur décide."
                       },
                       "Google Gemini est un nouveau fournisseur d'IA que vous pouvez choisir, à côté d'Anthropic, OpenAI et DeepSeek."
                     ]
